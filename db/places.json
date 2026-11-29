@@ -255,5 +255,31 @@
   "rating_count": 0,
   "added": "2026-11-28",
   "source": "suggestion:PF95Lh"
+ },
+ {
+  "id": "kr-busan-velmorga",
+  "name": "벨모르가",
+  "name_en": "Velmorga",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1527671,
+  "lng": 129.0575962,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1527671,129.0575962&query_place_id=ChIJqVLWdrfraDURZxx0KQ-6lis",
+  "address": "부산 부산진구 서면로 23 2층",
+  "phone": "010-2890-1270",
+  "note": "서면 위스키·시가 바. 쿠반·논쿠반 시가 판매, 실내 흡연. 19:00~04:00 (토·일 12:00~)",
+  "note_en": "Whisky & cigar bar in Seomyeon. Sells Cuban and non-Cuban cigars, indoor smoking. 7pm–4am (Sat/Sun from noon)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-11-29",
+  "source": "suggestion:t9CEff"
  }
 ]
