@@ -281,5 +281,58 @@
   "rating_count": 0,
   "added": "2026-11-29",
   "source": "suggestion:t9CEff"
+ },
+ {
+  "id": "kr-seoul-silo-room",
+  "name": "사일로룸",
+  "name_en": "Silo Room",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5621612,
+  "lng": 126.9906147,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5621612,126.9906147&query_place_id=ChIJcQGFIRejfDUR9BSiEt1hrJs",
+  "address": "서울 중구 (남산·회현 인근) 4층",
+  "phone": "010-9212-4322",
+  "note": "와인 바 + 시가. 시가 판매·실내 흡연, 와인 페어링. 수~일 13:00~23:00, 월 13:00~17:00, 화 휴무",
+  "note_en": "Wine bar with cigars. Sells cigars, indoor smoking, wine pairing. Wed–Sun 1pm–11pm, Mon 1–5pm, closed Tue",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-11-30",
+  "source": "owner"
+ },
+ {
+  "id": "kr-seoul-oscuro-cigar",
+  "name": "오스큐로",
+  "name_en": "Oscuro Cigar",
+  "kinds": [
+   "bar",
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5150721,
+  "lng": 127.0590644,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5150721,127.0590644&query_place_id=ChIJ-6urQwClfDURYxwNfpmnmgM",
+  "address": "서울 강남구 삼성동 77",
+  "phone": "010-6285-6677",
+  "note": "2026년 오픈한 삼성동 시가 전문 바. 시가 판매·실내 흡연, 위스키. 매일 14:00~01:00",
+  "note_en": "Cigar-focused bar in Samseong-dong, opened 2026. Sells cigars, indoor smoking, whisky. Daily 2pm–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-11-30",
+  "source": "owner"
  }
 ]
