@@ -110511,5 +110511,130 @@
    "shops": "cigarpage",
    "cuban": false
   }
+ },
+ "arturo-fuente-chateau-fuente-king-t": {
+  "id": "arturo-fuente-chateau-fuente-king-t",
+  "brand": "Arturo Fuente",
+  "name": "Chateau Fuente King T",
+  "notes": {
+   "official": [],
+   "review": [
+    "cream",
+    "toast",
+    "citrus",
+    "vanilla",
+    "nuts",
+    "cinnamon",
+    "cedar",
+    "hay"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:cigaraficionado",
+    "vitola": "Churchill 7x49 (tubo)",
+    "tags": [
+     "cream",
+     "toast",
+     "citrus",
+     "vanilla",
+     "nuts",
+     "cinnamon"
+    ],
+    "text": "Cigar Aficionado (Apr 2024, 93 pts): Connecticut Shade wrapper, Dominican binder/filler, mild-medium. Silky, creamy smoke with underlying toastiness; orange peel, vanilla, walnut, cinnamon. JR Cigars: very mild and smooth, cedar, citrus and hay. Sold in a tube; also Rosado Sun Grown and Maduro versions.",
+    "confidence": "medium",
+    "urls": [
+     "https://www.cigaraficionado.com/ratings/25130/name/arturo-fuente-chateau-fuente-king-t-tubo-churchill",
+     "https://jrcigars.com/item/arturo-fuente/king-t/AFKT.html"
+    ]
+   }
+  ],
+  "ratings": {
+   "ca": {
+    "score": 93,
+    "url": "https://www.cigaraficionado.com/ratings/25130/name/arturo-fuente-chateau-fuente-king-t-tubo-churchill"
+   }
+  },
+  "verified": false,
+  "vitolas": [
+   "King T 7x49"
+  ],
+  "specs": {
+   "wrapper": "USA (Connecticut Shade)",
+   "binder": "Dominican Republic",
+   "filler": "Dominican Republic",
+   "country": "Dominican Republic",
+   "strength": "Mild-Medium"
+  },
+  "updated": "2026-11-30",
+  "aliases": [
+   "King T",
+   "Chateau King T",
+   "Chateau Fuente King T Natural",
+   "샤토 푸엔테 킹 T"
+  ],
+  "seed": {
+   "cuban": false
+  }
+ },
+ "notorious-creme-de-la-creme": {
+  "id": "notorious-creme-de-la-creme",
+  "brand": "Notorious",
+  "name": "Creme de la Creme",
+  "notes": {
+   "official": [
+    "espresso",
+    "dark_chocolate",
+    "nuts",
+    "earth",
+    "spice",
+    "cream"
+   ],
+   "review": []
+  },
+  "note_sources": [
+   {
+    "source": "official:luxurycigarclub",
+    "vitola": "Toro 6x52",
+    "tags": [
+     "espresso",
+     "dark_chocolate",
+     "nuts",
+     "earth",
+     "spice",
+     "cream"
+    ],
+    "text": "Notorious Cigars by Conor McGregor — Creme de la Creme (2026): Ecuadorian Connecticut Shade wrapper, Brazilian Arapiraca binder, Nicaraguan/Dominican/Colombian filler, medium. Espresso and dark chocolate on the open, roasted nuts and earthy spice in the middle, long creamy finish. Sizes Robusto 5x50, Belirado 5.75x50, Toro 6x52, Double Churchill 7x54.",
+    "confidence": "medium",
+    "urls": [
+     "https://luxurycigarclub.com/blogs/news/notorious-cigars-creme-de-la-creme-mcgregors-new-connecticut-now-available"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Robusto 5x50",
+   "Belirado 5.75x50",
+   "Toro 6x52",
+   "Double Churchill 7x54"
+  ],
+  "specs": {
+   "wrapper": "Ecuador (Connecticut Shade)",
+   "binder": "Brazil (Arapiraca)",
+   "filler": "Nicaragua, Dominican Republic, Colombia",
+   "country": "",
+   "strength": "Medium"
+  },
+  "updated": "2026-11-30",
+  "aliases": [
+   "Notorious Cigars",
+   "Conor McGregor",
+   "McGregor Creme de la Creme",
+   "맥그리거 시가",
+   "노토리어스"
+  ],
+  "seed": {
+   "cuban": false
+  }
  }
 }
