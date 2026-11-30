@@ -313,8 +313,7 @@
   "name": "오스큐로",
   "name_en": "Oscuro Cigar",
   "kinds": [
-   "bar",
-   "shop"
+   "bar"
   ],
   "smoking": [
    "indoor"
