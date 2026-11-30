@@ -110636,5 +110636,132 @@
   "seed": {
    "cuban": false
   }
+ },
+ "gran-habano-g-a-r-american-standard": {
+  "id": "gran-habano-g-a-r-american-standard",
+  "brand": "Gran Habano",
+  "name": "G.A.R. American Standard",
+  "notes": {
+   "official": [],
+   "review": [
+    "dark_chocolate",
+    "spice",
+    "earth",
+    "cocoa"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:atlanticcigar",
+    "vitola": "Czar 6x66",
+    "tags": [
+     "dark_chocolate",
+     "spice"
+    ],
+    "text": "Launched at PCA 2023 as a value line (50-count boxes, $5.50–7). Nicaraguan puro (wrapper/binder/filler), made at G.R. Tabacaleras Unidas, Honduras. Medium-full. Dark chocolate with a touch of spice on the finish; straightforward, smooth and consistent. Sizes Robusto 5x50, Gran Robusto 6x54, Imperial 6x60, Czar 6x66, Grandiose 7x70.",
+    "confidence": "medium",
+    "urls": [
+     "https://cigar-coop.com/2023/07/cigar-news-gran-habano-introduces-g-a-r-american-standard-at-pca-2023.html",
+     "https://atlanticcigar.com/g-a-r-american-standard-by-gran-habano-czar-6x66"
+    ]
+   },
+   {
+    "source": "review:user",
+    "vitola": "Robusto",
+    "tags": [
+     "earth",
+     "cocoa"
+    ],
+    "text": "MyHumidor user XxEzmw: earth, cocoa.",
+    "confidence": "low",
+    "urls": []
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Robusto 5x50",
+   "Gran Robusto 6x54",
+   "Imperial 6x60",
+   "Czar 6x66",
+   "Grandiose 7x70"
+  ],
+  "specs": {
+   "wrapper": "Nicaragua",
+   "binder": "Nicaragua",
+   "filler": "Nicaragua",
+   "country": "Honduras",
+   "strength": "Medium-Full"
+  },
+  "updated": "2026-11-30",
+  "aliases": [
+   "GAR American Standard",
+   "G.A.R American Standard",
+   "American Standard",
+   "그란 하바노 아메리칸 스탠다드"
+  ],
+  "seed": {
+   "cuban": false
+  }
+ },
+ "quorum-havana-q": {
+  "id": "quorum-havana-q",
+  "brand": "Quorum",
+  "name": "Havana Q",
+  "notes": {
+   "official": [],
+   "review": [
+    "earth",
+    "cherry",
+    "tobacco",
+    "nuts",
+    "cream",
+    "pepper",
+    "toast"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:cigarcoop",
+    "vitola": "Double Toro 6x54",
+    "tags": [
+     "earth",
+     "cherry",
+     "tobacco",
+     "nuts",
+     "cream",
+     "pepper",
+     "toast"
+    ],
+    "text": "Cigar Coop (2021, 86 pts 'Buy Multiples'): J.C. Newman PENSA, Nicaragua. Ecuadorian Havana-seed wrapper, Nicaraguan binder, Nicaraguan Cuban-sandwich filler. Mild-medium strength, medium body. Earth, cherry, natural tobacco, nut, cream, black pepper, slight smokiness; earth and tobacco dominate after the first half. ~$2.80/stick in 20-count humi-bags. Sizes Double Robusto 5x56, Double Toro 6x54, Double Grande 6x60, Double Churchill 7x52.",
+    "confidence": "medium",
+    "urls": [
+     "https://cigar-coop.com/2021/06/cigar-review-havana-q-double-toro-by-j-c-newman-cigar-company.html"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Double Robusto 5x56",
+   "Double Toro 6x54",
+   "Double Grande 6x60",
+   "Double Churchill 7x52"
+  ],
+  "specs": {
+   "wrapper": "Ecuador (Havana seed)",
+   "binder": "Nicaragua",
+   "filler": "Nicaragua (Cuban sandwich)",
+   "country": "Nicaragua",
+   "strength": "Mild-Medium"
+  },
+  "updated": "2026-11-30",
+  "aliases": [
+   "Havana Q by Quorum",
+   "Quorum Havana Q",
+   "하바나 Q",
+   "쿼럼 하바나 큐"
+  ],
+  "seed": {
+   "cuban": false
+  }
  }
 }
