@@ -28223,8 +28223,13 @@
    }
   ],
   "verified": false,
-  "vitolas": [],
-  "updated": "2026-10-17",
+  "vitolas": [
+   "Demi 4.5x48",
+   "Espeso 5.5x54",
+   "No.2 6.125x52",
+   "Toro 6x54"
+  ],
+  "updated": "2026-12-03",
   "seed": {
    "shops": "cigarpage+cigarplace",
    "cuban": false
@@ -28244,7 +28249,12 @@
     "Churchill 7x52"
    ]
   },
-  "research_note": "User said 'Plasencia-made' - incorrect: it is made by A.J. Fernandez at San Lotano (Ocotal). Original 2020 launch had four sizes (No. 2, Toro, Demi, plus one); Robusto, Espeso and Churchill were added later. 'maple syrup' mapped to sweet; 'pencil lead' to mineral."
+  "research_note": "User said 'Plasencia-made' - incorrect: it is made by A.J. Fernandez at San Lotano (Ocotal). Original 2020 launch had four sizes (No. 2, Toro, Demi, plus one); Robusto, Espeso and Churchill were added later. 'maple syrup' mapped to sweet; 'pencil lead' to mineral.",
+  "aliases": [
+   "1935 Anniversary Espeso",
+   "1935 Nicaragua Espeso",
+   "Espeso"
+  ]
  },
  "odyssey-full": {
   "id": "odyssey-full",
@@ -110762,6 +110772,171 @@
   ],
   "seed": {
    "cuban": false
+  }
+ },
+ "notorious-notorious": {
+  "id": "notorious-notorious",
+  "brand": "Notorious",
+  "name": "Notorious",
+  "notes": {
+   "official": [
+    "espresso",
+    "cherry",
+    "pepper"
+   ],
+   "review": []
+  },
+  "note_sources": [
+   {
+    "source": "official:luxurycigarclub",
+    "vitola": "Double Robusto 5.5x54",
+    "tags": [
+     "espresso",
+     "cherry",
+     "pepper"
+    ],
+    "text": "Notorious Cigars by Conor McGregor — core blend (2026, MJ Frias, Santiago DR): Ecuadorian Habano 2000 Rosado Oscuro wrapper (4-yr aged), San Andrés binder, Nicaraguan/Dominican filler. Medium-full. Espresso, dark cherry, black pepper on the retrohale, long dry finish. Sizes Corona Gordo 5.25x46, Double Robusto 5.5x54, Toro 6x54. Sister lines: Creme de la Creme (Connecticut), Unapologetic (Broadleaf).",
+    "confidence": "medium",
+    "urls": [
+     "https://luxurycigarclub.com/blogs/cigars-101/notorious-cigars-guide-conor-mcgregor-s-new-legacy"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Corona Gordo 5.25x46",
+   "Double Robusto 5.5x54",
+   "Toro 6x54"
+  ],
+  "specs": {
+   "wrapper": "Ecuador (Habano 2000 Rosado Oscuro)",
+   "binder": "Mexico (San Andrés)",
+   "filler": "Nicaragua, Dominican Republic",
+   "country": "Dominican Republic",
+   "strength": "Medium-Full"
+  },
+  "updated": "2026-12-03",
+  "aliases": [
+   "Notorious Cigars",
+   "Notorious by Conor McGregor",
+   "Notorious Original",
+   "맥그리거 노토리어스",
+   "노토리어스 오리지널"
+  ],
+  "seed": {
+   "cuban": false
+  }
+ },
+ "cohiba-wide-short": {
+  "id": "cohiba-wide-short",
+  "brand": "Cohiba",
+  "name": "Wide Short",
+  "notes": {
+   "official": [],
+   "review": [
+    "tobacco",
+    "cedar",
+    "cream"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:retail",
+    "vitola": "Wide Short 100x31.5",
+    "tags": [
+     "tobacco",
+     "cedar",
+     "cream"
+    ],
+    "text": "Habanos machine-made short-filler cigarillo (2024), 100mm x 31.5 ring, packs of 6. Uses Cohiba tobacco; wider than Cohiba Short so it burns cooler. Mild-medium.",
+    "confidence": "low",
+    "urls": [
+     "https://www.cigarinspector.com/news/hands-on-look-at-the-new-cohiba-wide-short/",
+     "https://www.cigarworld.de/en/zigarillos/kuba/trinidad-wide-short-90015096_65387"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Wide Short 3.9x31.5 (100mm)"
+  ],
+  "specs": {
+   "wrapper": "Cuba",
+   "binder": "Cuba",
+   "filler": "Cuba (short filler, machine-made)",
+   "country": "Cuba",
+   "strength": "Mild-Medium"
+  },
+  "updated": "2026-12-03",
+  "aliases": [
+   "Cohiba Wide Shorts",
+   "Cohiba Wide Short 6",
+   "wide short 6s",
+   "Cohiba 와이드 숏"
+  ],
+  "seed": {
+   "cuban": true
+  }
+ },
+ "trinidad-wide-short": {
+  "id": "trinidad-wide-short",
+  "brand": "Trinidad",
+  "name": "Wide Short",
+  "notes": {
+   "official": [],
+   "review": [
+    "floral",
+    "spice",
+    "sweet",
+    "woody",
+    "cocoa",
+    "coffee",
+    "honey",
+    "earth"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:retail",
+    "vitola": "Wide Short 100x31.5",
+    "tags": [
+     "floral",
+     "spice",
+     "sweet",
+     "woody",
+     "cocoa",
+     "coffee",
+     "honey",
+     "earth"
+    ],
+    "text": "Habanos machine-made cigarillo (2024), 100mm x 31.5 ring, packs of 6. Cigarworld: floral and lightly spicy with subtle sweetness, fuller and smoother than classic cigarillos; reviewers note woody, chocolate, coffee, honey, earthy. Medium-aromatic.",
+    "confidence": "low",
+    "urls": [
+     "https://www.cigarinspector.com/news/hands-on-look-at-the-new-cohiba-wide-short/",
+     "https://www.cigarworld.de/en/zigarillos/kuba/trinidad-wide-short-90015096_65387"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Wide Short 3.9x31.5 (100mm)"
+  ],
+  "specs": {
+   "wrapper": "Cuba",
+   "binder": "Cuba",
+   "filler": "Cuba (short filler, machine-made)",
+   "country": "Cuba",
+   "strength": "Mild-Medium"
+  },
+  "updated": "2026-12-03",
+  "aliases": [
+   "Trinidad Wide Shorts",
+   "Trinidad Wide Short 6",
+   "wide short 6s",
+   "Trinidad 와이드 숏"
+  ],
+  "seed": {
+   "cuban": true
   }
  }
 }
