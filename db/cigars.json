@@ -111187,5 +111187,55 @@
   "seed": {
    "cuban": false
   }
+ },
+ "the-baco-stop-thinking-start-smoking": {
+  "id": "the-baco-stop-thinking-start-smoking",
+  "brand": "The Baco",
+  "name": "Stop Thinking Start Smoking",
+  "notes": {
+   "official": [],
+   "review": [
+    "cedar",
+    "spice",
+    "dark_chocolate",
+    "dried_fruit",
+    "floral"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "review:user",
+    "vitola": "",
+    "tags": [
+     "cedar",
+     "spice",
+     "dark_chocolate",
+     "dried_fruit",
+     "floral"
+    ],
+    "text": "더바코(The Baco) 매장 자체 블렌딩 시가, 니카라과 생산. MyHumidor user PF95Lh 5.0/10: cedar, spice, dark chocolate, dried fruit, floral.",
+    "confidence": "low",
+    "urls": []
+   }
+  ],
+  "verified": false,
+  "vitolas": [],
+  "specs": {
+   "wrapper": "Nicaragua",
+   "binder": "Nicaragua",
+   "filler": "Nicaragua",
+   "country": "Nicaragua",
+   "strength": ""
+  },
+  "updated": "2026-12-05",
+  "aliases": [
+   "더바코",
+   "Baco",
+   "Stop Thinking Start Smocking",
+   "더바코 하우스 블렌드"
+  ],
+  "seed": {
+   "cuban": false
+  }
  }
 }
