@@ -12627,17 +12627,52 @@
   "name": "New World Oscuro",
   "notes": {
    "official": [],
-   "review": []
+   "review": [
+    "spice",
+    "dark_chocolate",
+    "earth",
+    "nuts",
+    "caramel"
+   ]
   },
-  "note_sources": [],
+  "note_sources": [
+   {
+    "source": "review:cigaraficionado",
+    "vitola": "Double Corona 7.5x55",
+    "tags": [
+     "spice",
+     "dark_chocolate",
+     "earth",
+     "nuts",
+     "caramel"
+    ],
+    "text": "Cigar Aficionado 90 pts: box-pressed, dark oily Nicaraguan puro, medium-full. Spicy and chocolate character over an earthy, nutty core, hint of caramel, herbal finish.",
+    "confidence": "medium",
+    "urls": [
+     "https://www.cigaraficionado.com/ratings/22743/name/new-world-oscuro-double-corona-double-corona"
+    ]
+   }
+  ],
   "verified": false,
-  "vitolas": [],
-  "updated": "2026-10-06",
+  "vitolas": [
+   "Belicoso 5.5x55",
+   "Double Corona 7.5x55",
+   "Robusto 5.5x55",
+   "Toro 6.5x52"
+  ],
+  "updated": "2026-12-05",
   "seed": {
    "shops": "cigarpage",
    "cuban": false
   },
-  "aliases": []
+  "aliases": [],
+  "specs": {
+   "wrapper": "Nicaragua (Oscuro)",
+   "binder": "Nicaragua",
+   "filler": "Nicaragua",
+   "country": "Nicaragua",
+   "strength": "Medium-Full"
+  }
  },
  "aj-fernandez-new-world-puro-especial": {
   "id": "aj-fernandez-new-world-puro-especial",
@@ -12645,17 +12680,66 @@
   "name": "New World Puro Especial",
   "notes": {
    "official": [],
-   "review": []
+   "review": [
+    "pepper",
+    "mineral",
+    "citrus",
+    "espresso",
+    "coffee",
+    "cream",
+    "earth"
+   ]
   },
-  "note_sources": [],
+  "note_sources": [
+   {
+    "source": "review:halfwheel",
+    "vitola": "Short Churchill 6x48",
+    "tags": [
+     "pepper",
+     "mineral",
+     "citrus",
+     "espresso",
+     "coffee",
+     "cream",
+     "earth"
+    ],
+    "text": "halfwheel 85: Estelí puro blended by Ismael Fernández, medium. Peppery smoke, hard-to-place mineral note, lime zest, red chili on retrohale; mineral turns sour/chalky mid; espresso, coffee, peppermint, creaminess and a salty soil finish. CA 93 (Toro 6.5x52): 'a profound expression of Estelí'.",
+    "confidence": "medium",
+    "urls": [
+     "https://halfwheel.com/new-world-puro-especial-short-churchill/175335",
+     "https://www.cigaraficionado.com/ratings/20146/name/new-world-puro-especial-toro-toro"
+    ]
+   }
+  ],
   "verified": false,
-  "vitolas": [],
-  "updated": "2026-10-06",
+  "vitolas": [
+   "Robusto 5.5x52",
+   "Short Churchill 6x48",
+   "Toro 6.5x52"
+  ],
+  "updated": "2026-12-05",
   "seed": {
    "shops": "cigarpage",
    "cuban": false
   },
-  "aliases": []
+  "aliases": [
+   "New World Puro Especial Short Churchill",
+   "Puro Especial",
+   "푸로 에스페시알"
+  ],
+  "ratings": {
+   "ca": {
+    "score": 93,
+    "url": "https://www.cigaraficionado.com/ratings/20146/name/new-world-puro-especial-toro-toro"
+   }
+  },
+  "specs": {
+   "wrapper": "Nicaragua (Estelí)",
+   "binder": "Nicaragua (Estelí)",
+   "filler": "Nicaragua (Estelí)",
+   "country": "Nicaragua",
+   "strength": "Medium-Full"
+  }
  },
  "aj-fernandez-ramon-allones": {
   "id": "aj-fernandez-ramon-allones",
@@ -69892,15 +69976,54 @@
   "name": "Espiritu Series No. 1",
   "notes": {
    "official": [],
-   "review": []
+   "review": [
+    "nuts",
+    "tobacco",
+    "earth",
+    "pepper",
+    "sweet",
+    "dried_fruit"
+   ]
   },
-  "note_sources": [],
+  "note_sources": [
+   {
+    "source": "review:cigarcoop",
+    "vitola": "Toro 6x52",
+    "tags": [
+     "nuts",
+     "tobacco",
+     "earth",
+     "pepper",
+     "sweet",
+     "dried_fruit"
+    ],
+    "text": "Cigar Coop 88: Altadis U.S.A., made at Tabacalera AJ Fernandez (Estelí). Nicaraguan puro (Criollo '98 × Sumatra hybrid wrapper), medium strength, medium-full body. Nut, natural tobacco, earth, pepper and fruit sweetness; fruit fades mid, some bitterness in the second half. Sizes Robusto 5x52, Toro 6x52, Belicoso 6.125x52, Magnum 6x60, Fundador 7.5x40.",
+    "confidence": "medium",
+    "urls": [
+     "https://cigar-coop.com/2019/11/cigar-review-trinidad-espiritu-series-no-1-toro-by-altadis-u-s-a.html"
+    ]
+   }
+  ],
   "verified": false,
-  "updated": "2026-10-06",
+  "updated": "2026-12-05",
   "seed": {
    "shops": "cigarpage",
    "cuban": false
-  }
+  },
+  "specs": {
+   "wrapper": "Nicaragua (Criollo '98 × Sumatra hybrid)",
+   "binder": "Nicaragua",
+   "filler": "Nicaragua",
+   "country": "Nicaragua",
+   "strength": "Medium"
+  },
+  "vitolas": [
+   "Belicoso 6.125x52",
+   "Fundador 7.5x40",
+   "Magnum 6x60",
+   "Robusto 5x52",
+   "Toro 6x52"
+  ]
  },
  "trinidad-espiritu-series-no-2": {
   "id": "trinidad-espiritu-series-no-2",
@@ -73832,7 +73955,7 @@
    }
   ],
   "verified": false,
-  "updated": "2026-10-17",
+  "updated": "2026-12-05",
   "seed": {
    "cuban": true,
    "coh_stocked": true,
@@ -73843,7 +73966,13 @@
    "ring_gauge": "49",
    "strength": "Full",
    "factory_vitola": "Prominente Corto"
-  }
+  },
+  "aliases": [
+   "1935 Dumas",
+   "Linea 1935 Dumas",
+   "Línea 1935 Dumas",
+   "몬테크리스토 뒤마"
+  ]
  },
  "montecristo-maltes": {
   "id": "montecristo-maltes",
@@ -110937,6 +111066,126 @@
   ],
   "seed": {
    "cuban": true
+  }
+ },
+ "1881-perique-maduro": {
+  "id": "1881-perique-maduro",
+  "brand": "1881",
+  "name": "Perique Maduro",
+  "notes": {
+   "official": [
+    "pepper",
+    "sweet",
+    "spice"
+   ],
+   "review": [
+    "woody",
+    "spice",
+    "pepper",
+    "dark_chocolate",
+    "espresso",
+    "leather",
+    "toast"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "official:tabacalera",
+    "vitola": "Robusto",
+    "tags": [
+     "pepper",
+     "sweet",
+     "spice"
+    ],
+    "text": "Tabacalera Incorporada (Philippines) 1881 Perique: 15-year vintage Isabela filler with Louisiana St. James Parish Perique fermented in oak whiskey casks; Maduro-wrapper version. Bold: strong peppery notes alternating with subtle sweetness, long lingering spice, smooth finish. Sizes Corona, Robusto, Toro, Torpedo, Torpedito.",
+    "confidence": "medium",
+    "urls": [
+     "https://tabacalera.com.ph/collections/1881-perique"
+    ]
+   },
+   {
+    "source": "review:user",
+    "vitola": "Short Robusto",
+    "tags": [
+     "woody",
+     "spice",
+     "pepper",
+     "dark_chocolate",
+     "espresso",
+     "leather",
+     "toast"
+    ],
+    "text": "MyHumidor user 9zm8O7 8.0/10: woody, spice, pepper, dark chocolate, espresso, leather, toast.",
+    "confidence": "low",
+    "urls": []
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Torpedito",
+   "Corona",
+   "Robusto",
+   "Toro",
+   "Torpedo"
+  ],
+  "specs": {
+   "wrapper": "Maduro",
+   "binder": "Philippines",
+   "filler": "Philippines (Isabela, aged) + Louisiana Perique",
+   "country": "Philippines",
+   "strength": "Full"
+  },
+  "updated": "2026-12-05",
+  "aliases": [
+   "Tabacalera 1881 Perique Maduro",
+   "1881 Perique",
+   "Perique Maduro",
+   "페리크 마두로",
+   "1881 페리크"
+  ],
+  "seed": {
+   "cuban": false
+  }
+ },
+ "bribon-petit-corona": {
+  "id": "bribon-petit-corona",
+  "brand": "Bribón",
+  "name": "Petit Corona (Sweet Tip)",
+  "notes": {
+   "official": [],
+   "review": []
+  },
+  "note_sources": [
+   {
+    "source": "retail:cigarworld",
+    "vitola": "Petit Corona 5x44",
+    "tags": [],
+    "text": "Bribón Fábrica Nacional de Tabacos, Colombia. Ecuador H-2000 wrapper, Colombian binder/filler, hand-made long filler, sweetened tip. Mild. Box of 25.",
+    "confidence": "low",
+    "urls": [
+     "https://www.cigarworld.de/en/zigarren/kolumbien/bribon-petit-corona-90017246_61955"
+    ]
+   }
+  ],
+  "verified": false,
+  "vitolas": [
+   "Petit Corona 5x44"
+  ],
+  "specs": {
+   "wrapper": "Ecuador (H-2000)",
+   "binder": "Colombia",
+   "filler": "Colombia",
+   "country": "Colombia",
+   "strength": "Mild"
+  },
+  "updated": "2026-12-05",
+  "aliases": [
+   "Bribon",
+   "Bribon Petit Corona Sweet Tip",
+   "브리본"
+  ],
+  "seed": {
+   "cuban": false
   }
  }
 }
