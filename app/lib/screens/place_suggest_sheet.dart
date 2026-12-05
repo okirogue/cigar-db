@@ -60,7 +60,7 @@ class _PlaceFormState extends State<_PlaceForm> {
       if (perm == LocationPermission.denied || perm == LocationPermission.deniedForever) {
         throw tr('위치 권한이 없어 첨부하지 못했어요 (없어도 제안은 보낼 수 있어요)', 'Location permission denied (you can still submit without it)');
       }
-      final p = await Geolocator.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.medium, timeLimit: Duration(seconds: 12)));
+      final p = await Geolocator.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.low, timeLimit: Duration(seconds: 12)));
       setState(() => _pos = p);
     } catch (e) {
       setState(() => _locError = e is String ? e : tr('위치를 가져오지 못했어요', 'Could not get location'));

@@ -179,6 +179,37 @@ class Recommender {
     return _diversify(out, limit);
   }
 
+  /// 고른 노트로 찾기 (홈 미각 카드). 기록이 없어도 됨 — 고른 태그가 많이 겹칠수록 위, 피워본 건 뒤로.
+  List<Reco> byTags(Set<String> picked, Set<String> smokedIds, {int limit = 10, Set<String> stockIds = const {}}) {
+    if (picked.isEmpty) return const [];
+    final out = <Reco>[];
+    for (final c in repo.all) {
+      if (!c.hasNotes) continue;
+      final tags = c.allTags;
+      final shared = <String>[];
+      var w = 0.0;
+      for (final t in tags) {
+        if (picked.contains(t)) {
+          shared.add(t);
+          w += c.official.contains(t) ? 1.2 : (c.votes.containsKey(t) ? 1.1 : 1.0);
+        }
+      }
+      if (shared.isEmpty) continue;
+      // 겹친 비율이 주, 태그가 너무 많은(=뭐든 겹치는) 시가는 살짝 깎음
+      var score = w / picked.length;
+      score *= 1 - 0.02 * (tags.length > 10 ? 10 : tags.length);
+      if (c.dojoScore != null) score += 0.02; // 평점 있는 쪽 살짝 우대
+      final smoked = smokedIds.contains(c.id);
+      if (smoked) score *= 0.85;
+      out.add(Reco(c, score, shared, smoked: smoked, inStock: stockIds.contains(c.id)));
+    }
+    out.sort((a, b) {
+      final d = b.sharedTags.length.compareTo(a.sharedTags.length);
+      return d != 0 ? d : b.score.compareTo(a.score);
+    });
+    return _diversify(out, limit);
+  }
+
   /// 특정 시가와 비슷한 시가 (상세)
   List<Reco> similarTo(Cigar base, Set<String> smokedIds, {int limit = 6}) {
     final bt = base.allTags.toSet();

@@ -37,7 +37,7 @@ class _PlacesViewState extends State<PlacesView> {
       if (perm == LocationPermission.denied || perm == LocationPermission.deniedForever) {
         throw tr('위치 권한이 없어요', 'Location permission denied');
       }
-      final p = await Geolocator.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.medium, timeLimit: Duration(seconds: 12)));
+      final p = await Geolocator.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.low, timeLimit: Duration(seconds: 12)));
       setState(() => _me = p);
     } catch (e) {
       if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e is String ? e : tr('위치를 가져오지 못했어요', 'Could not get location'))));

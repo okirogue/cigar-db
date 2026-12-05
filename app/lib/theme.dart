@@ -142,8 +142,9 @@ class NoteChip extends StatelessWidget {
   final bool selected;
   final bool small;
   final bool dashed;
+  final bool picked; // 사용자가 골라 둔 상태 (테두리 강조)
   final VoidCallback? onTap;
-  const NoteChip({super.key, required this.label, this.selected = false, this.small = false, this.dashed = false, this.onTap});
+  const NoteChip({super.key, required this.label, this.selected = false, this.small = false, this.dashed = false, this.picked = false, this.onTap});
   @override
   Widget build(BuildContext context) {
     final fs = small ? 11.0 : 13.0;
@@ -156,9 +157,9 @@ class NoteChip extends StatelessWidget {
         decoration: BoxDecoration(
           color: selected ? C.accent : (dashed ? Colors.transparent : C.chip),
           borderRadius: BorderRadius.circular(8),
-          border: dashed && !selected ? Border.all(color: C.line) : null,
+          border: picked ? Border.all(color: C.accent, width: 2) : (dashed && !selected ? Border.all(color: C.line) : null),
         ),
-        child: Text(label, style: TextStyle(fontSize: fs, color: selected ? Colors.white : (dashed ? C.hint : C.text))),
+        child: Text(label, style: TextStyle(fontSize: fs, fontWeight: picked ? FontWeight.w700 : null, color: selected ? Colors.white : (dashed && !picked ? C.hint : C.text))),
       ),
     );
   }

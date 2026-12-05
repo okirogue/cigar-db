@@ -23,6 +23,8 @@ class BadgesScreen extends StatefulWidget {
 }
 
 class _BadgesScreenState extends State<BadgesScreen> {
+  final Set<String> _pick = {}; // 미각 카드에서 고른 노트 → 추천
+
   static List<(String, double)> get _grades => [
         (tr('입문', 'Beginner'), 0.0),
         (tr('애호가', 'Enthusiast'), 0.05),
@@ -245,9 +247,53 @@ class _BadgesScreenState extends State<BadgesScreen> {
                   SubText(g.name, size: 11),
                   const SizedBox(height: 4),
                   Wrap(spacing: 6, runSpacing: 6, children: [
-                    for (final t in g.tags) NoteChip(label: t.name, small: true, selected: tasted.contains(t.id), dashed: !tasted.contains(t.id)),
+                    for (final t in g.tags)
+                      NoteChip(
+                        label: t.name,
+                        small: true,
+                        selected: tasted.contains(t.id),
+                        dashed: !tasted.contains(t.id),
+                        picked: _pick.contains(t.id),
+                        onTap: () => setState(() => _pick.contains(t.id) ? _pick.remove(t.id) : _pick.add(t.id)),
+                      ),
                   ]),
                   const SizedBox(height: 8),
+                ],
+                // 고른 노트로 시가 찾기 (기록 없어도 됨)
+                if (_pick.isEmpty)
+                  Row(children: [
+                    const Icon(Icons.touch_app_outlined, size: 14, color: C.hint),
+                    const SizedBox(width: 6),
+                    Expanded(child: SubText(tr('노트를 누르면 그 노트가 나는 시가를 찾아줘요', 'Tap notes to find cigars with those notes'), size: 12)),
+                    if (st.profile != null && st.profile!.ready)
+                      TextButton(
+                        style: TextButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8), minimumSize: Size.zero, tapTargetSize: MaterialTapTargetSize.shrinkWrap),
+                        onPressed: () => setState(() => _pick.addAll(st.profile!.topTags(4))),
+                        child: Text(tr('내 취향으로', 'My top notes'), style: const TextStyle(fontSize: 12)),
+                      ),
+                  ])
+                else ...[
+                  const Divider(height: 20),
+                  Row(children: [
+                    const Icon(Icons.search, size: 14, color: C.accent),
+                    const SizedBox(width: 6),
+                    Expanded(
+                      child: Text(tr('${_pick.map(repo.tagName).join('·')} 나는 시가', 'Cigars with ${_pick.map(repo.tagName).join(' · ')}'),
+                          style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: C.accent), maxLines: 2, overflow: TextOverflow.ellipsis),
+                    ),
+                    TextButton(
+                      style: TextButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 8), minimumSize: Size.zero, tapTargetSize: MaterialTapTargetSize.shrinkWrap),
+                      onPressed: () => setState(() => _pick.clear()),
+                      child: Text(tr('지우기', 'Clear'), style: const TextStyle(fontSize: 12)),
+                    ),
+                  ]),
+                  const SizedBox(height: 8),
+                  Builder(builder: (_) {
+                    final stockIds = st.allStock.where((x) => x.qty > 0).map((x) => x.cigarId).toSet();
+                    final found = Recommender(repo).byTags(_pick, smoked, limit: 10, stockIds: stockIds);
+                    if (found.isEmpty) return SubText(tr('이 조합이 다 나는 시가는 아직 없어요 — 노트를 줄여보세요', 'No cigar has all of these yet — try fewer notes'), size: 12);
+                    return Column(children: [for (final r in found) _RecoRow(r: r, repo: repo)]);
+                  }),
                 ],
                 if (gotTaste.isNotEmpty) ...[
                   Wrap(spacing: 8, runSpacing: 8, children: [
