@@ -5,7 +5,7 @@ class Place {
   final String id;
   final String name; // 현지어 상호명
   final String nameEn; // 영문 표기 (없으면 name)
-  final List<String> kinds; // bar | lounge | cafe
+  final List<String> kinds; // bar | lounge | cafe | shop
   final List<String> smoking; // indoor | outdoor
   final String sells; // yes | no | unknown
   final String country; // ISO 2자리 (KR, US, ID …)

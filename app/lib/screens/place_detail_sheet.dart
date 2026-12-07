@@ -21,6 +21,7 @@ String kindLabel(String k) => switch (k) {
       'bar' => tr('시가 바', 'Cigar bar'),
       'lounge' => tr('라운지', 'Lounge'),
       'cafe' => tr('카페', 'Café'),
+      'shop' => tr('시가 샵', 'Cigar shop'),
       _ => k,
     };
 

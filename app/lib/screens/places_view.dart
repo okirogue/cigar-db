@@ -23,7 +23,7 @@ class _PlacesViewState extends State<PlacesView> {
   final repo = PlaceRepo.instance;
   Position? _me; // 내 주변 모드일 때 좌표
   bool _locating = false;
-  String _kind = ''; // '' | bar | lounge | cafe
+  String _kind = ''; // '' | bar | lounge | cafe | shop
 
   Future<void> _near() async {
     if (_me != null) {
@@ -70,7 +70,7 @@ class _PlacesViewState extends State<PlacesView> {
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20),
         child: Row(children: [
-          for (final (k, label) in [('', tr('전체', 'All')), ('bar', tr('바', 'Bar')), ('lounge', tr('라운지', 'Lounge')), ('cafe', tr('카페', 'Café'))]) ...[
+          for (final (k, label) in [('', tr('전체', 'All')), ('bar', tr('바', 'Bar')), ('lounge', tr('라운지', 'Lounge')), ('cafe', tr('카페', 'Café')), ('shop', tr('샵', 'Shop'))]) ...[
             PillChip(label: label, selected: _kind == k, onTap: () => setState(() => _kind = k)),
             const SizedBox(width: 6),
           ],
@@ -190,7 +190,7 @@ class _PlaceRow extends StatelessWidget {
                 width: 40,
                 height: 40,
                 decoration: BoxDecoration(color: C.thumb, borderRadius: BorderRadius.circular(10)),
-                child: Icon(p.kinds.contains('cafe') && p.kinds.length == 1 ? Icons.local_cafe_outlined : Icons.local_bar_outlined, color: C.accent, size: 20),
+                child: Icon(p.kinds.length == 1 && p.kinds.first == 'cafe' ? Icons.local_cafe_outlined : (p.kinds.length == 1 && p.kinds.first == 'shop' ? Icons.storefront_outlined : Icons.local_bar_outlined), color: C.accent, size: 20),
               ),
               const SizedBox(width: 12),
               Expanded(
