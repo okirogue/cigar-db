@@ -333,5 +333,1250 @@
   "rating_count": 0,
   "added": "2026-11-30",
   "source": "owner"
+ },
+ {
+  "id": "kr-seoul-resolver-apgujeong",
+  "name": "레솔베르 시가바 압구정점",
+  "name_en": "Resolver Cigar Bar Apgujeong",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5246742,
+  "lng": 127.0409826,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5246742,127.0409826&query_place_id=ChIJ682M83ekfDURoIxAwbdHIO8",
+  "address": "서울 강남구 도산대로57길 13-4",
+  "phone": "02-3446-5546",
+  "note": "시가 매장 + 라운지 본점. 쿠반·논쿠반 폭넓음. 12:00~03:00(일 ~02:00)",
+  "note_en": "Flagship cigar shop & lounge, wide Cuban and non-Cuban selection. 12pm–3am (Sun to 2am)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-pierre-cigar-club-itaewon",
+  "name": "피에르 시가 클럽 (이태원)",
+  "name_en": "Pierre Cigar Club",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5432528,
+  "lng": 126.9903841,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5432528,126.9903841&query_place_id=ChIJsdHf_E2ifDUR2aaAQXLrsH0",
+  "address": "서울 용산구 소월로38길 25 4층",
+  "phone": "02-790-4523",
+  "note": "아바노스 공식 수입사 직영. 쿠반 위주, 남산 뷰. 12:00~03:00(일·월 ~24:00)",
+  "note_en": "Run by the official Habanos importer; mostly Cuban, Namsan view. 12pm–3am (Sun/Mon to midnight)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-thebacco-seolleung",
+  "name": "더바코 선릉점",
+  "name_en": "THEBACCO Seolleung",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.507025,
+  "lng": 127.0463954,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.507025,127.0463954&query_place_id=ChIJmZ7CcbulfDURyRgIdRME-FE",
+  "address": "서울 강남구 선릉로 537 미네르바빌딩 B1",
+  "phone": "02-567-0951",
+  "note": "논쿠반 위주, 로키파텔 재고 많음. 자체 블렌딩 시가 판매. 18:00~02:00, 일 휴무",
+  "note_en": "Mostly non-Cuban, big Rocky Patel selection, own house blend. 6pm–2am, closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-la-nube",
+  "name": "라누베",
+  "name_en": "La Nube",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5335404,
+  "lng": 126.992911,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5335404,126.992911&query_place_id=ChIJqWhzC0qifDURCjWHQKkyPkc",
+  "address": "서울 용산구 이태원로20가길 13",
+  "phone": "0507-1345-0951",
+  "note": "이태원 시가 라운지. 위스키·럼·꼬냑. 17:00~24:00(토 14:00~), 일 휴무",
+  "note_en": "Itaewon cigar lounge; whisky, rum, cognac. 5pm–midnight (Sat from 2pm), closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-burn-cigar-bar",
+  "name": "번 시가 바 & 라운지",
+  "name_en": "Burn Cigar Bar & Lounge",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5386442,
+  "lng": 126.9878343,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5386442,126.9878343&query_place_id=ChIJ-anBw0iifDURKT_iPXK3sJw",
+  "address": "서울 용산구 회나무로 11",
+  "phone": "02-794-8077",
+  "note": "경리단길, 라이브 재즈. 개인 시가 커팅비 3만원. 12:00~03:00(금·토 ~04:00)",
+  "note_en": "Gyeongnidan-gil, live jazz. BYO cutting fee ₩30,000. 12pm–3am (Fri/Sat to 4am)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-the-booze-hannam",
+  "name": "더부즈 한남",
+  "name_en": "The Booze Hannam",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5351798,
+  "lng": 127.0099054,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5351798,127.0099054&query_place_id=ChIJ5dWdWSajfDURSXxiF4DCM5M",
+  "address": "서울 용산구 한남동 31-5",
+  "phone": "",
+  "note": "스피크이지 위스키 바. 흡연 가능, 개인 시가 가능, 시가 차지 없음. 20:00~02:00",
+  "note_en": "Speakeasy whisky bar. Smoking OK, BYO cigar, no cigar charge. 8pm–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-blind-pig",
+  "name": "블라인드 피그",
+  "name_en": "The Blind Pig",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.533177,
+  "lng": 127.0050142,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.533177,127.0050142&query_place_id=ChIJiX1o1rajfDUR1c2klGqHRjg",
+  "address": "서울 용산구 대사관로 62 지하1층",
+  "phone": "",
+  "note": "한남동 위스키 바. 흡연 가능, 개인 시가 가능, 시가 판매 없음. 18:00~02:00",
+  "note_en": "Hannam whisky bar. Smoking OK, BYO cigar, no cigar sales. 6pm–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-idenhouse",
+  "name": "아이덴하우스",
+  "name_en": "Idenhouse",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.53421,
+  "lng": 127.008636,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.53421,127.008636&query_place_id=ChIJZQZCNZmjfDURpXRZ1mv_ubM",
+  "address": "서울 용산구 독서당로 73 지하1층",
+  "phone": "02-732-0012",
+  "note": "한남동 라이브 재즈 바. 시가 취급. 19:00~02:00(금·토 ~03:00)",
+  "note_en": "Hannam live-jazz bar, carries cigars. 7pm–2am (Fri/Sat to 3am)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-tara",
+  "name": "타라",
+  "name_en": "TARA",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5185271,
+  "lng": 127.0240994,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5185271,127.0240994&query_place_id=ChIJidPXdOyjfDURGyS2fr9nsNY",
+  "address": "서울 강남구 도산대로15길 6",
+  "phone": "02-544-9587",
+  "note": "위스키·칵테일 바, 시가 판매. 개인 시가 커팅비 1만원. 19:00~03:00, 일 휴무",
+  "note_en": "Whisky & cocktail bar, sells cigars. BYO cutting fee ₩10,000. 7pm–3am, closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-ash-and-bloom",
+  "name": "애쉬앤블룸",
+  "name_en": "Ash & Bloom",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5556851,
+  "lng": 126.9277585,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5556851,126.9277585&query_place_id=ChIJVVVVVcCYfDUR5uEXAL845nk",
+  "address": "서울 마포구 와우산로29길 44 2·3층",
+  "phone": "010-8975-1591",
+  "note": "홍대 위스키 바. 첫 스틱 커팅비 2만원, 주류 2잔째부터 1만원 할인. 흡연은 21시 이후 아래층. 19:00~02:00(금~일 18:00~)",
+  "note_en": "Hongdae whisky bar. First-stick cutting fee ₩20,000 (₩10,000 off from 2nd drink); smoking downstairs after 9pm. 7pm–2am (Fri–Sun from 6pm)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-pas-tobacco-hq",
+  "name": "파스타바코 본점",
+  "name_en": "PAS Tobacco HQ",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5593028,
+  "lng": 126.9263614,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5593028,126.9263614&query_place_id=ChIJ45JGoKuZfDURizjukQcZxfM",
+  "address": "서울 마포구 동교동 147-2 조광빌딩 1층",
+  "phone": "",
+  "note": "시가·파이프·롤링타바코 전문점 본점. 11:00~21:00",
+  "note_en": "PAS Tobacco main store: cigars, pipes, rolling tobacco. 11am–9pm",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-pas-tobacco-sangsu",
+  "name": "파스타바코 상수",
+  "name_en": "PAS Tobacco Sangsu",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5479333,
+  "lng": 126.9214688,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5479333,126.9214688&query_place_id=ChIJn1YhXOGZfDURhf6e_QcaIzQ",
+  "address": "서울 마포구 독막로 73",
+  "phone": "0507-1328-6328",
+  "note": "시가·파이프 담배 판매, 흡연실 있음. 12:00~24:00",
+  "note_en": "Cigars and pipe tobacco, smoking room on site. 12pm–midnight",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-pas-tobacco-gangdong",
+  "name": "파스타바코 강동총판",
+  "name_en": "PAS Tobacco Gangdong",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.522209,
+  "lng": 127.133325,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.522209,127.133325&query_place_id=ChIJJ6OvsPOvfDURgJi3z6u11qY",
+  "address": "서울 강동구 성내동 449-15 1층 6호",
+  "phone": "02-474-3010",
+  "note": "시가·파이프 판매. 11:00~20:00, 일 휴무",
+  "note_en": "Cigars and pipes. 11am–8pm, closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-pas-tobacco-jangan",
+  "name": "파스타바코 장안점(동대문구총판)",
+  "name_en": "PAS Tobacco Jangan",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5743801,
+  "lng": 127.0672663,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5743801,127.0672663&query_place_id=ChIJUaTv5ju7fDURVWsjF-MEADE",
+  "address": "서울 동대문구 한천로 152",
+  "phone": "02-2242-2683",
+  "note": "시가·파이프·롤링타바코. 시연 가능한 작은 공간 있음. 11:00~22:00(주말 13:00~21:00)",
+  "note_en": "Cigars, pipes, rolling tobacco; small tasting space. 11am–10pm (weekends 1–9pm)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-paper-street",
+  "name": "페이퍼스트릿",
+  "name_en": "Paper Street",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.5913649,
+  "lng": 126.9480217,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5913649,126.9480217&query_place_id=ChIJc3ui-piZfDURm6RWdI6-IwI",
+  "address": "서울 서대문구 세무서10길 15",
+  "phone": "010-5021-5366",
+  "note": "시가 판매점",
+  "note_en": "Cigar shop",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-seoul-renoir",
+  "name": "르누아르",
+  "name_en": "Renoir",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "서울",
+  "city_en": "Seoul",
+  "lat": 37.6060575,
+  "lng": 126.9608158,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.6060575,126.9608158",
+  "address": "서울 은평구 (불광동 인근)",
+  "phone": "",
+  "note": "시가 취급 바 — 상세 정보 미확인",
+  "note_en": "Bar carrying cigars — details unverified",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-bundang-resolver",
+  "name": "레솔베르 시가바 분당점",
+  "name_en": "Resolver Cigar Bar Bundang",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "성남",
+  "city_en": "Seongnam",
+  "lat": 37.3678648,
+  "lng": 127.1057043,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.3678648,127.1057043&query_place_id=ChIJA3khio5ZezURW0b1v2jKySA",
+  "address": "경기 성남시 분당구 정자일로 197 2층",
+  "phone": "010-9776-5546",
+  "note": "정자동 시가 매장 + 라운지. 16:00~02:00",
+  "note_en": "Jeongja-dong cigar shop & lounge. 4pm–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-bundang-puff-cigar-bar",
+  "name": "퍼프 시가바",
+  "name_en": "Puff Cigar Bar",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "성남",
+  "city_en": "Seongnam",
+  "lat": 37.389897,
+  "lng": 127.084449,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.389897,127.084449&query_place_id=ChIJWYb0bGBYezURiMD9QYEB4l4",
+  "address": "경기 성남시 분당구 운중동 1033-5 1층",
+  "phone": "010-9770-9311",
+  "note": "판교 운중동. 13:00~01:00",
+  "note_en": "Pangyo Unjung-dong. 1pm–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-suwon-daily-cigar",
+  "name": "데일리시가 (수원)",
+  "name_en": "Daily Cigar Suwon",
+  "kinds": [
+   "bar",
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "수원",
+  "city_en": "Suwon",
+  "lat": 37.244838,
+  "lng": 127.051157,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.244838,127.051157&query_place_id=ChIJi8u2kHxFezURIYmioFzfO7U",
+  "address": "경기 수원시 영통구 덕영대로 1470 104호",
+  "phone": "031-8043-8880",
+  "note": "주류·시가 판매. 개인 시가 스틱당 1.5만원(음료·사이드 제공). 13:00~24:00(주말 14:00~)",
+  "note_en": "Sells cigars & drinks. BYO ₩15,000/stick incl. drink & side. 1pm–midnight (weekends from 2pm)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-suwon-reforma",
+  "name": "리포르마",
+  "name_en": "Reforma",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "수원",
+  "city_en": "Suwon",
+  "lat": 37.2649432,
+  "lng": 127.0299464,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.2649432,127.0299464&query_place_id=ChIJFUmuRrZDezURUGF8CEnNf2s",
+  "address": "경기 수원시 팔달구 인계동 1031-4",
+  "phone": "031-234-4254",
+  "note": "수원 시가 바. 테이블 차지 있음, 개인 시가 불가. 18:00~02:00(금·토 ~03:00)",
+  "note_en": "Suwon cigar bar. Table charge, no BYO. 6pm–2am (Fri/Sat to 3am)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-pyeongtaek-resolver",
+  "name": "레솔베르 평택점",
+  "name_en": "Resolver Pyeongtaek",
+  "kinds": [
+   "bar",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "평택",
+  "city_en": "Pyeongtaek",
+  "lat": 36.9578744,
+  "lng": 127.0456022,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.9578744,127.0456022&query_place_id=ChIJN_pK3agjezURyrFMRr1reEE",
+  "address": "경기 평택시 팽성읍 안정로 6 1층",
+  "phone": "070-8864-5546",
+  "note": "캠프 험프리스 인근. 시가 판매·흡연, 커피·위스키·칵테일. 12:00~01:00(금·토 ~02:00)",
+  "note_en": "Near Camp Humphreys. Cigars, coffee, whisky, cocktails. 12pm–1am (Fri/Sat to 2am)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-ansan-cafe-namu",
+  "name": "카페 나무 (안산)",
+  "name_en": "Cafe Namu Ansan",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "안산",
+  "city_en": "Ansan",
+  "lat": 37.3086885,
+  "lng": 126.8282918,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.3086885,126.8282918&query_place_id=ChIJibVrBvluezURK3AjqspgSvU",
+  "address": "경기 안산시 단원구 고잔동 716-5",
+  "phone": "031-414-0263",
+  "note": "루프탑·야외석 흡연 가능 카페. 12:30~01:00",
+  "note_en": "Cafe with rooftop/outdoor smoking seats. 12:30pm–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-gongju-daily-cigar",
+  "name": "데일리시가 (공주)",
+  "name_en": "Daily Cigar Gongju",
+  "kinds": [
+   "bar",
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "공주",
+  "city_en": "Gongju",
+  "lat": 36.5077024,
+  "lng": 126.979066,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.5077024,126.979066",
+  "address": "충남 공주시 (좌표 기준)",
+  "phone": "",
+  "note": "필리핀 시가 판매. 입장료 1.5만원(웰컴드링크·사이드). 판매 13:00~01:00, 흡연 라운지 18:00~01:00",
+  "note_en": "Philippine cigars. ₩15,000 entry incl. welcome drink & side. Sales 1pm–1am, lounge 6pm–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-yeongdong-cigar-bar-namu",
+  "name": "시가바 나무 (영동)",
+  "name_en": "Cigar Bar Namu Yeongdong",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "영동",
+  "city_en": "Yeongdong",
+  "lat": 36.3156614,
+  "lng": 127.9486695,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.3156614,127.9486695",
+  "address": "충북 영동군 (좌표 기준)",
+  "phone": "",
+  "note": "구매·흡연·개인 시가·개인 위스키 가능. 테이블 차지 1만원(+개인 시가 1만원), 차지 내면 음료 무료",
+  "note_en": "Buy/smoke/BYO cigar & whisky. Table charge ₩10,000 (+₩10,000 BYO cigar); soft drink included",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-chungju-cafe-leche",
+  "name": "카페레체 (충주)",
+  "name_en": "Cafe Leche Chungju",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "충주",
+  "city_en": "Chungju",
+  "lat": 36.5627451,
+  "lng": 127.9635047,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.5627451,127.9635047",
+  "address": "충북 충주시 (좌표 기준)",
+  "phone": "",
+  "note": "루프탑 흡연 가능 카페",
+  "note_en": "Cafe with rooftop smoking",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-daejeon-sol-ciel-24h",
+  "name": "쏠르씨엘 24H 카페",
+  "name_en": "Sol Ciel 24H Cafe",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "대전",
+  "city_en": "Daejeon",
+  "lat": 36.3587103,
+  "lng": 127.3424974,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.3587103,127.3424974&query_place_id=ChIJsWJls5JLZTURPCU8tOtDiBM",
+  "address": "대전 유성구 봉명동 605-1",
+  "phone": "",
+  "note": "24시간 카페, 흡연 가능",
+  "note_en": "24-hour cafe, smoking allowed",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-daejeon-sol-ciel",
+  "name": "쏠르씨엘",
+  "name_en": "Sol Ciel",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "대전",
+  "city_en": "Daejeon",
+  "lat": 36.3515604,
+  "lng": 127.3887852,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.3515604,127.3887852",
+  "address": "대전 (좌표 기준)",
+  "phone": "",
+  "note": "흡연 가능 카페",
+  "note_en": "Cafe, smoking allowed",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-jeonju-maltpick",
+  "name": "몰트픽",
+  "name_en": "Maltpick",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "전주",
+  "city_en": "Jeonju",
+  "lat": 35.8183583,
+  "lng": 127.1388242,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.8183583,127.1388242&query_place_id=ChIJ1QBIDLclcDURHVSJ5x8Byb4",
+  "address": "전북 전주시 완산구 전주천동로 246 2층",
+  "phone": "0507-1327-2244",
+  "note": "위스키·칵테일 바, 시가 취급. 19:00~02:00, 월 휴무",
+  "note_en": "Whisky & cocktail bar carrying cigars. 7pm–2am, closed Mon",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-gwangju-cafe-an",
+  "name": "어느멋진날카페안",
+  "name_en": "Cafe An",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "광주",
+  "city_en": "Gwangju",
+  "lat": 35.1526155,
+  "lng": 126.9272225,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1526155,126.9272225",
+  "address": "광주 (좌표 기준)",
+  "phone": "",
+  "note": "야외석 흡연 가능 카페, 시가 판매 없음",
+  "note_en": "Cafe with outdoor smoking seats, no cigar sales",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-gwangju-terrace-unam",
+  "name": "테라스 운암점",
+  "name_en": "Terrace Unam",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "광주",
+  "city_en": "Gwangju",
+  "lat": 35.1754665,
+  "lng": 126.8733754,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1754665,126.8733754",
+  "address": "광주 북구 동운로213번길 27-1",
+  "phone": "",
+  "note": "야외 테라스 흡연 가능 카페, 시가 판매 없음",
+  "note_en": "Cafe with outdoor terrace smoking, no cigar sales",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-gwangyang-peulusyeon",
+  "name": "프루션",
+  "name_en": "Peulusyeon",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "광양",
+  "city_en": "Gwangyang",
+  "lat": 34.9723786,
+  "lng": 127.5790785,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=34.9723786,127.5790785&query_place_id=ChIJjcMr6o0NbjURrJmsiNm88n0",
+  "address": "전남 광양시 광양읍 칠성리 942-9",
+  "phone": "",
+  "note": "야외 흡연 가능 테이블 있는 카페",
+  "note_en": "Cafe with outdoor smoking tables",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-daegu-slow-den",
+  "name": "슬로우덴",
+  "name_en": "Slow Den",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "대구",
+  "city_en": "Daegu",
+  "lat": 35.8649425,
+  "lng": 128.6008107,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.8649425,128.6008107&query_place_id=ChIJvaajM6bjZTURsoOZQipA5EU",
+  "address": "대구 중구 공평로4길 16-9",
+  "phone": "053-284-6884",
+  "note": "삼덕동 칵테일·와인 바. 시가 판매, 개인 시가 차지 1만원. 19:00~03:00",
+  "note_en": "Samdeok-dong cocktail & wine bar. Sells cigars, BYO charge ₩10,000. 7pm–3am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-casa-habano",
+  "name": "Casa Habano Busan",
+  "name_en": "Casa Habano Busan",
+  "kinds": [
+   "lounge",
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1606484,
+  "lng": 129.1709567,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1606484,129.1709567&query_place_id=ChIJj0NvKaCNaDURvQGfcG6UUB4",
+  "address": "부산 해운대구 달맞이길62번길 8-1",
+  "phone": "051-746-6962",
+  "note": "달맞이길 시가 클럽. 쿠반 폭넓음, 라운지 차지 있음(개인 시가 5만원). 17:00~24:00(일 16~23시), 월 휴무",
+  "note_en": "Dalmaji-gil cigar club, wide Cuban range, lounge fee (BYO ₩50,000). 5pm–midnight (Sun 4–11pm), closed Mon",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-casa-busano-haeundae",
+  "name": "까사 부사노 해운대점",
+  "name_en": "Casa Busano Haeundae",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1624635,
+  "lng": 129.1601466,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1624635,129.1601466&query_place_id=ChIJmVcT316NaDUREDvrqjcFI_4",
+  "address": "부산 해운대구 구남로 17 1층",
+  "phone": "0507-1321-6349",
+  "note": "카페. 시가 구매 후 흡연 가능, 개인 시가 불가. 08:30~02:00",
+  "note_en": "Cafe. Smoke cigars bought on site, no BYO. 8:30am–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-casa-busano-gwangan",
+  "name": "까사 부사노 광안점",
+  "name_en": "Casa Busano Gwangan",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1506006,
+  "lng": 129.1159502,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1506006,129.1159502&query_place_id=ChIJ2UyBizXtaDUR3SG5WpsgI2M",
+  "address": "부산 수영구 광안해변로 179",
+  "phone": "",
+  "note": "카페. 시가 판매 O, 흡연 X. 08:30~02:00",
+  "note_en": "Cafe. Sells cigars, no smoking. 8:30am–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-the-booze-haeundae",
+  "name": "더부즈 해운대",
+  "name_en": "The Booze Haeundae",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1622939,
+  "lng": 129.1589405,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1622939,129.1589405&query_place_id=ChIJL-iCXkCNaDURszVoCTuzyMk",
+  "address": "부산 해운대구 구남로12번길 13 지하1층",
+  "phone": "051-711-9329",
+  "note": "스피크이지 바. 시가 판매·흡연, 개인 시가 가능, 시가 차지 없음(테이블 차지 1만원). 20:00~02:00",
+  "note_en": "Speakeasy bar. Sells cigars, BYO OK, no cigar charge (table charge ₩10,000). 8pm–2am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-cornerstone",
+  "name": "코너스톤",
+  "name_en": "Cornerstone",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1530798,
+  "lng": 129.1172281,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1530798,129.1172281&query_place_id=ChIJMfZzxSjtaDURiqlCj-Rfy0w",
+  "address": "부산 수영구 광남로130번길 9 2층",
+  "phone": "0507-1344-0770",
+  "note": "광안리 바. 구매·흡연·개인 시가 가능(개인 시가 차지 1만원). 19:00~04:00",
+  "note_en": "Gwangalli bar. Buy/smoke/BYO (BYO charge ₩10,000). 7pm–4am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-woodside-old-man",
+  "name": "우드사이드 (디 올드맨)",
+  "name_en": "Woodside (The Old Man)",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1527671,
+  "lng": 129.0575962,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1527671,129.0575962",
+  "address": "부산 부산진구 서면로 23 미소미빌딩 6F",
+  "phone": "",
+  "note": "칵테일·위스키 바, 시가 취급. 개인 시가 차지 1만원(시가만 필 시 개비당 1만원, 주류 주문 시 1만원)",
+  "note_en": "Cocktail & whisky bar carrying cigars. BYO charge ₩10,000 (per stick without drinks)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-classy-cigar",
+  "name": "클래시 시가",
+  "name_en": "Classy Cigar Shop",
+  "kinds": [
+   "shop",
+   "lounge"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1021189,
+  "lng": 129.0284974,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1021189,129.0284974&query_place_id=ChIJ56bnSufpaDURCl1X-7l3bmM",
+  "address": "부산 중구 중구로48번길 8 1층",
+  "phone": "051-257-7005",
+  "note": "자갈치역 인근 시가·파이프 전문점. 2층 무료 흡연 공간(1층에 미리 말하기). 11:00~19:00(주말 12:00~), 목 휴무",
+  "note_en": "Cigar & pipe shop near Jagalchi; free 2F smoking room (ask at 1F). 11am–7pm (weekends from noon), closed Thu",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-pas-tobacco-choeup",
+  "name": "파스타바코 초읍",
+  "name_en": "PAS Tobacco Choeup",
+  "kinds": [
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1774238,
+  "lng": 129.052462,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1774238,129.052462&query_place_id=ChIJnZFsf33raDURGer__OUwnRE",
+  "address": "부산 부산진구 성지로83번길 24",
+  "phone": "",
+  "note": "쿠반·논쿠반 시가, 롤링타바코. 흡연 공간 있음. 12:00~21:00(일 ~18:00)",
+  "note_en": "Cuban & non-Cuban cigars, rolling tobacco, smoking space. 12–9pm (Sun to 6pm)",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-auriver",
+  "name": "아우리버 와인 & 핸드드립",
+  "name_en": "Auriver",
+  "kinds": [
+   "bar",
+   "cafe"
+  ],
+  "smoking": [
+   "indoor",
+   "outdoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1433399,
+  "lng": 129.0601537,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1433399,129.0601537&query_place_id=ChIJn4QIKIPraDURg5DH3lqii-g",
+  "address": "부산 부산진구 골드테마길 36",
+  "phone": "0507-1386-3068",
+  "note": "와인·핸드드립 카페 바. 시가 판매·흡연, 개인 시가 가능(커팅비 확인). 야외 테라스. 11:00~01:00, 일 휴무",
+  "note_en": "Wine & hand-drip cafe bar. Sells cigars, BYO (fee TBC), outdoor terrace. 11am–1am, closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-cong-caphe-seomyeon",
+  "name": "콩카페 부산서면점",
+  "name_en": "Cong Caphe Seomyeon",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1545908,
+  "lng": 129.0618075,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1545908,129.0618075&query_place_id=ChIJKzJeeX7raDURlr8RRLUBRz4",
+  "address": "부산 부산진구 중앙대로692번길 45 1·3층",
+  "phone": "0507-1319-0384",
+  "note": "베트남 카페. 4층 흡연 가능. 10:30~01:00",
+  "note_en": "Vietnamese cafe, smoking on 4F. 10:30am–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-taco-pop-tia",
+  "name": "타코팝 바이 티아",
+  "name_en": "Taco Pop by Tia",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "unknown",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.0996999,
+  "lng": 129.0258183,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.0996999,129.0258183&query_place_id=ChIJrz8aE3bpaDURYnj8XhVBc6g",
+  "address": "부산 중구 부평동2가 27-3",
+  "phone": "051-256-7663",
+  "note": "크래프트 비어 펍. 야외 테이블 흡연 가능. 17:00~24:00",
+  "note_en": "Craft beer pub, smoking at outdoor tables. 5pm–midnight",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-baro",
+  "name": "바로",
+  "name_en": "Baro",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1609277,
+  "lng": 129.1242744,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1609277,129.1242744",
+  "address": "부산 수영구 (광안리, 좌표 기준)",
+  "phone": "",
+  "note": "시가 바. 구매·흡연 가능, 개인 시가 콜키지 1만원, 매장 시가 구매 시 기본 음료 제공",
+  "note_en": "Cigar bar. BYO corkage ₩10,000; drink included with cigar purchase",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-soltidog",
+  "name": "솔티독",
+  "name_en": "Soltidog",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [],
+  "sells": "yes",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1547684,
+  "lng": 129.1320827,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1547684,129.1320827&query_place_id=ChIJg743GFaNaDURosUL-By-TGY",
+  "address": "부산 수영구 민락수변로 105 바다산책프라자 지하1층",
+  "phone": "010-3030-3588",
+  "note": "민락 칵테일 바, 시가 취급. 18:30~02:30, 일·월 휴무",
+  "note_en": "Millak cocktail bar carrying cigars. 6:30pm–2:30am, closed Sun/Mon",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-busan-compose-deokpo",
+  "name": "컴포즈커피 덕포점",
+  "name_en": "Compose Coffee Deokpo",
+  "kinds": [
+   "cafe"
+  ],
+  "smoking": [
+   "outdoor"
+  ],
+  "sells": "no",
+  "country": "KR",
+  "city": "부산",
+  "city_en": "Busan",
+  "lat": 35.1724681,
+  "lng": 128.9831441,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=35.1724681,128.9831441",
+  "address": "부산 사상구 (덕포, 좌표 기준)",
+  "phone": "",
+  "note": "야외 흡연실 있는 프랜차이즈 카페",
+  "note_en": "Chain cafe with outdoor smoking room",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "kr-jeju-bar-musk",
+  "name": "바 머스크",
+  "name_en": "Bar Musk",
+  "kinds": [
+   "bar"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "unknown",
+  "country": "KR",
+  "city": "서귀포",
+  "city_en": "Seogwipo",
+  "lat": 33.2457162,
+  "lng": 126.5637828,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=33.2457162,126.5637828&query_place_id=ChIJLx1V1RtTDDURDL57UKObOxw",
+  "address": "제주 서귀포시 서귀동 511-1 라산빌딩 1층",
+  "phone": "010-4714-4654",
+  "note": "서귀포 칵테일 바, 시가 흡연 가능. 20:00~02:00, 일 휴무",
+  "note_en": "Seogwipo cocktail bar, cigar-friendly. 8pm–2am, closed Sun",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
+ },
+ {
+  "id": "tw-taipei-coachman-cigar-club",
+  "name": "Coachman Cigar Club 馬夫雪茄館",
+  "name_en": "Coachman Cigar Club",
+  "kinds": [
+   "lounge",
+   "shop"
+  ],
+  "smoking": [
+   "indoor"
+  ],
+  "sells": "yes",
+  "country": "TW",
+  "city": "타이베이",
+  "city_en": "Taipei",
+  "lat": 25.0545344,
+  "lng": 121.5231332,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=25.0545344,121.5231332&query_place_id=ChIJrfYrZZmpQjQRRLW8-Jz4xUs",
+  "address": "No. 3, Lane 45, Sec. 2, Zhongshan N Rd, Zhongshan Dist., Taipei",
+  "phone": "+886 2 2511 7711",
+  "note": "중산역 인근 시가 샵 + 2층 라운지. 근방에서 시가 종류 가장 다양. 14:00~01:00",
+  "note_en": "Cigar shop with upstairs lounge near Zhongshan; widest selection in the area. 2pm–1am",
+  "rating": null,
+  "rating_count": 0,
+  "added": "2026-12-07",
+  "source": "import:mymap"
  }
 ]
