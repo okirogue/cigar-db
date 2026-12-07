@@ -64,7 +64,10 @@ class Place {
 
   /// 구글맵 열기 URL (앱 설치돼 있으면 앱으로, 아니면 웹)
   /// 네이버지도: 등록된 링크가 있으면 그걸, 없어도 한국 장소면 상호명 검색으로 연다
-  String? get naverLink => (naverUrl != null && naverUrl!.isNotEmpty) ? naverUrl : (country == 'KR' ? 'https://map.naver.com/p/search/${Uri.encodeComponent(name)}' : null);
+  /// 네이버지도: DB에 링크가 있으면 그걸, 없으면 이름 검색을 그 좌표 중심으로 (같은 이름 다른 가게로 튀지 않게)
+  String? get naverLink => (naverUrl != null && naverUrl!.isNotEmpty)
+      ? naverUrl
+      : (country == 'KR' ? 'https://map.naver.com/p/search/${Uri.encodeComponent(name)}?c=$lng,$lat,16,0,0,0,dh' : null);
   String get mapsLink => mapsUrl ?? 'https://www.google.com/maps/search/?api=1&query=${lat.toStringAsFixed(6)},${lng.toStringAsFixed(6)}';
 
   /// 두 좌표 사이 거리 (km, 하버사인)
