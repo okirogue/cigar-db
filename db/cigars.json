@@ -111746,5 +111746,88 @@
     "aliases": [
       "Bespoke Maduro Demi 40"
     ]
+  },
+  "florida-man-connecticut": {
+    "id": "florida-man-connecticut",
+    "brand": "Florida Man",
+    "name": "Connecticut",
+    "notes": {
+      "official": [
+        "spice",
+        "pepper",
+        "floral",
+        "cream",
+        "hay",
+        "earth",
+        "coffee"
+      ],
+      "review": [
+        "pepper",
+        "nuts",
+        "cream",
+        "cinnamon",
+        "almond",
+        "citrus"
+      ]
+    },
+    "note_sources": [
+      {
+        "source": "shop:fieldsupply",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "floral",
+          "cream",
+          "hay",
+          "earth",
+          "coffee"
+        ],
+        "text": "Florida Man Connecticut — CigarPage 브랜드, Tabacalera Pages(Raymond Pages, Estelí, 니카라과). Connecticut 래퍼, 니카라과 바인더/롱필러. Mild-Medium(medium 쪽). 샵 노트: 입술에 spice, 약간의 pepper, 뚜렷한 floral, creamy; hay·earth·coffee. 사이즈 Toro 6x52, Santiago 6.5x52, Papa 6x60, Eminentes 7x44 등.",
+        "confidence": "high",
+        "urls": [
+          "https://www.fieldsupply.com/florida-man.html"
+        ]
+      },
+      {
+        "source": "review:bespokeunit",
+        "vitola": "Santiago",
+        "tags": [
+          "pepper",
+          "nuts",
+          "cream",
+          "cinnamon",
+          "almond",
+          "citrus"
+        ],
+        "text": "Bespoke Unit (Santiago 6.5x52) 5/5: 1/3 black pepper·cashew·oat milk, 2/3 pastry·cinnamon·sea salt, 3/3 marzipan·cream·lemon. 미디엄 바디, 약 90분. 20개입 $75(CigarPage).",
+        "confidence": "high",
+        "urls": [
+          "https://bespokeunit.com/articles/cigars/florida-man-santiago/"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (Tabacalera Pages, Estelí)",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Toro 6x52",
+      "Santiago 6.5x52",
+      "Papa (Gordo) 6x60",
+      "Eminentes (Churchill) 7x44"
+    ],
+    "aliases": [
+      "Florida Man Connecticut Santiago"
+    ],
+    "updated": "2026-12-10"
   }
 }
