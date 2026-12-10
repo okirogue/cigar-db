@@ -111698,12 +111698,15 @@
       "Torpedo 6.5x52",
       "Churchill 7x50",
       "Gordo 5.25x56",
-      "Royal",
+      "Mariscal (Short) 4x56",
+      "Royale (Churchill) 9x60",
       "Redondito"
     ],
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "aliases": [
-      "Don Palomon Merchant Toro"
+      "Don Palomon Merchant Toro",
+      "Don Palomon Merchant Mariscal",
+      "Don Palomon Merchant Royale"
     ]
   },
   "bespoke-maduro": {
