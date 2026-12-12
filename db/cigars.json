@@ -3952,7 +3952,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Connecticut Reserve"
+    ]
   },
   "oliva-flor-corojo": {
     "id": "oliva-flor-corojo",
@@ -3988,7 +3990,9 @@
       ]
     },
     "updated": "2026-10-06",
-    "aliases": []
+    "aliases": [
+      "Olivia Flor Corojo"
+    ]
   },
   "oliva-flor-de-oliva": {
     "id": "oliva-flor-de-oliva",
@@ -4037,7 +4041,9 @@
       "filler": "Dominican"
     },
     "updated": "2026-10-06",
-    "aliases": []
+    "aliases": [
+      "Olivia Flor de Oliva"
+    ]
   },
   "oliva-flor-gold": {
     "id": "oliva-flor-gold",
@@ -4084,7 +4090,8 @@
     },
     "updated": "2026-10-06",
     "aliases": [
-      "Flor de Oliva Gold"
+      "Flor de Oliva Gold",
+      "Olivia Flor Gold"
     ],
     "legacy_ids": [
       "oliva-flor-de-oliva-gold"
@@ -4135,7 +4142,8 @@
     },
     "updated": "2026-10-06",
     "aliases": [
-      "Flor de Oliva Maduro"
+      "Flor de Oliva Maduro",
+      "Olivia Flor Maduro"
     ],
     "legacy_ids": [
       "oliva-flor-de-oliva-maduro"
@@ -4188,7 +4196,8 @@
     },
     "updated": "2026-10-06",
     "aliases": [
-      "Gilberto Oliva Reserva Blanc"
+      "Gilberto Oliva Reserva Blanc",
+      "Olivia Gilberto Blanc"
     ],
     "legacy_ids": [
       "oliva-gilberto-oliva-reserva-blanc"
@@ -4253,7 +4262,8 @@
     },
     "updated": "2026-10-06",
     "aliases": [
-      "gilberto oliva reserva"
+      "gilberto oliva reserva",
+      "Olivia Gilberto Reserva"
     ]
   },
   "oliva-master-blends-3": {
@@ -4322,7 +4332,8 @@
       "cuban": false
     },
     "aliases": [
-      "Master Blends III"
+      "Master Blends III",
+      "Olivia Master Blends 3"
     ],
     "legacy_ids": [
       "oliva-master-blends-iii"
@@ -4364,7 +4375,9 @@
       ]
     },
     "updated": "2026-10-06",
-    "aliases": []
+    "aliases": [
+      "Olivia Serie 6 Maduro"
+    ]
   },
   "oliva-serie-g": {
     "id": "oliva-serie-g",
@@ -4480,7 +4493,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie G"
+    ]
   },
   "oliva-serie-o-maduro": {
     "id": "oliva-serie-o-maduro",
@@ -4540,7 +4555,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie O Maduro"
+    ]
   },
   "oliva-serie-o": {
     "id": "oliva-serie-o",
@@ -4618,7 +4635,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie O"
+    ]
   },
   "oliva-serie-v-maduro": {
     "id": "oliva-serie-v-maduro",
@@ -4700,7 +4719,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie V Maduro"
+    ]
   },
   "oliva-serie-v-melanio-maduro": {
     "id": "oliva-serie-v-melanio-maduro",
@@ -4780,7 +4801,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie V Melanio Maduro"
+    ]
   },
   "oliva-serie-v-melanio": {
     "id": "oliva-serie-v-melanio",
@@ -4857,7 +4880,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie V Melanio"
+    ]
   },
   "oliva-serie-v": {
     "id": "oliva-serie-v",
@@ -4938,7 +4963,9 @@
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "Olivia Serie V"
+    ]
   },
   "drew-estate-acid-20": {
     "id": "drew-estate-acid-20",
@@ -60196,7 +60223,10 @@
     "seed": {
       "shops": "cigarpage",
       "cuban": false
-    }
+    },
+    "aliases": [
+      "Olivia Black Swan"
+    ]
   },
   "oliva-serie-g-maduro": {
     "id": "oliva-serie-g-maduro",
@@ -60251,7 +60281,10 @@
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
       "strength": "medium"
-    }
+    },
+    "aliases": [
+      "Olivia Serie G Maduro"
+    ]
   },
   "oliva-serie-v-135th-anniversary": {
     "id": "oliva-serie-v-135th-anniversary",
@@ -60323,7 +60356,10 @@
       "length": "5 1/2 Inches",
       "ring": "54",
       "strength_felt": "mild"
-    }
+    },
+    "aliases": [
+      "Olivia Serie V 135th Anniversary"
+    ]
   },
   "oliva-serie-v-melanio-edicion-ano": {
     "id": "oliva-serie-v-melanio-edicion-ano",
@@ -60389,7 +60425,10 @@
       "length": "5 1/2 Inches",
       "ring": "52",
       "strength_felt": "medium"
-    }
+    },
+    "aliases": [
+      "Olivia Serie V Melanio Edicion Ano"
+    ]
   },
   "oliveros-gran-retorno-connecticut": {
     "id": "oliveros-gran-retorno-connecticut",
@@ -108551,7 +108590,9 @@
       "country": "Nicaragua"
     },
     "updated": "2026-10-30",
-    "aliases": [],
+    "aliases": [
+      "Olivia Free Will"
+    ],
     "seed": {
       "cuban": false
     }
