@@ -97,14 +97,22 @@ def _list_users():
 sync_rows = []
 try:
     # 서브컬렉션만 있고 부모 문서가 없을 수 있어 listCollectionIds 대신 알려진 UID 후보(installs)로 탐색
-    for uid in sorted({i["_id"].split("~")[0] for i in installs}):
-        counts = {}
-        for c in ("humidors", "stock", "logs", "custom"):
-            docs = collection(f"users/{uid}/{c}")
-            if docs:
-                counts[c] = (len([d for d in docs if not d.get("deleted")]), max((d.get("_updated") or "") for d in docs)[:16])
-        if counts:
-            sync_rows.append((short(uid), counts))
+    # 기기 수 × 4 컬렉션을 순차로 돌면 10분 넘게 걸려서(2026-12) 병렬로.
+    from concurrent.futures import ThreadPoolExecutor
+    _uids = sorted({i["_id"].split("~")[0] for i in installs})
+    _cols = ("humidors", "stock", "logs", "custom")
+    def _fetch(job):
+        uid, c = job
+        return uid, c, collection(f"users/{uid}/{c}")
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        _results = list(ex.map(_fetch, [(u, c) for u in _uids for c in _cols]))
+    _by_uid = {}
+    for uid, c, docs in _results:
+        if docs:
+            _by_uid.setdefault(uid, {})[c] = (len([d for d in docs if not d.get("deleted")]), max((d.get("_updated") or "") for d in docs)[:16])
+    for uid in _uids:
+        if uid in _by_uid:
+            sync_rows.append((short(uid), _by_uid[uid]))
 except SystemExit:
     sync_rows = [("?", {"error": ("권한 없음", "")})]
 
