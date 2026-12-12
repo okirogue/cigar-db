@@ -32382,7 +32382,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-30",
+    "updated": "2026-12-12",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
@@ -32395,6 +32395,11 @@
       "Petit Lancero 6.3x39",
       "Reserva d'Chateau 7x48",
       "Robusto 5.25x50"
+    ],
+    "aliases": [
+      "OpusX",
+      "Fuente Fuente OpusX",
+      "Arturo Fuente OpusX"
     ]
   },
   "arturo-fuente-opus-x-angels-share": {
