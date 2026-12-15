@@ -111878,5 +111878,256 @@
       "Florida Man Connecticut Santiago"
     ],
     "updated": "2026-12-10"
+  },
+  "cuban-rounds-natural": {
+    "id": "cuban-rounds-natural",
+    "brand": "Cuban Rounds",
+    "name": "Natural",
+    "notes": {
+      "official": [
+        "earth",
+        "woody",
+        "spice"
+      ],
+      "review": [
+        "floral",
+        "tea",
+        "leather",
+        "cedar"
+      ]
+    },
+    "note_sources": [
+      {
+        "source": "shop:famous-smoke",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "woody",
+          "spice"
+        ],
+        "text": "Cuban Rounds(2006~, Ventura Cigar Co./Kretek) — 니카라과 번들 밸류 시가. 니카라과 Habano 래퍼, 쿠반시드 니카라과 숏필러 블렌드. Medium. 샵 노트 earth, dark wood, sweet spice. 사이즈 Petite Corona 4x40, Robusto 5x50, Toro 6x50, Churchill 7x48, Torpedo 6x52, Toro Gordo 6x60. Maduro 버전도 있음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.famous-smoke.com/brand-cuban-rounds"
+        ]
+      },
+      {
+        "source": "review:thirtyonewhiskey",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "tea",
+          "leather",
+          "cedar"
+        ],
+        "text": "ThirtyOneWhiskey (Toro): 생잎 leather·cedar·nutmeg, 점화 후 floral·black tea가 점점 옅어짐. 바디는 미디엄보다 가볍게 느꼈고 총평은 비추천.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.thirtyonewhiskey.com/cigar-review-cuban-rounds/"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (short filler, Cuban-seed)",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Petite Corona 4x40",
+      "Robusto 5x50",
+      "Toro 6x50",
+      "Churchill 7x48",
+      "Torpedo 6x52",
+      "Toro Gordo 6x60"
+    ],
+    "updated": "2026-12-15",
+    "aliases": [
+      "Cuban Rounds Petite Corona",
+      "CUBAN ROUNDS"
+    ]
+  },
+  "hambones-habano": {
+    "id": "hambones-habano",
+    "brand": "Hambones",
+    "name": "Habano",
+    "notes": {
+      "official": [],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "shop:cigars.com",
+        "vitola": "",
+        "tags": [],
+        "text": "Hambones(Cigars.com/JR 계열 밸류 번들 브랜드) Habano: Connecticut Habano 래퍼, 니카라과 바인더, 온두라스·니카라과 필러, 온두라스 생산. Medium. 공식 테이스팅 노트 없음. 사이즈 Robusto, Toro 6x50, Churchill 7x50, Torpedo. Maduro 버전도 있음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigars.com/item/hambones/habano-toro/HAMHT.html",
+          "https://www.jrcigars.com/cigars/handmade-cigars/hambones/"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Connecticut Habano",
+      "binder": "Nicaragua",
+      "filler": "Honduras, Nicaragua",
+      "country": "Honduras",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robusto",
+      "Toro 6x50",
+      "Churchill 7x50",
+      "Torpedo"
+    ],
+    "updated": "2026-12-15",
+    "aliases": [
+      "Hambones Habano Toro"
+    ]
+  },
+  "j-london-gold-series": {
+    "id": "j-london-gold-series",
+    "brand": "J. London",
+    "name": "Gold Series",
+    "notes": {
+      "official": [
+        "cream",
+        "almond",
+        "cedar",
+        "white_pepper",
+        "honey"
+      ],
+      "review": [
+        "oak",
+        "nuts",
+        "coffee",
+        "honey",
+        "cedar",
+        "cinnamon",
+        "spice"
+      ]
+    },
+    "note_sources": [
+      {
+        "source": "official:luxurycigarclub-guide",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "almond",
+          "cedar",
+          "white_pepper",
+          "honey"
+        ],
+        "text": "J. London Gold Series — 도미니카 생산(Tabacalera William Ventura), 숙성 에콰도르 Connecticut Shade 래퍼, 3~4년 숙성 도미니카 필러. Mild+. 노트: cream·toasted almond·gentle cedar 시작, 중반 white pepper, 긴 honey 피니시. 사이즈 Lancero 7x40, Robusto 5x50, Toro 6x54, Double Robusto 5x56.",
+        "confidence": "high",
+        "urls": [
+          "https://luxurycigarclub.com/blogs/cigars-101/j-london-cigars-guide"
+        ]
+      },
+      {
+        "source": "review:blindmanspuff",
+        "vitola": "",
+        "tags": [
+          "oak",
+          "nuts",
+          "coffee",
+          "honey",
+          "cedar",
+          "cinnamon",
+          "spice"
+        ],
+        "text": "Blind Man's Puff (Fat Robusto 5x56) 88점: 1/3 단맛·oak·nuttiness·light coffee·honey, 2/3 creamy·nutty지만 dry cedar·tannin·쓴맛, 레트로헤일 cinnamon, 3/3 spice·coffee·green peppercorn. Mild-Medium.",
+        "confidence": "high",
+        "urls": [
+          "https://blindmanspuff.com/?p=49821"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade (aged)",
+      "binder": "Ecuador Connecticut",
+      "filler": "Dominican Republic (3-4yr aged)",
+      "country": "Dominican Republic",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Lancero 7x40",
+      "Robusto 5x50",
+      "Toro 6x54",
+      "Double Robusto 5x56"
+    ],
+    "updated": "2026-12-15",
+    "aliases": [
+      "J London Gold Series Lancero",
+      "j. London Gold Series"
+    ]
+  },
+  "the-baco-love-4": {
+    "id": "the-baco-love-4",
+    "brand": "The Baco",
+    "name": "Love 4",
+    "notes": {
+      "official": [],
+      "review": [
+        "cedar",
+        "sweet",
+        "bread",
+        "spice",
+        "butter"
+      ]
+    },
+    "note_sources": [
+      {
+        "source": "review:user",
+        "vitola": "Lancero",
+        "tags": [
+          "cedar",
+          "sweet",
+          "bread",
+          "spice",
+          "butter"
+        ],
+        "text": "더바코(The Baco, 선릉) 매장 자체 블렌딩 시가. 제안자(PF95Lh) 표기: Lancero, 니카라과, Connecticut 래퍼, Mild-Medium. 온라인 정보 없음(매장 한정). MyHumidor PF95Lh 7.5/10: cedar, sweet, bread, spice, butter.",
+        "confidence": "low",
+        "urls": []
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Connecticut (제안자 표기)",
+      "binder": "",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Lancero"
+    ],
+    "updated": "2026-12-15",
+    "aliases": [
+      "더바코 러브 4",
+      "Baco Love 4"
+    ]
   }
 }
