@@ -341,6 +341,35 @@ if _tag_all:
 else:
     L.append("- 없음")
 L.append("")
+# ---- 이번 주 (최근 7일, 기록의 흡연일 date 우선, 없으면 서버 갱신일) ----
+_wk_from = (dt.datetime.utcnow() - dt.timedelta(days=7)).strftime("%Y-%m-%d")
+_wk = [l for l in logs if ((l.get("date") or l.get("_updated") or "")[:10] >= _wk_from)]
+L.append(f"### 이번 주 (최근 7일, {_wk_from} 이후) — 기록 {len(_wk)}건 · {len({l.get('uid') for l in _wk})}명")
+_wc = {}
+for l in _wk:
+    k = (l.get("cigar_name") or "").strip()
+    r = _wc.setdefault(k, {"name": k, "logs": 0, "people": set(), "scores": [], "tags": Counter()})
+    r["logs"] += 1; r["people"].add(l.get("uid")); r["scores"].append(score10(l.get("score")))
+    for t in (l.get("tags") or []): r["tags"][t] += 1
+_wr = sorted(_wc.values(), key=lambda r: (-r["logs"], -len(r["people"]), -(sum(r["scores"]) / max(1, len(r["scores"])))))
+L.append("인기 (기록 수):")
+L.append("| # | 시가 | 기록 | 사람 | 평균 | 노트 |")
+L.append("|--:|---|--:|--:|--:|---|")
+for i, r in enumerate(_wr[:10], 1):
+    L.append(f"| {i} | {r['name']} | {r['logs']} | {len(r['people'])} | {sum(r['scores'])/len(r['scores']):.1f} | {', '.join(t for t, _ in r['tags'].most_common(4))} |")
+L.append("")
+L.append("고득점 (9.0↑):")
+for l in sorted(_wk, key=lambda l: -score10(l.get("score"))):
+    if score10(l.get("score")) >= 9.0:
+        L.append(f"- {short(l.get('uid'))} · {l.get('cigar_name')} {l.get('vitola') or ''} · {score10(l.get('score')):.1f} · {', '.join(l.get('tags') or [])}")
+L.append("")
+_wt, _wt_hi = Counter(), Counter()
+for l in _wk:
+    for t in (l.get("tags") or []):
+        _wt[t] += 1
+        if score10(l.get("score")) >= 8.5: _wt_hi[t] += 1
+L.append("노트: " + ", ".join(f"{t} {n}(8.5↑ {_wt_hi[t]})" for t, n in _wt.most_common(12)))
+L.append("")
 L.append("### 최근 기록 25건")
 L.append("| 갱신 | 사용자 | 언어 | 시가 | 비톨라 | 점수 | 태그 |")
 L.append("|---|---|---|---|---|--:|---|")
