@@ -26490,8 +26490,13 @@
       }
     ],
     "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-17",
+    "vitolas": [
+      "V554 Camshaft (Robusto) 5.5x54",
+      "V642 Piston (Toro) 6x42",
+      "V660 Carb (Gordo) 6x60",
+      "V770 Big Block 7x70"
+    ],
+    "updated": "2026-12-17",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -26500,7 +26505,11 @@
       "binder": "Connecticut Habano",
       "filler": "Dominican Piloto Cubano Ligero , Nicaraguan Ligero",
       "strength": "medium to full"
-    }
+    },
+    "aliases": [
+      "CAO Flathead Robusto",
+      "Flathead Camshaft"
+    ]
   },
   "cavalier-tres-delincuentes": {
     "id": "cavalier-tres-delincuentes",
@@ -112129,5 +112138,65 @@
       "더바코 러브 4",
       "Baco Love 4"
     ]
+  },
+  "casa-blanca-natural": {
+    "id": "casa-blanca-natural",
+    "brand": "Casa Blanca",
+    "name": "Natural",
+    "notes": {
+      "official": [
+        "cedar",
+        "coffee",
+        "spice",
+        "cream"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "shop:jrcigars",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "coffee",
+          "spice",
+          "cream"
+        ],
+        "text": "Casa Blanca(1984~, JR Cigar 계열 도미니카 밸류 브랜드). Natural: Connecticut 래퍼, 멕시코 바인더, 숙성 도미니카 필러. Mellow(mild). 공식 노트 cedar, coffee, spice, cream. 사이즈 Corona 5.5x42, Lonsdale 6.5x42, Robusto 5x50, De Luxe 6x50, President 7.5x50, Magnum 7x60, Half Jeroboam 5x66, Jeroboam 10x66(공식 목록엔 'Churchill' 없음 — President가 처칠급). Maduro(Conn. Broadleaf)·Reserve(Ecuador 래퍼, medium)·Nicaragua 라인도 있음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.jrcigars.com/brand/casa-blanca",
+          "https://www.neptunecigar.com/cigar/casa-blanca-maduro"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Connecticut",
+      "binder": "Mexico",
+      "filler": "Dominican Republic (aged)",
+      "country": "Dominican Republic",
+      "strength": "mild"
+    },
+    "vitolas": [
+      "Corona 5.5x42",
+      "Lonsdale 6.5x42",
+      "Robusto 5x50",
+      "De Luxe 6x50",
+      "President 7.5x50",
+      "Magnum 7x60",
+      "Half Jeroboam 5x66",
+      "Jeroboam 10x66"
+    ],
+    "aliases": [
+      "Casa Blanca",
+      "Casa Blanca Churchill",
+      "Casa Blanca De Luxe"
+    ],
+    "updated": "2026-12-17"
   }
 }
