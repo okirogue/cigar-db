@@ -375,20 +375,28 @@ try:
     _db = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "db", "cigars.json"), encoding="utf-8"))
 except Exception:
     _db = {}
+import unicodedata as _ud
+def _fold(x): return "".join(ch for ch in _ud.normalize("NFKD", (x or "").lower()) if not _ud.combining(ch)).strip()
+_name_idx = {}
+for _k, _v in _db.items():
+    _name_idx.setdefault(_fold(_v.get("brand", "") + " " + _v.get("name", "")), _k)
+    for _a in (_v.get("aliases") or []): _name_idx.setdefault(_fold(_a), _k)
 def _wrap_class(w, cuban=False):
     w = (w or "").lower()
     if cuban or "cuba" in w: return "Cuban"
     if "san andr" in w or "mexic" in w: return "San Andrés"
-    if "broadleaf" in w or "maduro" in w or "oscuro" in w: return "Maduro/Broadleaf"
-    if "connecticut" in w or "shade" in w: return "Connecticut"
+    if "broadleaf" in w or "broad leaf" in w or "maduro" in w or "oscuro" in w: return "Maduro/Broadleaf"
+    if "connecticut" in w or "shade" in w or "conn." in w or " ct" in w or w.startswith("ct"): return "Connecticut"
     if "cameroon" in w: return "Cameroon"
-    if "sumatra" in w: return "Sumatra"
+    if "sumatra" in w or "indonesia" in w: return "Sumatra"
     if "corojo" in w: return "Corojo"
-    if "habano" in w or "rosado" in w or "colorado" in w or "sun grown" in w or "sungrown" in w or "criollo" in w: return "Habano"
-    if not w: return "?"
+    if "brazil" in w or "mata fina" in w or "arapiraca" in w: return "Brazilian"
+    if "habano" in w or "rosado" in w or "colorado" in w or "sun grown" in w or "sungrown" in w or "sun-grown" in w or "criollo" in w: return "Habano"
+    if "nicarag" in w or "hondur" in w or "ecuador" in w or "dominican" in w or "jalapa" in w or "esteli" in w or "trojes" in w or "jamastran" in w: return "Habano"
+    if not w or "undisclosed" in w or "proprietary" in w: return "?"
     return "기타"
 def _log_wrap(l):
-    e = _db.get(l.get("cigar_id") or "")
+    e = _db.get(l.get("cigar_id") or "") or _db.get(_name_idx.get(_fold(l.get("cigar_name")), ""))
     if not e: return "?"
     return _wrap_class((e.get("specs") or {}).get("wrapper"), bool((e.get("seed") or {}).get("cuban")))
 # ---- 월별 노트 집계 (차트용 숨은 데이터) ----
