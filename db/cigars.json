@@ -837,7 +837,7 @@
       "yamasa piramides",
       "yamasa robusto"
     ],
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
@@ -845,7 +845,9 @@
     "specs": {
       "binder": "Dominican",
       "filler": "Dominican",
-      "strength": "medium to full"
+      "strength": "medium to full",
+      "wrapper": "Dominican Yamasá",
+      "country": "Dominican Republic"
     },
     "aliases": []
   },
@@ -1508,7 +1510,7 @@
       "signature petit corona",
       "signature toro"
     ],
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
@@ -1516,7 +1518,9 @@
     "specs": {
       "binder": "Dominican",
       "filler": "Dominican",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Ecuador Connecticut",
+      "country": "Dominican Republic"
     },
     "aliases": [
       "signature series"
@@ -1833,9 +1837,11 @@
       ],
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "medium to full"
+      "strength": "medium to full",
+      "wrapper": "Ecuador Sumatra",
+      "country": "Honduras"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -3622,9 +3628,13 @@
         "STRENGTH Medium SIZES Robusto 5x50",
         "Churchill 7x48",
         "Sixty 6x60"
-      ]
+      ],
+      "wrapper": "USA Connecticut Shade (aged)",
+      "binder": "Nicaragua",
+      "filler": "Honduras, Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -3945,9 +3955,11 @@
         "Petit Corona 6x50"
       ],
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Ecuador Connecticut Shade",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -4794,9 +4806,11 @@
         "Robusto 4.5x46"
       ],
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Mexican San Andrés Maduro",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -4873,9 +4887,11 @@
         "Cigar Aficionado Melanio 4.5x46"
       ],
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Ecuador Sumatra",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -5606,9 +5622,13 @@
       "vitolas": [
         "AVAILABLE SIZES Tin 4x32",
         "Corona 5x46"
-      ]
+      ],
+      "wrapper": "Maduro (공식 비공개; 리테일러 표기 Connecticut Broadleaf)",
+      "binder": "undisclosed",
+      "filler": "undisclosed",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": [
       "deadwood deadwood sweet jane"
     ]
@@ -6175,9 +6195,11 @@
         "Corona Doble 7x54"
       ],
       "binder": "Brazilian Mata Fina",
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran , Nicaraguan",
+      "wrapper": "Connecticut Broadleaf (stalk-cut)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-11-06",
+    "updated": "2026-12-18",
     "aliases": [
       "LP9",
       "Liga Privada No. 9",
@@ -6729,9 +6751,13 @@
         "Gran Toro 6x52",
         "Gordito 6x60",
         "Corona Doble 7x54"
-      ]
+      ],
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Sumatra",
+      "filler": "Dominican Republic, Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": [
       "undercrown undercrown shade"
     ]
@@ -13051,9 +13077,13 @@
       "vitolas": [
         "Celeste Robusto 4⅞x52",
         "Boreal Toro 6⅛x54"
-      ]
+      ],
+      "wrapper": "Nicaragua (shade-grown, Jalapa)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -13362,9 +13392,13 @@
         "Robusto 5x50",
         "San Diego Corona Gorda 5¾x46",
         "Toro 5⅞x54"
-      ]
+      ],
+      "wrapper": "Honduras (Olancho San Agustín)",
+      "binder": "Honduras",
+      "filler": "Honduras (Jamastran, Talanga, Olancho)",
+      "country": "Honduras"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -26642,14 +26676,17 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
       "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuador Habano",
+      "binder": "Mexican San Andrés",
+      "country": "Dominican Republic"
     }
   },
   "diesel-esteli-puro": {
@@ -32726,10 +32763,16 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Rosado Sun Grown",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic"
     }
   },
   "arturo-fuente-seleccion-dor": {
@@ -33939,7 +33982,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -33948,7 +33991,9 @@
     "specs": {
       "binder": "Dominican",
       "filler": "Dominican",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuador Connecticut",
+      "country": "Dominican Republic"
     }
   },
   "baccarat-maduro": {
@@ -36007,7 +36052,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -36016,7 +36061,9 @@
     "specs": {
       "binder": "Mexican Corojo",
       "filler": "Brazilian , Dominican , Honduran",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Mexican San Andrés Maduro",
+      "country": "Honduras"
     }
   },
   "cao-amazon-basin": {
@@ -41061,7 +41108,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -41070,7 +41117,9 @@
     "specs": {
       "binder": "Dominican",
       "filler": "Dominican",
-      "strength": "medium to full"
+      "strength": "medium to full",
+      "wrapper": "Ecuador Habano",
+      "country": "Dominican Republic"
     }
   },
   "diamond-crown-maduro": {
@@ -41118,7 +41167,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -41127,7 +41176,9 @@
     "specs": {
       "binder": "Dominican",
       "filler": "Dominican",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Connecticut Broadleaf Maduro",
+      "country": "Dominican Republic"
     }
   },
   "diamond-crown-maximus": {
@@ -59826,7 +59877,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -59834,7 +59885,9 @@
     "specs": {
       "strength": "mild to medium",
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Ecuador Connecticut",
+      "country": "Nicaragua"
     },
     "vitolas": [],
     "aliases": [],
@@ -60280,7 +60333,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -60289,7 +60342,9 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Connecticut Broadleaf Maduro",
+      "country": "Nicaragua"
     },
     "aliases": [
       "Olivia Serie G Maduro"
@@ -64608,10 +64663,14 @@
     },
     "note_sources": [],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Maduro (비공개)",
+      "country": "Honduras"
     }
   },
   "rocky-patel-black-swan": {
@@ -100434,9 +100493,11 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Dominican , Nicaraguan",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Ecuador Connecticut Shade",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": []
   },
   "montecristo-us-white-vintage-connecticut": {
@@ -102073,9 +102134,11 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Ecuador Connecticut Shade (bourbon barrel-aged)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": []
   },
   "perla-del-mar-natural": {
@@ -103134,9 +103197,11 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Sumatra Sungrown (Ecuador)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": []
   },
   "quorum-maduro": {
@@ -103202,9 +103267,11 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Ecuador Connecticut Shade",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": []
   },
   "rebellion-5-oclock-somewhere": {
@@ -104095,9 +104162,11 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Dominican , Nicaraguan",
-      "strength": "mild to medium"
+      "strength": "mild to medium",
+      "wrapper": "Ecuador Connecticut (1999 vintage)",
+      "country": "Honduras"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-18",
     "aliases": []
   },
   "rocky-patel-vintage-90": {
