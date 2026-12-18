@@ -370,6 +370,27 @@ for l in _wk:
         if score10(l.get("score")) >= 8.5: _wt_hi[t] += 1
 L.append("노트: " + ", ".join(f"{t} {n}(8.5↑ {_wt_hi[t]})" for t, n in _wt.most_common(12)))
 L.append("")
+# ---- 래퍼 분류 (db/cigars.json specs.wrapper → 큰 분류) ----
+try:
+    _db = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "db", "cigars.json"), encoding="utf-8"))
+except Exception:
+    _db = {}
+def _wrap_class(w, cuban=False):
+    w = (w or "").lower()
+    if cuban or "cuba" in w: return "Cuban"
+    if "san andr" in w or "mexic" in w: return "San Andrés"
+    if "broadleaf" in w or "maduro" in w or "oscuro" in w: return "Maduro/Broadleaf"
+    if "connecticut" in w or "shade" in w: return "Connecticut"
+    if "cameroon" in w: return "Cameroon"
+    if "sumatra" in w: return "Sumatra"
+    if "corojo" in w: return "Corojo"
+    if "habano" in w or "rosado" in w or "colorado" in w or "sun grown" in w or "sungrown" in w or "criollo" in w: return "Habano"
+    if not w: return "?"
+    return "기타"
+def _log_wrap(l):
+    e = _db.get(l.get("cigar_id") or "")
+    if not e: return "?"
+    return _wrap_class((e.get("specs") or {}).get("wrapper"), bool((e.get("seed") or {}).get("cuban")))
 # ---- 월별 노트 집계 (차트용 숨은 데이터) ----
 _mon = {}
 for l in logs:
@@ -380,11 +401,14 @@ for l in logs:
     _cn = (l.get("cigar_name") or "").strip().lower()
     _c = r.setdefault("cig", {}).setdefault(_cn, {"name": (l.get("cigar_name") or "").strip(), "logs": 0, "users": set(), "sum": 0.0})
     _c["logs"] += 1; _c["users"].add(l.get("uid")); _c["sum"] += sc
+    _w = r.setdefault("wrap", {}).setdefault(_log_wrap(l), {"logs": 0, "sum": 0.0, "hi": 0})
+    _w["logs"] += 1; _w["sum"] += sc; _w["hi"] += (1 if sc >= 8.5 else 0)
     for t in (l.get("tags") or []):
         r["tags"][t] += 1
         if sc >= 8.5: r["hi"][t] += 1
 L.append("<!-- monthly " + json.dumps({m: {"logs": r["logs"], "users": len(r["users"]), "avg": round(r["score_sum"] / max(1, r["logs"]), 2),
-    "tags": dict(r["tags"]), "hi": dict(r["hi"]), "cigars": [[c["name"], c["logs"], len(c["users"]), round(c["sum"] / c["logs"], 2)] for c in sorted(r.get("cig", {}).values(), key=lambda c: (-len(c["users"]), -c["logs"]))[:20]]} for m, r in sorted(_mon.items())}, ensure_ascii=False, separators=(",", ":")) + " -->")
+    "tags": dict(r["tags"]), "hi": dict(r["hi"]), "cigars": [[c["name"], c["logs"], len(c["users"]), round(c["sum"] / c["logs"], 2)] for c in sorted(r.get("cig", {}).values(), key=lambda c: (-len(c["users"]), -c["logs"]))[:20]],
+    "wrappers": {k: [w["logs"], round(w["sum"] / w["logs"], 2), w["hi"]] for k, w in r.get("wrap", {}).items()}} for m, r in sorted(_mon.items())}, ensure_ascii=False, separators=(",", ":")) + " -->")
 L.append("### 최근 기록 25건")
 L.append("| 갱신 | 사용자 | 언어 | 시가 | 비톨라 | 점수 | 태그 |")
 L.append("|---|---|---|---|---|--:|---|")
