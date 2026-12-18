@@ -377,12 +377,14 @@ for l in logs:
     if not m: continue
     r = _mon.setdefault(m, {"logs": 0, "users": set(), "tags": Counter(), "hi": Counter(), "cigars": Counter(), "score_sum": 0.0})
     sc = score10(l.get("score")); r["logs"] += 1; r["users"].add(l.get("uid")); r["score_sum"] += sc
-    r["cigars"][(l.get("cigar_name") or "").strip()] += 1
+    _cn = (l.get("cigar_name") or "").strip().lower()
+    _c = r.setdefault("cig", {}).setdefault(_cn, {"name": (l.get("cigar_name") or "").strip(), "logs": 0, "users": set(), "sum": 0.0})
+    _c["logs"] += 1; _c["users"].add(l.get("uid")); _c["sum"] += sc
     for t in (l.get("tags") or []):
         r["tags"][t] += 1
         if sc >= 8.5: r["hi"][t] += 1
 L.append("<!-- monthly " + json.dumps({m: {"logs": r["logs"], "users": len(r["users"]), "avg": round(r["score_sum"] / max(1, r["logs"]), 2),
-    "tags": dict(r["tags"]), "hi": dict(r["hi"]), "cigars": dict(r["cigars"].most_common(15))} for m, r in sorted(_mon.items())}, ensure_ascii=False, separators=(",", ":")) + " -->")
+    "tags": dict(r["tags"]), "hi": dict(r["hi"]), "cigars": [[c["name"], c["logs"], len(c["users"]), round(c["sum"] / c["logs"], 2)] for c in sorted(r.get("cig", {}).values(), key=lambda c: (-len(c["users"]), -c["logs"]))[:20]]} for m, r in sorted(_mon.items())}, ensure_ascii=False, separators=(",", ":")) + " -->")
 L.append("### 최근 기록 25건")
 L.append("| 갱신 | 사용자 | 언어 | 시가 | 비톨라 | 점수 | 태그 |")
 L.append("|---|---|---|---|---|--:|---|")
