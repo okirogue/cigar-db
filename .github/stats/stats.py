@@ -370,6 +370,19 @@ for l in _wk:
         if score10(l.get("score")) >= 8.5: _wt_hi[t] += 1
 L.append("노트: " + ", ".join(f"{t} {n}(8.5↑ {_wt_hi[t]})" for t, n in _wt.most_common(12)))
 L.append("")
+# ---- 월별 노트 집계 (차트용 숨은 데이터) ----
+_mon = {}
+for l in logs:
+    m = (l.get("date") or l.get("_updated") or "")[:7]
+    if not m: continue
+    r = _mon.setdefault(m, {"logs": 0, "users": set(), "tags": Counter(), "hi": Counter(), "cigars": Counter(), "score_sum": 0.0})
+    sc = score10(l.get("score")); r["logs"] += 1; r["users"].add(l.get("uid")); r["score_sum"] += sc
+    r["cigars"][(l.get("cigar_name") or "").strip()] += 1
+    for t in (l.get("tags") or []):
+        r["tags"][t] += 1
+        if sc >= 8.5: r["hi"][t] += 1
+L.append("<!-- monthly " + json.dumps({m: {"logs": r["logs"], "users": len(r["users"]), "avg": round(r["score_sum"] / max(1, r["logs"]), 2),
+    "tags": dict(r["tags"]), "hi": dict(r["hi"]), "cigars": dict(r["cigars"].most_common(15))} for m, r in sorted(_mon.items())}, ensure_ascii=False, separators=(",", ":")) + " -->")
 L.append("### 최근 기록 25건")
 L.append("| 갱신 | 사용자 | 언어 | 시가 | 비톨라 | 점수 | 태그 |")
 L.append("|---|---|---|---|---|--:|---|")
