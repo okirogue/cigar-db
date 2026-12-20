@@ -112267,5 +112267,69 @@
       "Casa Blanca De Luxe"
     ],
     "updated": "2026-12-17"
+  },
+  "horacio-maduro-hm-v": {
+    "id": "horacio-maduro-hm-v",
+    "brand": "Horacio",
+    "name": "Maduro HM V (Classic Maduro)",
+    "notes": {
+      "official": [
+        "spice",
+        "leather",
+        "grass",
+        "woody",
+        "dark_chocolate",
+        "nuts",
+        "sweet",
+        "pepper"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "shop:thecigar-dominiquelondon-peterheinrichs",
+        "vitola": "Short Magnum",
+        "tags": [
+          "spice",
+          "leather",
+          "grass",
+          "woody",
+          "dark_chocolate",
+          "nuts",
+          "sweet",
+          "pepper"
+        ],
+        "text": "Horacio(스위스 브랜드) Classic Maduro 라인의 H5 = 'HM V' Short Magnum 121mm x 54, 에스텔리(니카라과) 생산. 오일리한 에콰도르 마두로 래퍼 + 니카라과·코스타리카 필러. Medium(3/5), 30~50분. 샵 노트: spices·leather, 푸트에서 봄 풀 냄새(thecigar); dark chocolate·roasted hazelnut·precious wood(Dominique London); 초반 woody에 가벼운 단맛·후추(Peter Heinrichs). 박스 15입 CHF 187.5.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.thecigar.com/p2062_horacio-maduro-h5.html",
+          "https://www.dominiquelondon.be/fr/shop/39789-horacio-maduro-hm-v-robusto-single-cigar-39789",
+          "https://www.peterheinrichs.de/en/detail/a30e9a5979934d99bca0010000025794"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Ecuador Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua, Costa Rica",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "HM V Short Magnum 121mm x 54",
+      "Robusto 127mm"
+    ],
+    "aliases": [
+      "Horacio Short Magnum H5",
+      "Horacio Maduro H5",
+      "Horacio H5",
+      "Horacio Classic HM V Maduro"
+    ],
+    "updated": "2026-12-20"
   }
 }
