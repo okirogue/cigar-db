@@ -126,7 +126,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
                           initialValue: _vitola,
                           hint: Text(tr('선택', 'Select')),
                           items: [
-                            for (final v in vitolas) DropdownMenuItem(value: v, child: Text(_stripBrand(v, cigar!.name))),
+                            for (final v in vitolas) DropdownMenuItem(value: v, child: Text(stripVitolaBrand(v, cigar!.name))),
                             DropdownMenuItem(value: '__other', child: Text(tr('직접 입력', 'Enter manually'))),
                           ],
                           onChanged: (v) => setState(() => _vitola = v),
@@ -303,7 +303,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
 
   Future<void> _save() async {
     final st = context.read<AppState>();
-    final v = (_vitola == null || _vitola == '__other') ? _vitolaCtl.text.trim() : _stripBrand(_vitola!, _pick!.cigar?.name ?? '');
+    final v = (_vitola == null || _vitola == '__other') ? _vitolaCtl.text.trim() : stripVitolaBrand(_vitola!, _pick!.cigar?.name ?? '');
     await st.db.addStock(
       humidorId: _humidorId,
       cigarId: _pick!.id,
@@ -325,17 +325,17 @@ class _AddStockScreenState extends State<AddStockScreen> {
 }
 
 /// DB 비톨라는 "romeo no.1 ..." 처럼 라인 이름이 앞에 붙어 있어 떼어낸다.
-String _stripBrand(String vitola, String lineName) {
+String stripVitolaBrand(String vitola, String lineName) {
   final v = vitola.trim();
   final l = lineName.trim().toLowerCase();
   if (l.isNotEmpty && v.toLowerCase().startsWith(l)) {
     final rest = v.substring(l.length).trim();
-    if (rest.isNotEmpty) return _cap(rest);
+    if (rest.isNotEmpty) return capWords(rest);
   }
-  return _cap(v);
+  return capWords(v);
 }
 
-String _cap(String s) => s.split(' ').map((w) => w.isEmpty ? w : '${w[0].toUpperCase()}${w.substring(1)}').join(' ');
+String capWords(String s) => s.split(' ').map((w) => w.isEmpty ? w : '${w[0].toUpperCase()}${w.substring(1)}').join(' ');
 
 class _Sq extends StatelessWidget {
   final IconData icon;

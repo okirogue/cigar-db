@@ -14,6 +14,7 @@ import '../state.dart';
 import '../theme.dart';
 import 'celebrate.dart';
 import 'picker_screen.dart';
+import 'add_stock_screen.dart' show stripVitolaBrand;
 
 /// 기록 추가: 시가 → 느낀 노트 체크 → 초반/중반/후반 메모 → 점수 → 저장(재고 차감)
 class RecordScreen extends StatefulWidget {
@@ -35,6 +36,8 @@ class _RecordScreenState extends State<RecordScreen> {
   int? _deductStockId;
   List<StockItem> _stockCandidates = [];
   bool _deduct = true;
+  final _vitolaCtl = TextEditingController(); // 비톨라 직접 입력
+  bool _vitolaOther = false;
 
   final Set<String> _tags = {};
   final _start = TextEditingController();
@@ -94,7 +97,7 @@ class _RecordScreenState extends State<RecordScreen> {
 
   @override
   void dispose() {
-    for (final c in [_start, _mid, _end, _summary, _place, _pairing, _price]) {
+    for (final c in [_start, _mid, _end, _summary, _place, _pairing, _price, _vitolaCtl]) {
       c.dispose();
     }
     super.dispose();
@@ -123,6 +126,8 @@ class _RecordScreenState extends State<RecordScreen> {
       _cigarId = r.id;
       _cigarName = r.name;
       _vitola = r.vitola;
+      _vitolaOther = false;
+      _vitolaCtl.clear();
       _deductStockId = r.stockItemId;
       _tags.clear();
     });
@@ -175,6 +180,51 @@ class _RecordScreenState extends State<RecordScreen> {
                     ]),
                   ),
                 ),
+                const SizedBox(height: 8),
+                // 비톨라 — DB 비톨라에서 고르거나 직접 입력 (재고에서 골랐으면 그 값이 기본)
+                Builder(builder: (context) {
+                  final vitolas = [for (final v in (cigar?.vitolas ?? const <String>[])) stripVitolaBrand(v, cigar!.name)];
+                  final cur = (_vitola ?? '').trim();
+                  final inList = cur.isNotEmpty && vitolas.any((v) => v.toLowerCase() == cur.toLowerCase());
+                  final other = _vitolaOther || (cur.isNotEmpty && !inList);
+                  if (vitolas.isEmpty) {
+                    if (_vitolaCtl.text != cur) _vitolaCtl.text = cur;
+                    return TextField(
+                      controller: _vitolaCtl,
+                      decoration: InputDecoration(labelText: tr('비톨라', 'Vitola'), hintText: tr('예: Robusto, No.4, 튜보', 'e.g. Robusto, No.4, Tubo')),
+                      onChanged: (v) => _vitola = v.trim(),
+                    );
+                  }
+                  return Column(children: [
+                    DropdownButtonFormField<String>(
+                      initialValue: other ? '__other' : (inList ? vitolas.firstWhere((v) => v.toLowerCase() == cur.toLowerCase()) : null),
+                      decoration: InputDecoration(labelText: tr('비톨라', 'Vitola')),
+                      hint: Text(tr('선택', 'Select')),
+                      items: [
+                        for (final v in vitolas) DropdownMenuItem(value: v, child: Text(v, overflow: TextOverflow.ellipsis)),
+                        DropdownMenuItem(value: '__other', child: Text(tr('직접 입력', 'Enter manually'))),
+                      ],
+                      onChanged: (v) => setState(() {
+                        if (v == '__other') {
+                          _vitolaOther = true;
+                          _vitolaCtl.text = inList ? '' : cur;
+                          _vitola = _vitolaCtl.text.trim();
+                        } else {
+                          _vitolaOther = false;
+                          _vitola = v;
+                        }
+                      }),
+                    ),
+                    if (other) ...[
+                      const SizedBox(height: 6),
+                      TextField(
+                        controller: _vitolaCtl,
+                        decoration: InputDecoration(hintText: tr('예: Robusto, No.4, 튜보', 'e.g. Robusto, No.4, Tubo')),
+                        onChanged: (v) => _vitola = v.trim(),
+                      ),
+                    ],
+                  ]);
+                }),
                 const SizedBox(height: 14),
                 // 날짜 · 장소 · 페어링
                 Row(children: [
