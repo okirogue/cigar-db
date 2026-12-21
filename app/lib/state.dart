@@ -78,6 +78,17 @@ class AppState extends ChangeNotifier {
   }
 
   int get totalQty => qtyByHumidor.values.fold(0, (a, b) => a + b);
+
+  /// 재고 가격 합계 (통화별, 저장 단위 그대로). humidorId 가 null 이면 전체.
+  Map<String, int> stockValue([int? humidorId]) {
+    final out = <String, int>{};
+    for (final s in allStock) {
+      if (humidorId != null && s.humidorId != humidorId) continue;
+      if (s.qty <= 0 || s.pricePerStick == null) continue;
+      out[s.currency] = (out[s.currency] ?? 0) + s.pricePerStick! * s.qty;
+    }
+    return out;
+  }
   bool get canAddHumidor => humidors.length < LocalDb.maxHumidors;
 
   List<StockItem> stockIn(int humidorId) => allStock.where((s) => s.humidorId == humidorId).toList();

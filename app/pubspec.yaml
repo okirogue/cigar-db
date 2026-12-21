@@ -45,6 +45,7 @@ flutter:
     - assets/places_meta.json
     - assets/tags.json
     - assets/brand/play_icon_512.png
+    - assets/brand/play_icon_season_512.png
   fonts:
     - family: Pretendard
       fonts:
@@ -57,6 +58,6 @@ flutter_launcher_icons:
   android: true
   ios: false
   image_path: "assets/brand/icon_full_1024.png"
-  adaptive_icon_background: "#F0E7DC"
+  adaptive_icon_background: "#15261F"
   adaptive_icon_foreground: "assets/brand/icon_foreground_1024.png"
   min_sdk_android: 21

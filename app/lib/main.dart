@@ -77,7 +77,7 @@ class _HomeState extends State<Home> {
     if (!ready) {
       return const Scaffold(body: Center(child: CircularProgressIndicator(color: C.accent)));
     }
-    const pages = [BadgesScreen(), HumidorScreen(), DiaryScreen(), ExploreScreen()];
+    final pages = [BadgesScreen(onGoTab: (i) => setState(() => _tab = i)), const HumidorScreen(), const DiaryScreen(), const ExploreScreen()];
     return Scaffold(
       body: IndexedStack(index: _tab, children: pages),
       bottomNavigationBar: NavigationBar(

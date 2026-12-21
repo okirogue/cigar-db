@@ -189,6 +189,13 @@ String fmtPrice(int v, String currency) {
   return '$sym${_group(whole)}.$cents';
 }
 
+/// 통화별 합계 → "1,234,000원 + \$84.00" (KRW 먼저)
+String fmtValue(Map<String, int> v) {
+  if (v.isEmpty) return '';
+  final keys = v.keys.toList()..sort((a, b) => a == 'KRW' ? -1 : (b == 'KRW' ? 1 : a.compareTo(b)));
+  return keys.map((k) => fmtPrice(v[k]!, k)).join(' + ');
+}
+
 const _monthsEn = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 /// yyyy-MM-dd → ko: M/d, en: 'Oct 7'

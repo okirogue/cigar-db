@@ -45,7 +45,12 @@ class _HumidorScreenState extends State<HumidorScreen> {
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 20),
-            child: Center(child: SubText(tr('총 ${st.totalQty}개비', '${st.totalQty} total'), size: 14)),
+            child: Center(
+              child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
+                SubText(tr('총 ${st.totalQty}개비', '${st.totalQty} total'), size: 14),
+                if (st.stockValue().isNotEmpty) SubText(fmtValue(st.stockValue()), size: 11),
+              ]),
+            ),
           ),
         ],
       ),
@@ -95,6 +100,10 @@ class _HumidorScreenState extends State<HumidorScreen> {
                 PillChip(label: tr('수량', 'Qty'), dark: true, selected: _sort == StockSort.qty, onTap: () => setState(() => _sort = StockSort.qty)),
                 const SizedBox(width: 8),
                 PillChip(label: tr('숙성일', 'Aging'), dark: true, selected: _sort == StockSort.aging, onTap: () => setState(() => _sort = StockSort.aging)),
+                if (current != null && st.stockValue(current.id).isNotEmpty) ...[
+                  const Spacer(),
+                  Flexible(child: Text(fmtValue(st.stockValue(current.id)), textAlign: TextAlign.right, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: C.accent))),
+                ],
               ],
             ),
           ),
