@@ -107204,57 +107204,125 @@
     "brand": "Atabey",
     "name": "Atabey",
     "notes": {
-      "official": [],
-      "review": []
+      "official": [
+        "cedar",
+        "vanilla",
+        "caramel",
+        "cream",
+        "almond",
+        "white_pepper",
+        "honey"
+      ],
+      "review": [
+        "vanilla",
+        "almond",
+        "cedar",
+        "cream",
+        "coffee",
+        "butter",
+        "spice"
+      ]
     },
     "note_sources": [
       {
-        "source": "review:halfwheel",
-        "vitola": "Duendes 6 1/8 x 54",
-        "tags": [],
-        "text": "Selected Tobacco (Nelson Alfonso) ultra-premium line: Ecuadorian shade-grown wrapper, Dominican binder, Peruvian and Nicaraguan filler; made at Tabacos de Costa Rica, aged 5 years after rolling. Duendes is a torpedo, tube option from 2024. https://halfwheel.com/selected-tobaccos-atabey-line-adds-tube-option-for-duendes-vitola/444306"
-      },
-      {
-        "source": "review:cigar-coop",
+        "source": "official:united-cigars/cigarcountry",
         "vitola": "",
-        "tags": [],
-        "text": "Vitolas: Idolos 4 x 55, Sabios 5 1/4 x 52, Divinos 4 1/2 x 50, Brujos 5 x 52, Delirios 5 3/4 x 55, Duendes 6 x 54 (torpedo), Ritos 6 1/8 x 55, Misticos 6 3/4 x 56, Benditos 7 1/4 x 58, Spiritus 7 1/2 x 40, Dioses 8 x 50. https://cigar-coop.com/2019/07/cigar-news-selected-tobacco-launches-atabey-idolos-and-sabios-line-extensions.html"
+        "tags": [
+          "cedar",
+          "vanilla",
+          "caramel",
+          "cream",
+          "almond",
+          "white_pepper",
+          "honey"
+        ],
+        "text": "Atabey — Nelson Alfonso(코이바 베이케 밴드 디자이너)의 Selected Tobacco, 코스타리카 Tabacos de Costa Rica(Santiago de Puriscal) 생산. 에콰도르 Connecticut Shade 래퍼 + 도미니카 바인더 + 페루·니카라과 필러(필러 구성은 공식 비공개). 롤링 후 5종 시더(쿠바·스페인·레바논·브라질·멕시코) 숙성실에서 5년 숙성 후 출시. Mild-Medium. 공식 노트: vanilla·toasted cedar·creamy caramel; cedar·toasted almond·white pepper; 마스터블렌더 노트 sweet cedar, dark fruit, caramel, leather, maraschino cherry, graham cracker, café con leche. 12 비톨라, 25입 박스 또는 10입·3팩·휴미튜브. 개비 $20~46.",
+        "confidence": "high",
+        "urls": [
+          "https://cigarcountry.com/brand/atabey-cigars/",
+          "https://www.cigaraficionado.com/article/selected-tobacco-releases-elegant-atabey-tubos",
+          "https://halfwheel.com/review-atabey-spiritus"
+        ]
       },
       {
-        "source": "shop:tobacconistofgreenwich",
-        "vitola": "Duendes 6 x 54",
-        "tags": [],
-        "text": "Medium strength; smooth and complex with cream, cedar and honey. https://tobacconistofgreenwich.com/product/atabey-duendes"
+        "source": "review:cigaraficionado",
+        "vitola": "Dioses",
+        "tags": [
+          "cream",
+          "vanilla",
+          "almond",
+          "cedar"
+        ],
+        "text": "CA 89점 (2026 7/8월호, Dioses 8x50, $46.50): 길고 라이트한 시가, 크리미한 질감에 vanilla·almond·cedar. Mild-Medium.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/27200/name/atabey-dioses"
+        ]
+      },
+      {
+        "source": "review:thecigarauthority",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "butter",
+          "spice",
+          "sweet",
+          "woody"
+        ],
+        "text": "The Cigar Authority(유통사 United Cigars 계열이라 참고만): Brujos·Misticos·Spiritus·Hechizos 100점, Divinos 98, Ritos STARS 92.3. Hechizos(4x40)는 coffee·buttery·약간의 spice가 큰 게이지보다 잘 나오고, Brujos는 단맛이 끝까지 유지, Divinos는 중반 이후 woodsy. halfwheel은 코어 라인 87점대.",
+        "confidence": "medium",
+        "urls": [
+          "https://thecigarauthority.com/atabey-hechizos-cigar-review/",
+          "https://thecigarauthority.com/cigar-review-atabey-divinos"
+        ]
       }
     ],
     "verified": true,
     "vitolas": [
-      "Hechizos 4 x 40",
-      "Idolos 4 x 55",
-      "Divinos 4 1/2 x 50",
-      "Brujos 5 x 52",
-      "Sabios 5 1/4 x 52",
-      "Delirios 5 3/4 x 55",
-      "Duendes 6 x 54",
-      "Ritos 6 1/8 x 55",
-      "Misticos 6 3/4 x 56",
-      "Benditos 7 1/4 x 58",
-      "Spiritus 7 1/2 x 40",
-      "Dioses 8 x 50"
+      "Hechizos 4x40",
+      "Idolos 4x55",
+      "Divinos 4 2/5x50",
+      "Brujos 5x52",
+      "Sabios 5 1/4x52",
+      "Delirios 5 3/4x55",
+      "Duendes 6 1/8x54 (Torpedo; Tubos 2024)",
+      "Ritos 6 1/8x55",
+      "Misticos 6 3/4x56",
+      "Benditos 7 1/4x58",
+      "Spiritus 7 1/2x40 (Lancero)",
+      "Dioses 8x50 (10-Year Extra Aged LE 2023도 있음)"
     ],
     "specs": {
-      "wrapper": "Ecuadorian shade-grown",
-      "binder": "Dominican",
-      "filler": "Peruvian, Nicaraguan",
-      "strength": "medium"
+      "wrapper": "Ecuador Connecticut Shade (aged)",
+      "binder": "Dominican Republic",
+      "filler": "Peru, Nicaragua (undisclosed)",
+      "country": "Costa Rica",
+      "strength": "mild-medium"
     },
-    "updated": "2026-10-14",
+    "updated": "2026-12-21",
     "aliases": [
-      "Atabey Duendes"
+      "Atabey Duendes",
+      "Atabey Ritos",
+      "Atabey Brujos",
+      "Atabey Delirios",
+      "Atabey Sabios",
+      "Atabey Divinos",
+      "Atabey Hechizos",
+      "Atabey Idolos",
+      "Atabey Misticos",
+      "Atabey Benditos",
+      "Atabey Spiritus",
+      "Atabey Dioses"
     ],
     "seed": {
       "shops": "user-suggestion",
       "cuban": false
+    },
+    "ratings": {
+      "ca": {
+        "score": 89,
+        "url": "https://www.cigaraficionado.com/ratings/27200/name/atabey-dioses"
+      }
     }
   },
   "angelenos": {
@@ -112331,5 +112399,62 @@
       "Horacio Classic HM V Maduro"
     ],
     "updated": "2026-12-20"
+  },
+  "atabey-black": {
+    "id": "atabey-black",
+    "brand": "Atabey",
+    "name": "Black",
+    "notes": {
+      "official": [
+        "coffee",
+        "leather",
+        "pepper",
+        "cocoa",
+        "molasses",
+        "ginger"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "official:united-cigars/cigarcountry/8to8",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "leather",
+          "pepper",
+          "cocoa",
+          "molasses",
+          "ginger"
+        ],
+        "text": "Atabey Black — 코어 Atabey의 다크 버전. 어두운 오일리 에콰도르(Habano/Oscuro 마두로) 래퍼 + 도미니카 바인더 + 도미니카·페루 필러, 5년 숙성, 코스타리카 생산. Medium-Full. 공식 노트 dark roasted coffee·leather·black pepper; 코어 라인의 honey·cream 자리에 cocoa·molasses·ginger. 비톨라: Ritos 6 1/8x55 (2023, 연 1회 한정 출하), Delirios 5 3/4x55 (2026, 8 to 8 Cigars 30주년 기념 → 10입 트래블 휴미더 1,500개 한정). 개비 $48~70. halfwheel 89점대.",
+        "confidence": "high",
+        "urls": [
+          "https://cigarcountry.com/brand/atabey-black/",
+          "https://www.cigarcentury.com/en/blog/atabey-black-delirios-marks-30th-anniversary-of-8",
+          "https://luxurycigarclub.com/blogs/cigars-101/atabey-vs-atabey-black"
+        ]
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Maduro (dark Habano/Oscuro)",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic, Peru",
+      "country": "Costa Rica",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Ritos 6 1/8x55 (2023~)",
+      "Delirios 5 3/4x55 (2026 LE)"
+    ],
+    "aliases": [
+      "Atabey Black Ritos",
+      "Atabey Black Delirios"
+    ],
+    "updated": "2026-12-21"
   }
 }
