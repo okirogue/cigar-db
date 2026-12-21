@@ -189,11 +189,26 @@ String fmtPrice(int v, String currency) {
   return '$sym${_group(whole)}.$cents';
 }
 
-/// 통화별 합계 → "1,234,000원 + \$84.00" (KRW 먼저)
+/// 통화별 합계 → 간단 표기 "313만원 + $84" (KRW 먼저). 1원 단위는 버림.
 String fmtValue(Map<String, int> v) {
   if (v.isEmpty) return '';
   final keys = v.keys.toList()..sort((a, b) => a == 'KRW' ? -1 : (b == 'KRW' ? 1 : a.compareTo(b)));
-  return keys.map((k) => fmtPrice(v[k]!, k)).join(' + ');
+  String one(String k) {
+    final x = v[k]!;
+    if (k == 'KRW') {
+      if (x >= 100000000) return L10n.isKo ? '${(x / 100000000).toStringAsFixed(1)}억원' : '₩${(x / 100000000).toStringAsFixed(1)}억';
+      if (x >= 10000) {
+        final man = x / 10000;
+        final t = man >= 100 ? man.round().toString() : man.toStringAsFixed(1).replaceAll(RegExp(r'\.0$'), '');
+        return L10n.isKo ? '$t만원' : '₩${t}만';
+      }
+      return fmtWon(x);
+    }
+    final whole = x ~/ 100;
+    final sym = switch (k) { 'USD' => r'$', 'EUR' => '€', 'JPY' => '¥', 'HKD' => r'HK$', _ => '$k ' };
+    return '$sym${_group(whole)}';
+  }
+  return keys.map(one).join(' + ');
 }
 
 const _monthsEn = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
