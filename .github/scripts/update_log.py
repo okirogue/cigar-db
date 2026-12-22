@@ -122,3 +122,23 @@ for n, s in plan:
     })
 req("POST", f"{BASE}:commit", {"writes": writes})
 print(f"updated {len(writes)} docs")
+
+# 공유 통계 사본(log_stats/<uid>_<log_id>)도 같은 필드로 맞춘다 — 통계 리포트가 이 컬렉션을 읽음
+SHARE_FIELDS = {"vitola", "score", "tags", "cigar_name", "cigar_id", "date", "place"}
+sw = []
+for n, s in plan:
+    log_id = n.rsplit("/", 1)[-1]
+    sf = {k: fv(v) for k, v in s.items() if k in SHARE_FIELDS}
+    if not sf:
+        continue
+    sname = f"{BASE}/log_stats/{uid}_{log_id}"
+    # 공유 사본이 없으면 (공유 꺼짐 등) 건너뜀 — 존재 확인은 raise 안 하는 별도 GET
+    chk = urllib.request.Request(sname, method="GET"); chk.add_header("Authorization", f"Bearer {TOKEN}")
+    try:
+        urllib.request.urlopen(chk, timeout=30).read()
+    except urllib.error.HTTPError:
+        continue
+    sw.append({"update": {"name": sname, "fields": sf}, "updateMask": {"fieldPaths": list(sf)}})
+if sw:
+    req("POST", f"{BASE}:commit", {"writes": sw})
+    print(f"updated {len(sw)} log_stats docs")
