@@ -112547,5 +112547,60 @@
       }
     },
     "updated": "2026-12-21"
+  },
+  "the-baco-ordinary": {
+    "id": "the-baco-ordinary",
+    "brand": "The Baco",
+    "name": "Ordinary",
+    "notes": {
+      "official": [],
+      "review": [
+        "caramel",
+        "spice",
+        "cedar",
+        "sweet",
+        "toast",
+        "brown_sugar"
+      ]
+    },
+    "note_sources": [
+      {
+        "source": "review:user",
+        "vitola": "Toro",
+        "tags": [
+          "caramel",
+          "spice",
+          "cedar",
+          "sweet",
+          "toast",
+          "brown_sugar"
+        ],
+        "text": "더바코(The Baco, 선릉) 매장 자체 블렌딩 시가. 제안자(호곰) 표기: Toro, 니카라과 래퍼·필러, Medium ('Odinary'로 입력됨). 온라인 정보 없음(매장 한정). MyHumidor 호곰 8.0/10: caramel, spice, cedar, sweet, toast, brown sugar.",
+        "confidence": "low",
+        "urls": []
+      }
+    ],
+    "verified": false,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Nicaragua (제안자 표기)",
+      "binder": "",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Toro"
+    ],
+    "aliases": [
+      "TheBaco Odinary",
+      "The Baco Odinary",
+      "더바코 오디너리",
+      "Baco Ordinary"
+    ],
+    "updated": "2026-12-23"
   }
 }
