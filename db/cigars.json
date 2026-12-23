@@ -112548,19 +112548,21 @@
     },
     "updated": "2026-12-21"
   },
-  "the-baco-ordinary": {
-    "id": "the-baco-ordinary",
-    "brand": "The Baco",
-    "name": "Ordinary",
+  "the-bacco-od": {
+    "id": "the-bacco-od",
+    "brand": "The Bacco",
+    "name": "OD",
     "notes": {
       "official": [],
       "review": [
-        "caramel",
-        "spice",
         "cedar",
+        "spice",
+        "caramel",
+        "brown_sugar",
         "sweet",
-        "toast",
-        "brown_sugar"
+        "nuts",
+        "citrus",
+        "toast"
       ]
     },
     "note_sources": [
@@ -112568,16 +112570,18 @@
         "source": "review:user",
         "vitola": "Toro",
         "tags": [
-          "caramel",
-          "spice",
           "cedar",
+          "spice",
+          "caramel",
+          "brown_sugar",
           "sweet",
-          "toast",
-          "brown_sugar"
+          "nuts",
+          "citrus",
+          "toast"
         ],
-        "text": "더바코(The Baco, 선릉) 매장 자체 블렌딩 시가. 제안자(호곰) 표기: Toro, 니카라과 래퍼·필러, Medium ('Odinary'로 입력됨). 온라인 정보 없음(매장 한정). MyHumidor 호곰 8.0/10: caramel, spice, cedar, sweet, toast, brown sugar.",
         "confidence": "low",
-        "urls": []
+        "urls": [],
+        "text": "더바코(The Bacco, 선릉) 매장 자체 블렌드. 제안자(호곰) 재제출 표기: Toro, 니카라과 필러, 멕시코 산안드레스 마두로 래퍼, Medium (처음엔 'TheBaco Odinary'로 입력). 온라인 정보 없음(매장 한정). MyHumidor 호곰 7.5/10: cedar, spice, caramel, brown sugar, sweet, nuts, citrus, toast."
       }
     ],
     "verified": false,
@@ -112586,7 +112590,7 @@
       "suggested": true
     },
     "specs": {
-      "wrapper": "Nicaragua (제안자 표기)",
+      "wrapper": "Mexican San Andrés Maduro",
       "binder": "",
       "filler": "Nicaragua",
       "country": "Nicaragua",
@@ -112596,10 +112600,12 @@
       "Toro"
     ],
     "aliases": [
+      "The Baco OD",
       "TheBaco Odinary",
       "The Baco Odinary",
-      "더바코 오디너리",
-      "Baco Ordinary"
+      "The Baco Ordinary",
+      "더바코 OD",
+      "Bacco OD"
     ],
     "updated": "2026-12-23"
   }
