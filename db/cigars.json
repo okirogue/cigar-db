@@ -112608,5 +112608,62 @@
       "Bacco OD"
     ],
     "updated": "2026-12-23"
+  },
+  "nub-mexico": {
+    "id": "nub-mexico",
+    "brand": "Nub",
+    "name": "México",
+    "notes": {
+      "official": [
+        "earth",
+        "spice",
+        "cocoa",
+        "leather",
+        "black_pepper"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "460",
+        "tags": [
+          "earth",
+          "spice",
+          "cocoa",
+          "leather",
+          "black_pepper"
+        ],
+        "text": "Oliva(Studio Tobac) Nub 라인 신작, 2026년 10월 미국 출시(InterTabac 2026 공개). 멕시코 San Andrés 래퍼 + 니카라과 바인더·필러, Tabacalera Oliva(Tabolisa) 제조. Oliva 공식: 미디엄 바디, 약간 스파이시. 리테일 설명: earth, fruit, black pepper, cocoa, leather, cayenne, mesquite. 460 (4×60, MSRP $10.83) 국제 유통, 464T (4×64 토피도)는 미국 한정. 아즈텍 모티브 밴드.",
+        "confidence": "medium",
+        "urls": [
+          "https://halfwheel.com/nub-mexico-arriving-at-stores/481210/",
+          "https://www.cigaraficionado.com/article/nub-mexico-coming-to-u-s-market-next-month"
+        ]
+      }
+    ],
+    "verified": true,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Mexican San Andrés",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "460 (4×60)",
+      "464T (4×64 Torpedo)"
+    ],
+    "aliases": [
+      "Nub Mexico",
+      "NUb México",
+      "Nub Mexico 460",
+      "넙 멕시코"
+    ],
+    "updated": "2026-12-24"
   }
 }
