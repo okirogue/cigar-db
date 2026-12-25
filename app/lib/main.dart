@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'data/analytics.dart';
 import 'data/installs.dart';
 import 'data/scan_service.dart';
+import 'data/web_update.dart';
 import 'l10n.dart';
 import 'screens/badges_screen.dart';
 import 'screens/diary_screen.dart';
@@ -17,6 +18,7 @@ Future<void> main() async {
   await L10n.init();
   await ScanService.instance.init(); // 실패해도 앱은 뜸 (스캔만 비활성)
   Installs.instance.ping(); // 실행 기록(플랫폼·언어·빌드) — 기다리지 않음
+  WebUpdate.instance.start(); // 웹판: 새 빌드 나오면 새로고침 배너
   runApp(
     ChangeNotifierProvider(
       create: (_) => AppState()..init(),
@@ -68,8 +70,26 @@ class Home extends StatefulWidget {
   State<Home> createState() => _HomeState();
 }
 
-class _HomeState extends State<Home> {
+class _HomeState extends State<Home> with WidgetsBindingObserver {
   int _tab = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // 탭을 다시 열었을 때도 새 빌드 확인
+    if (state == AppLifecycleState.resumed) WebUpdate.instance.check();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -79,7 +99,33 @@ class _HomeState extends State<Home> {
     }
     final pages = [BadgesScreen(onGoTab: (i) => setState(() => _tab = i)), const HumidorScreen(), const DiaryScreen(), const ExploreScreen()];
     return Scaffold(
-      body: IndexedStack(index: _tab, children: pages),
+      body: Column(children: [
+        // 웹판: 새 빌드가 올라오면 위에 배너 (안드로이드는 스토어가 알아서 갱신)
+        ValueListenableBuilder<int?>(
+          valueListenable: WebUpdate.instance.latest,
+          builder: (_, b, __) => b == null
+              ? const SizedBox.shrink()
+              : Material(
+                  color: C.accent,
+                  child: SafeArea(
+                    bottom: false,
+                    child: InkWell(
+                      onTap: WebUpdate.instance.reload,
+                      child: Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+                        child: Row(children: [
+                          const Icon(Icons.system_update_alt, color: Colors.white, size: 18),
+                          const SizedBox(width: 10),
+                          Expanded(child: Text(tr('새 버전(b$b)이 나왔어요', 'New version (b$b) available'), style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.w600))),
+                          Text(tr('새로고침', 'Refresh'), style: const TextStyle(color: Colors.white, fontSize: 13.5, fontWeight: FontWeight.w700, decoration: TextDecoration.underline, decorationColor: Colors.white)),
+                        ]),
+                      ),
+                    ),
+                  ),
+                ),
+        ),
+        Expanded(child: IndexedStack(index: _tab, children: pages)),
+      ]),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (i) {

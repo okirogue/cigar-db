@@ -23,13 +23,38 @@ class HumidorScreen extends StatefulWidget {
 class _HumidorScreenState extends State<HumidorScreen> {
   int? _selected; // null이면 첫 휴미더
   StockSort _sort = StockSort.added;
+  bool _searching = false;
+  final _queryCtl = TextEditingController();
+
+  @override
+  void dispose() {
+    _queryCtl.dispose();
+    super.dispose();
+  }
+
+  /// 검색: 모든 휴미더에서 이름·비톨라·브랜드로 찾는다 (어느 휴미더에 있는지 보여주기 위해)
+  List<StockItem> _search(AppState st, String q) {
+    final terms = q.toLowerCase().split(RegExp(r'\s+')).where((t) => t.isNotEmpty).toList();
+    if (terms.isEmpty) return [];
+    return st.allStock.where((s) {
+      final c = st.repo.byId(s.cigarId);
+      final hay = [s.cigarName, s.vitola ?? '', c?.brand ?? '', ...(c?.aliases ?? const <String>[])].join(' ').toLowerCase();
+      return terms.every(hay.contains);
+    }).toList();
+  }
 
   @override
   Widget build(BuildContext context) {
     final st = context.watch<AppState>();
     final humidors = st.humidors;
     final current = humidors.isEmpty ? null : humidors.firstWhere((h) => h.id == _selected, orElse: () => humidors.first);
-    final items = current == null ? <StockItem>[] : st.stockIn(current.id);
+    final query = _searching ? _queryCtl.text.trim() : '';
+    final items = query.isNotEmpty
+        ? _search(st, query)
+        : current == null
+            ? <StockItem>[]
+            : st.stockIn(current.id);
+    final humidorName = {for (final h in humidors) h.id: h.name};
     switch (_sort) {
       case StockSort.added:
         items.sort((a, b) => b.addedDate.compareTo(a.addedDate));
@@ -41,9 +66,31 @@ class _HumidorScreenState extends State<HumidorScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('휴미더', 'Humidor'), style: const TextStyle(fontSize: 24)),
+        title: _searching
+            ? TextField(
+                controller: _queryCtl,
+                autofocus: true,
+                textInputAction: TextInputAction.search,
+                decoration: InputDecoration(
+                  hintText: tr('시가 이름으로 찾기', 'Search cigars'),
+                  border: InputBorder.none,
+                  isDense: true,
+                  suffixIcon: _queryCtl.text.isEmpty ? null : IconButton(icon: const Icon(Icons.clear, size: 18), onPressed: () => setState(() => _queryCtl.clear())),
+                ),
+                style: const TextStyle(fontSize: 17),
+                onChanged: (_) => setState(() {}),
+              )
+            : Text(tr('휴미더', 'Humidor'), style: const TextStyle(fontSize: 24)),
         actions: [
-          Padding(
+          IconButton(
+            tooltip: tr('검색', 'Search'),
+            icon: Icon(_searching ? Icons.close : Icons.search),
+            onPressed: () => setState(() {
+              _searching = !_searching;
+              if (!_searching) _queryCtl.clear();
+            }),
+          ),
+          if (!_searching) Padding(
             padding: const EdgeInsets.only(right: 20),
             child: Center(
               child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -110,12 +157,19 @@ class _HumidorScreenState extends State<HumidorScreen> {
           const SizedBox(height: 12),
           Expanded(
             child: items.isEmpty
-                ? Center(child: SubText(tr('아직 비어 있어요. 아래 + 입고로 시가를 넣어보세요.', 'Empty so far. Tap + Add below to add cigars.'), size: 13))
+                ? Center(
+                    child: SubText(
+                      query.isNotEmpty
+                          ? tr('"$query" 에 맞는 시가가 없어요.', 'No cigars match "$query".')
+                          : tr('아직 비어 있어요. 아래 + 입고로 시가를 넣어보세요.', 'Empty so far. Tap + Add below to add cigars.'),
+                      size: 13,
+                    ),
+                  )
                 : ListView.separated(
                     padding: const EdgeInsets.fromLTRB(20, 0, 20, 100),
                     itemCount: items.length,
                     separatorBuilder: (_, __) => const SizedBox(height: 10),
-                    itemBuilder: (_, i) => humidors.length > 1
+                    itemBuilder: (_, i) => humidors.length > 1 && query.isEmpty
                         ? LongPressDraggable<StockItem>(
                             data: items[i],
                             dragAnchorStrategy: pointerDragAnchorStrategy,
@@ -123,7 +177,7 @@ class _HumidorScreenState extends State<HumidorScreen> {
                             childWhenDragging: Opacity(opacity: 0.35, child: _StockCard(item: items[i])),
                             child: _StockCard(item: items[i]),
                           )
-                        : _StockCard(item: items[i]),
+                        : _StockCard(item: items[i], humidor: query.isEmpty ? null : humidorName[items[i].humidorId]),
                   ),
           ),
         ],
@@ -425,7 +479,8 @@ class _DashedButton extends StatelessWidget {
 
 class _StockCard extends StatelessWidget {
   final StockItem item;
-  const _StockCard({required this.item});
+  final String? humidor; // 검색 결과에선 어느 휴미더에 있는지 표시
+  const _StockCard({required this.item, this.humidor});
 
   @override
   Widget build(BuildContext context) {
@@ -450,6 +505,15 @@ class _StockCard extends StatelessWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  if (humidor != null)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 4),
+                      child: Row(children: [
+                        const Icon(Icons.inventory_2_outlined, size: 12, color: C.accent),
+                        const SizedBox(width: 4),
+                        Text(humidor!, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600, color: C.accent)),
+                      ]),
+                    ),
                   Text(item.cigarName, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500), maxLines: 2, overflow: TextOverflow.ellipsis),
                   const SizedBox(height: 2),
                   SubText(parts.join(' · ')),
