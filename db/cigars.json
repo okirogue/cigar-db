@@ -112783,5 +112783,64 @@
       "플로르 데 셀바"
     ],
     "updated": "2026-12-27"
+  },
+  "la-ley": {
+    "id": "la-ley",
+    "brand": "La Ley",
+    "name": "La Ley",
+    "notes": {
+      "official": [
+        "woody",
+        "nuts",
+        "earth",
+        "leather",
+        "cocoa"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "Robusto",
+        "tags": [
+          "woody",
+          "nuts",
+          "earth",
+          "leather",
+          "cocoa"
+        ],
+        "text": "벨기에 블렌더 Didier Houvenaghel(NyB Cigars)의 브랜드, 니카라과 AJ Fernandez 공장 제조. 에콰도르 하바노 래퍼 + 니카 바인더 + 온두라스·니카 필러(에스텔리·할라파), 미디엄. 우디·너티·어시, 가죽. 주로 유럽(스위스·프랑스·이탈리아) 유통, 미국 소매 거의 없음. 비톨라: Robusto(5×52~54), Mareva(4×44), Laguito No.6, Reserva 2015 라인(Exquisito 4.9×48·Laguito n.6 6.5×56, 2년 숙성 잎 + 롤링 후 1년 추가 숙성, 니카 래퍼). 제안자(호곰) 표기 Mild-Medium·니카 래퍼는 Reserva 쪽일 수 있음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-ley",
+          "https://www.cigarslover.com/?p=49456"
+        ]
+      }
+    ],
+    "verified": true,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Honduras, Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robusto",
+      "Mareva",
+      "Laguito No.6",
+      "Reserva 2015 Exquisito",
+      "Reserva 2015 Laguito No.6"
+    ],
+    "aliases": [
+      "La Ley Robusto",
+      "라 레이",
+      "Didier Houvenaghel La Ley"
+    ],
+    "updated": "2026-12-27"
   }
 }
