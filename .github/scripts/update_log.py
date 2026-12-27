@@ -84,7 +84,18 @@ def fv(x):
 uids = [d["name"].rsplit("/", 1)[-1] for d in collection("users", show_missing=True)]
 uid = next((u for u in uids if u.startswith(UID6)), None)
 if not uid:
-    raise SystemExit(f"UID not found: {UID6}")
+    # 동기화(로그인) 안 한 사용자는 users/ 가 없다 → 공유된 log_stats 만 읽어서 보여준다 (읽기 전용)
+    shared = []
+    for d in collection("log_stats"):
+        f = {k: val(v) for k, v in d.get("fields", {}).items()}
+        if str(f.get("uid") or "").startswith(UID6) and f.get("deleted") is not True:
+            shared.append(f)
+    if not shared:
+        raise SystemExit(f"UID not found: {UID6}")
+    print(f"uid={UID6}… (users/ 없음, 동기화 안 함) shared log_stats={len(shared)} — 읽기 전용")
+    for f in sorted(shared, key=lambda x: str(x.get("date") or "")):
+        print(f"  {f.get('date')} | {f.get('cigar_name')} | {f.get('vitola') or ''} | {f.get('score')} | {', '.join(f.get('tags') or [])}")
+    raise SystemExit(0)
 
 logs = []
 for d in collection(f"users/{uid}/logs"):
