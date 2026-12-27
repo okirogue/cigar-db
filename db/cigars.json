@@ -112665,5 +112665,123 @@
       "넙 멕시코"
     ],
     "updated": "2026-12-24"
+  },
+  "villiger-la-capitana": {
+    "id": "villiger-la-capitana",
+    "brand": "Villiger",
+    "name": "La Capitana",
+    "notes": {
+      "official": [
+        "cream",
+        "spice",
+        "cedar",
+        "bread"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "Toro",
+        "tags": [
+          "cream",
+          "spice",
+          "cedar",
+          "bread"
+        ],
+        "text": "같은 이름으로 두 세대가 있음. (1) 구세대(~2022 유럽 단종, 미국 번들 유통): 니카라과 하바노 콜로라도 래퍼 + 니카 바인더·필러 퓨로, 미디엄-풀, Toro·Churchill·Robusto·Gigante. (2) 2025 신세대(InterTabac 2025 공개, Villiger de Nicaragua 제조): 에콰도르 커네티컷 래퍼 + 니카 바인더 + 도미니카·니카 필러, 미디엄, 크리미·은은한 스파이스. CA Toro 92점, Lonsdale 90점(graham cracker 피니시). 터키색 밴드에 선장 그림.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26509/name/villiger-la-capitana-toro",
+          "https://www.cigarjournal.com/?p=71043"
+        ]
+      }
+    ],
+    "ratings": {
+      "ca": 92
+    },
+    "verified": true,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut (2025) / Nicaragua Habano (구세대)",
+      "binder": "Nicaragua",
+      "filler": "Dominican Republic, Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robusto",
+      "Toro",
+      "Lonsdale",
+      "Churchill",
+      "Gigante"
+    ],
+    "aliases": [
+      "La Capitana",
+      "빌리거 라 카피타나"
+    ],
+    "updated": "2026-12-27"
+  },
+  "maya-selva-flor-de-selva": {
+    "id": "maya-selva-flor-de-selva",
+    "brand": "Maya Selva",
+    "name": "Flor de Selva",
+    "notes": {
+      "official": [
+        "wood",
+        "cedar",
+        "dried_fruit",
+        "cream",
+        "sweet"
+      ],
+      "review": []
+    },
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "Robusto",
+        "tags": [
+          "wood",
+          "cedar",
+          "dried_fruit",
+          "cream",
+          "sweet"
+        ],
+        "text": "Maya Selva(1995년 프랑스 설립, 온두라스 담배 전문) 플래그십. 온두라스 퓨로 — 탈랑가 재배 커네티컷 시드 래퍼, 하마스트란 하바노 바인더, 비소 하마스트란·리헤로 아사쿠알파 필러. 미디엄. 우디·시더·말린 과일, 크리미. Robusto 4¾×50. 마두로 버전은 온두라스 하바노 래퍼 + 브라질 마타피나 바인더(Grand Pressé Maduro 시가저널 2016 Top25 #18).",
+        "confidence": "medium",
+        "urls": [
+          "https://neptunecigar.com/flor-de-selva-cigar",
+          "https://halfwheel.com/flor-de-selva-grand-presse-maduro/130845/"
+        ]
+      }
+    ],
+    "verified": true,
+    "seed": {
+      "cuban": false,
+      "suggested": true
+    },
+    "specs": {
+      "wrapper": "Honduras Connecticut seed (Talanga)",
+      "binder": "Honduras (Jamastrán)",
+      "filler": "Honduras",
+      "country": "Honduras",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robusto (4¾×50)",
+      "No.15 (5½×54)",
+      "Toro (6×52)",
+      "Tempo (6×60)",
+      "Doble Corona (7½×52)"
+    ],
+    "aliases": [
+      "Flor De Selva Robusto",
+      "Flor de Selva",
+      "플로르 데 셀바"
+    ],
+    "updated": "2026-12-27"
   }
 }
