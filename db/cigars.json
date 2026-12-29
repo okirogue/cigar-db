@@ -81617,7 +81617,16 @@
     "brand": "Cohiba",
     "name": "Espléndidos",
     "notes": {
-      "official": [],
+      "official": [
+        "oak",
+        "nuts",
+        "toast",
+        "woody",
+        "spice",
+        "vanilla",
+        "cream",
+        "sweet"
+      ],
       "review": [
         "honey",
         "coffee",
@@ -81629,6 +81638,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "oak",
+          "nuts",
+          "toast",
+          "woody",
+          "spice",
+          "vanilla",
+          "cream",
+          "sweet"
+        ],
+        "text": "Cohiba Espléndidos(1989) — 7×47 처칠, Línea Clásica의 플래그십이자 CA '쿠바의 스타 시가' 원년 5선. CA 92(2025): '오키하고 깊게 너티, 토스티드 프랄린·우드·스파이스, 바닐라빈이 묶어주고 베일리스 아이리시 크림 같은 복합 피니시'; 91(2024). 쿠반 중 가장 위조가 많은 시가.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26229/name/cohiba-esplendido-churchill",
+          "https://www.cigaraficionado.com/ratings/25580/name/cohiba-esplendido-churchill",
+          "https://www.cigaraficionado.com/article/cubas-new-cigar-stars-19088"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -81659,8 +81689,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81669,15 +81699,24 @@
     "specs": {
       "length_in": "7.0",
       "ring_gauge": "47",
-      "strength": "Medium to Full",
+      "strength": "medium",
       "factory_vitola": "Julieta No.2",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Julieta No.2 (7×47 Churchill)"
+    ],
     "aliases": [
       "Esplendidos",
       "Cohiba Esplendidos"
-    ]
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "cohiba-exquisitos": {
     "id": "cohiba-exquisitos",
@@ -81731,7 +81770,16 @@
     "brand": "Cohiba",
     "name": "Robustos",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "floral",
+        "oak",
+        "tobacco",
+        "leather",
+        "earth",
+        "spice",
+        "nuts"
+      ],
       "review": [
         "honey",
         "coffee",
@@ -81743,6 +81791,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "floral",
+          "oak",
+          "tobacco",
+          "leather",
+          "earth",
+          "spice",
+          "nuts"
+        ],
+        "text": "Cohiba Robustos(1989) — 코이바 글로벌 출시와 함께 추가된 Línea Clásica 로부스토, 당시 가장 두꺼운 코이바. CA 95(2019 Top25): '세련되고 맛있는, 강력한 시가 — 명성에 걸맞음'; 2023: '색만큼 가벼운 바디, 크리미, 섬세한 꽃·오크, 프레시 토바코 뒷맛(편차 있음)'. CA '쿠바의 스타 시가' 원년 5선 중 하나.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/21849/name/cohiba-robusto-robusto",
+          "https://www.cigaraficionado.com/ratings/24728/name/cohiba-robusto",
+          "https://www.cigaraficionado.com/article/cubas-new-cigar-stars-19088"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -81773,8 +81842,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81783,11 +81852,20 @@
     "specs": {
       "length_in": "4.9",
       "ring_gauge": "50",
-      "strength": "Medium to Full",
+      "strength": "medium-full",
       "factory_vitola": "Robustos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Robusto (4⅞×50)"
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "cohiba-piramides-extra": {
     "id": "cohiba-piramides-extra",
@@ -82083,7 +82161,17 @@
     "brand": "Cohiba",
     "name": "Siglo III",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "nuts",
+        "cinnamon",
+        "bread",
+        "caramel",
+        "grass",
+        "tobacco",
+        "sweet",
+        "spice"
+      ],
       "review": [
         "grass",
         "hay",
@@ -82095,6 +82183,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "nuts",
+          "cinnamon",
+          "bread",
+          "caramel",
+          "grass",
+          "tobacco",
+          "sweet",
+          "spice"
+        ],
+        "text": "Cohiba Siglo III — 6×42 코로나 그란데, 시글로 중 가장 클래식한 롱 코로나. CA 92(2022): '아담하고 매력적 — 매 모금 시나몬·프레시 토바코, 풍부한 그레이엄 효과'; 90(2026): 꽃향 → 너티·카라멜·그레이엄, 약간 페이퍼리 피니시; 2020: 꽃향·너티·풀, 진저스냅; 88(2021).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23507/name/cohiba-siglo-iii-corona",
+          "https://www.cigaraficionado.com/ratings/27057/name/cohiba-siglo-iii",
+          "https://www.cigaraficionado.com/ratings/22193/name/cohiba-siglo-iii-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -82125,8 +82235,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82135,18 +82245,38 @@
     "specs": {
       "length_in": "6.1",
       "ring_gauge": "42",
-      "strength": "Medium",
+      "strength": "medium",
       "factory_vitola": "Coronas Grandes",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Corona Grande (6×42)"
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "cohiba-siglo-iv": {
     "id": "cohiba-siglo-iv",
     "brand": "Cohiba",
     "name": "Siglo IV",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "dried_fruit",
+        "oak",
+        "nuts",
+        "bread",
+        "caramel",
+        "honey",
+        "cherry",
+        "cream",
+        "cocoa"
+      ],
       "review": [
         "hay",
         "honey",
@@ -82158,6 +82288,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "dried_fruit",
+          "oak",
+          "nuts",
+          "bread",
+          "caramel",
+          "honey",
+          "cherry",
+          "cream",
+          "cocoa"
+        ],
+        "text": "Cohiba Siglo IV — 5⅝×46 코로나 고르다, 시글로 시리즈 중 균형의 표본. CA 93(2024): '세련되고 광택 있되 과하지 않음 — 꽃향 → 졸인 배·오크 샤르도네·로스트 캐슈, 그레이엄 피니시'; 91(2023): 크리미, 솔티드 카라멜·누가·허니 너트·건체리; 2010 Tubo: 달고 짭짤한 미디엄, 쫀득한 미티, 코코아빈; 89(2017).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25402/name/cohiba-siglo-iv-toro",
+          "https://www.cigaraficionado.com/ratings/24513/name/cohiba-siglo-iv-toro",
+          "https://www.cigaraficionado.com/ratings/14055/name/cohiba-siglo-iv-tubo-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -82188,8 +82341,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82198,11 +82351,20 @@
     "specs": {
       "length_in": "5.6",
       "ring_gauge": "46",
-      "strength": "Medium",
+      "strength": "medium",
       "factory_vitola": "Coronas Gordas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Corona Gorda (5⅝×46), 튜보 포함"
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "cohiba-siglo-v": {
     "id": "cohiba-siglo-v",
@@ -82258,7 +82420,19 @@
     "brand": "Cohiba",
     "name": "Siglo VI",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "oak",
+        "nuts",
+        "almond",
+        "bread",
+        "citrus",
+        "leather",
+        "brown_sugar",
+        "espresso",
+        "dried_fruit",
+        "cocoa"
+      ],
       "review": [
         "honey",
         "coffee",
@@ -82270,6 +82444,30 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "oak",
+          "nuts",
+          "almond",
+          "bread",
+          "citrus",
+          "leather",
+          "brown_sugar",
+          "espresso",
+          "dried_fruit",
+          "cocoa"
+        ],
+        "text": "Cohiba Siglo VI(2002~03) — Línea 1492(시글로 시리즈, 클래시카보다 순함)의 대표작. 당시 가장 두꺼운 코이바, 최초의 립스틱형 풀탑 튜브. 리게로 반 장만 써서 바디는 있으나 과하지 않음. CA 94(2024): '꽃향 → 오크·아몬드·로스트 피칸, 그레이엄, 오렌지 마말레이드 피니시'; 93(2022): 가죽·너티, 흑설탕·에스프레소·건베리, 초콜릿 피니시; 93 **2004 Top25 #3**, Tubo 93 **2017 Top25**; 2005: 가죽·시더·코코아·소금·너트, '현대 쿠반 최고'.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25071/name/cohiba-siglo-vi",
+          "https://www.cigaraficionado.com/ratings/23405/name/cohiba-siglo-vi-toro",
+          "https://www.cigaraficionado.com/ratings/22619/name/cohiba-siglo-vi-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -82299,8 +82497,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82309,11 +82507,20 @@
     "specs": {
       "length_in": "5.9",
       "ring_gauge": "52",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Cañonazo",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Cañonazo (5⅞×52), 튜보 포함"
+    ],
+    "ratings": {
+      "ca": 94
+    }
   },
   "cohiba-medio-siglo": {
     "id": "cohiba-medio-siglo",
@@ -82558,7 +82765,16 @@
     "brand": "Cohiba",
     "name": "BHK 52",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "coffee",
+        "cream",
+        "spice",
+        "nuts",
+        "sweet",
+        "cedar"
+      ],
       "review": [
         "cocoa",
         "leather",
@@ -82570,6 +82786,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "coffee",
+          "cream",
+          "spice",
+          "nuts",
+          "sweet",
+          "cedar"
+        ],
+        "text": "Cohiba Behike BHK 52(2010) — 엘 라기토 전용 생산, 식물 꼭대기의 희귀 메디오 티엠포 잎을 쓰는 코이바 최상위 라인. CA 97 **2010 Cigar of the Year** '오랜만에 나온 쿠바 최고의 시가, 클래식'; 94(2019·2021). CA '쿠바의 새 스타 시가'에서 Robusto·Esplendido·Siglo VI를 모두 능가한다고 평. 개당 $263+(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/14676/name/cohiba-behike-bhk-52-robusto",
+          "https://www.cigaraficionado.com/ratings/21566/name/cohiba-behike-bhk-52-robusto",
+          "https://www.cigaraficionado.com/article/ten-facts-about-cohiba-behike-cuba-s-top-cigar-brand"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -82586,8 +82823,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82596,8 +82833,18 @@
     "specs": {
       "length_in": "4.7",
       "ring_gauge": "52",
-      "strength": "Full",
-      "factory_vitola": "Laguito No.4"
+      "strength": "medium-full",
+      "factory_vitola": "Laguito No.4",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Laguito No.4 (4¾×52 Petit Robusto, 피그테일, 박스 10)"
+    ],
+    "ratings": {
+      "ca": 97
     }
   },
   "cohiba-bhk-54": {
@@ -82605,7 +82852,15 @@
     "brand": "Cohiba",
     "name": "BHK 54",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "coffee",
+        "spice",
+        "cocoa",
+        "cream",
+        "nuts"
+      ],
       "review": [
         "cocoa",
         "leather",
@@ -82617,6 +82872,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "coffee",
+          "spice",
+          "cocoa",
+          "cream",
+          "nuts"
+        ],
+        "text": "Cohiba Behike BHK 54 — 베히케 3종 중 중간 사이즈, 메디오 티엠포 블렌드. CA 94(2013 Top25): '대담한 가죽 연기에 단단한 흙 코어, 커피빈 — 풍부하고 기억에 남음, 비싸지만 값어치'. 개당 $328(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16972/name/cohiba-behike-bhk-54",
+          "https://www.cigaraficionado.com/ratings/16341/name/cohiba-behike-bhk-54"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -82633,8 +82907,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82643,8 +82917,18 @@
     "specs": {
       "length_in": "5.7",
       "ring_gauge": "54",
-      "strength": "Full",
-      "factory_vitola": "Laguito No.5"
+      "strength": "medium-full",
+      "factory_vitola": "Laguito No.5",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Laguito No.5 (5¾×54, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 94
     }
   },
   "cohiba-bhk-56": {
@@ -82652,7 +82936,14 @@
     "brand": "Cohiba",
     "name": "BHK 56",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "leather",
+        "earth",
+        "spice",
+        "cream",
+        "nuts"
+      ],
       "review": [
         "cocoa",
         "leather",
@@ -82664,6 +82955,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "leather",
+          "earth",
+          "spice",
+          "cream",
+          "nuts"
+        ],
+        "text": "Cohiba Behike BHK 56 — 베히케 중 가장 두꺼운 6½×56. CA 90(2015); 2013: '밝고 베인 많은 외형, 우디한 연기에 풍부한 가죽, 점화 전 래퍼가 살짝 거미(gummy)'. CA는 '3종 중 56은 완전히 받아들인 적 없다'고 평(52·54 대비 낮은 점수). 개당 $365(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18108/name/cohiba-behike-bhk-56",
+          "https://www.cigaraficionado.com/ratings/15682/name/cohiba-behike-bhk-56",
+          "https://www.cigaraficionado.com/article/ten-facts-about-cohiba-behike-cuba-s-top-cigar-brand"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -82680,8 +82990,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82690,8 +83000,18 @@
     "specs": {
       "length_in": "6.5",
       "ring_gauge": "56",
-      "strength": "Full",
-      "factory_vitola": "Laguito No.6"
+      "strength": "medium",
+      "factory_vitola": "Laguito No.6",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Laguito No.6 (6½×56, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "cohiba-novedosos-lcdh": {
@@ -86774,7 +87094,18 @@
     "brand": "Partagás",
     "name": "Shorts",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "spice",
+        "coffee",
+        "nuts",
+        "espresso",
+        "pepper",
+        "floral",
+        "vanilla",
+        "sweet",
+        "leather"
+      ],
       "review": [
         "leather",
         "bread",
@@ -86786,6 +87117,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "spice",
+          "coffee",
+          "nuts",
+          "espresso",
+          "pepper",
+          "floral",
+          "vanilla",
+          "sweet",
+          "leather"
+        ],
+        "text": "Partagás Shorts — 4⅜×42 미누토, 짧지만 파르타가스다운 강도. CA 92(2026): '작지만 즉시 큰 흙·스파이스·커피빈, 히스바 단맛으로 묶임'; 91(2019): 토스티·우디 → 마지팬·에스프레소빈·레드페퍼; 2024: 우디·꽃향 → 바닐라 누가, 흙·허브 피니시; 2015: 흙·호두·가죽.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26677/name/partagas-short-petit-corona",
+          "https://www.cigaraficionado.com/ratings/20903/name/partagas-short-petit-corona",
+          "https://www.cigaraficionado.com/ratings/25494/name/partagas-short"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -86815,8 +87169,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86825,15 +87179,24 @@
     "specs": {
       "length_in": "4.3",
       "ring_gauge": "42",
-      "strength": "Full",
+      "strength": "medium-full",
       "factory_vitola": "Minutos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Minuto (4⅜×42 Petit Corona)"
+    ],
     "aliases": [
       "Partagas",
       "Partagas Shorts"
-    ]
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "partagas-super-partagas": {
     "id": "partagas-super-partagas",
@@ -87143,7 +87506,13 @@
     "brand": "Partagás",
     "name": "Serie D No.6",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "nuts",
+        "spice",
+        "woody",
+        "coffee"
+      ],
       "review": [
         "pepper",
         "tobacco",
@@ -87155,6 +87524,22 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "nuts",
+          "spice",
+          "woody",
+          "coffee"
+        ],
+        "text": "Partagás Serie D No.6(2016) — 알파벳 시리즈 최소형 3½×50. CA 89(2026, 박스 2025.12). D No.4의 압축판 성격.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26768/name/partagas-serie-d-no-6-miscellaneous"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -87184,8 +87569,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87194,22 +87579,40 @@
     "specs": {
       "length_in": "3.5",
       "ring_gauge": "50",
-      "strength": "Full",
+      "strength": "medium",
       "factory_vitola": "D No.6",
-      "strength_felt": "full"
+      "strength_felt": "full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "D No.6 (3½×50)"
+    ],
     "aliases": [
       "Partagas",
       "Partagas Serie D No.6"
-    ]
+    ],
+    "ratings": {
+      "ca": 89
+    }
   },
   "partagas-serie-e-no-2": {
     "id": "partagas-serie-e-no-2",
     "brand": "Partagás",
     "name": "Serie E No.2",
     "notes": {
-      "official": [],
+      "official": [
+        "almond",
+        "nuts",
+        "caramel",
+        "earth",
+        "spice",
+        "coffee",
+        "woody",
+        "sweet"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -87221,6 +87624,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "almond",
+          "nuts",
+          "caramel",
+          "earth",
+          "spice",
+          "coffee",
+          "woody",
+          "sweet"
+        ],
+        "text": "Partagás Serie E No.2(2011) — 알파벳 시리즈의 5½×54 토로. CA 2022: '달콤·짭짤의 조화 — 아몬드·바다소금·피넛·버터스카치, 대단한 경험'; 89(2025): 스위트 스파이스·흙·너트, 피니시 드라이·산미; 2026: 호두·소금·히코리, 흙내 커피빈, 탱기 피니시.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23628/name/partagas-serie-e-no-2-toro",
+          "https://www.cigaraficionado.com/ratings/25915/name/partagas-serie-e-no-2",
+          "https://www.cigaraficionado.com/ratings/27193/name/partagas-serie-e-no-2-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -87251,8 +87675,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87261,22 +87685,41 @@
     "specs": {
       "length_in": "5.5",
       "ring_gauge": "54",
-      "strength": "Full",
+      "strength": "medium",
       "factory_vitola": "Duke",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Duke (5½×54 Toro)"
+    ],
     "aliases": [
       "Partagas",
       "Partagas Serie E No.2"
-    ]
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "partagas-serie-p-no-2": {
     "id": "partagas-serie-p-no-2",
     "brand": "Partagás",
     "name": "Serie P No.2",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "coffee",
+        "caramel",
+        "hay",
+        "oak",
+        "nuts",
+        "spice",
+        "sweet",
+        "cocoa"
+      ],
       "review": [
         "coffee",
         "bread",
@@ -87288,6 +87731,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "coffee",
+          "caramel",
+          "hay",
+          "oak",
+          "nuts",
+          "spice",
+          "sweet",
+          "cocoa"
+        ],
+        "text": "Partagás Serie P No.2(2000 Pirámide → 2005 알파벳 시리즈 편입) — 몬테크리스토 No.2와 같은 치수의 파르타가스 피라미드, Habanos는 풀바디 쪽으로 마케팅. CA 95(2024 Top25): '아름답게 균형 잡히고 복합적 — 넛맥…'; 94(2012): '해마다 좋아져 지금은 몬테 2보다 낫다'; 88(2022): 카라멜 터치, 짚·건초·흙, 오크 피니시; 2010: 커피빈·흙, 카라멜·리코리스.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25309/name/partagas-serie-p-no-2",
+          "https://www.cigaraficionado.com/ratings/15420/name/partagas-serie-p-no-2-figurado",
+          "https://www.cigaraficionado.com/ratings/23823/name/partagas-serie-p-no-2-figurado"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -87319,8 +87784,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87329,15 +87794,24 @@
     "specs": {
       "length_in": "6.1",
       "ring_gauge": "52",
-      "strength": "Full",
+      "strength": "medium-full",
       "factory_vitola": "Pirámides",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Pirámide (6⅛×52)"
+    ],
     "aliases": [
       "Partagas",
       "Partagas Serie P No.2"
-    ]
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "partagas-culebras": {
     "id": "partagas-culebras",
@@ -87573,7 +88047,13 @@
     "brand": "Partagás",
     "name": "Capitols",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "spice",
+        "coffee",
+        "nuts",
+        "leather"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -87586,6 +88066,22 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "spice",
+          "coffee",
+          "nuts",
+          "leather"
+        ],
+        "text": "Partagás Capitols — 5⅛×42 페팃 코로나, 5개입 틴 전용(£87/틴). CA 91(2020, 박스 2020.4): 적갈색, 플랫 헤드, 풀바디.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22506/name/partagas-capitols"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -87603,8 +88099,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87613,13 +88109,23 @@
     "specs": {
       "length_in": "5.1",
       "ring_gauge": "42",
-      "strength": "Full",
-      "factory_vitola": "Marevas"
+      "strength": "full",
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
       "Partagas Capitols"
-    ]
+    ],
+    "vitolas": [
+      "Petit Corona (5⅛×42, 5개입 틴)"
+    ],
+    "ratings": {
+      "ca": 91
+    }
   },
   "partagas-salomones-lcdh": {
     "id": "partagas-salomones-lcdh",
@@ -88859,7 +89365,14 @@
     "brand": "H. Upmann",
     "name": "Connoisseur No.1",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "citrus",
+        "mineral",
+        "cocoa",
+        "sweet",
+        "woody"
+      ],
       "review": [
         "cream",
         "coffee",
@@ -88871,6 +89384,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "citrus",
+          "mineral",
+          "cocoa",
+          "sweet",
+          "woody"
+        ],
+        "text": "H. Upmann Connoisseur No.1 — 5×48 에르모소 No.4, 코노셔 라인의 원조. CA 87(2020): '매우 시더리, 전면 시트러스, 미네랄 저류, 간헐적 초콜릿 단맛, 초키한 피니시'. 2017 Connossieur A, 2021 No.2 추가.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22018/name/h-upmann-connoisseur-no-1-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -88900,8 +89430,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88910,11 +89440,20 @@
     "specs": {
       "length_in": "5.0",
       "ring_gauge": "48",
-      "strength": "Light to Medium",
+      "strength": "medium-full",
       "factory_vitola": "Hermosos No.4",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Hermoso No.4 (5×48 Robusto)"
+    ],
+    "ratings": {
+      "ca": 87
+    }
   },
   "h-upmann-coronas-major": {
     "id": "h-upmann-coronas-major",
@@ -89062,7 +89601,18 @@
     "brand": "H. Upmann",
     "name": "Magnum 46",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "nuts",
+        "almond",
+        "honey",
+        "coffee",
+        "bread",
+        "cinnamon",
+        "dried_fruit",
+        "vanilla",
+        "cocoa"
+      ],
       "review": [
         "bread",
         "coffee",
@@ -89074,6 +89624,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "nuts",
+          "almond",
+          "honey",
+          "coffee",
+          "bread",
+          "cinnamon",
+          "dried_fruit",
+          "vanilla",
+          "cocoa"
+        ],
+        "text": "H. Upmann Magnum 46 — 5⅝×46 코로나 고르다, 업만 매그넘 라인의 원조. CA 93(2026): '꽃향 → 달콤·너티, 아몬드 누가·꿀·카푸치노, 마지팬 피니시'; 90(2022·2023): 호두·바닐라, 건과일·우드; 2021: 아몬드·호두·꿀, 시나몬·그레이엄; 2015: '밀크초콜릿 폭탄, 코코아 파우더 피니시'; 2012: 토스티·밀, 그레이엄·블랙체리.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26582/name/h-upmann-magnum-46-toro",
+          "https://www.cigaraficionado.com/ratings/24334/name/h-upmann-magnum-46",
+          "https://www.cigaraficionado.com/ratings/17421/name/h-upmann-magnum-46-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89103,8 +89676,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89113,11 +89686,20 @@
     "specs": {
       "length_in": "5.6",
       "ring_gauge": "46",
-      "strength": "Light to Medium",
+      "strength": "medium",
       "factory_vitola": "Coronas Gordas",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Corona Gorda (5⅝×46), 튜보 포함"
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "h-upmann-magnum-50": {
     "id": "h-upmann-magnum-50",
@@ -89367,7 +89949,16 @@
     "brand": "H. Upmann",
     "name": "Sir Winston",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "nuts",
+        "cream",
+        "honey",
+        "cedar",
+        "spice",
+        "leather",
+        "floral"
+      ],
       "review": [
         "bread",
         "coffee",
@@ -89391,6 +89982,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "nuts",
+          "cream",
+          "honey",
+          "cedar",
+          "spice",
+          "leather",
+          "floral"
+        ],
+        "text": "H. Upmann Sir Winston — 처칠 경 헌정 7×47 처칠, 업만 라인의 플래그십. CA 94(2018, 박스 2017.6). 업만 특유의 우디·너티·크리미 미디엄 프로필의 장시간 버전.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20498/name/h-upmann-sir-winston-churchill"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89434,8 +90044,8 @@
         "title": "H. Upmann Sir Winston Gran Reserva Cosecha 2011"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -89444,7 +90054,7 @@
     "specs": {
       "length_in": "7.0",
       "ring_gauge": "47",
-      "strength": "Light to Medium",
+      "strength": "medium",
       "factory_vitola": "Julieta No.2",
       "strength_felt": "medium",
       "country": "Cuba",
@@ -89453,6 +90063,12 @@
       "filler": "Cuba",
       "length": "7 Inches",
       "ring": "47"
+    },
+    "vitolas": [
+      "Julieta No.2 (7×47 Churchill)"
+    ],
+    "ratings": {
+      "ca": 94
     }
   },
   "h-upmann-no-2": {
@@ -89460,7 +90076,19 @@
     "brand": "H. Upmann",
     "name": "Upmann No.2",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "coffee",
+        "bread",
+        "leather",
+        "tea",
+        "woody",
+        "cocoa",
+        "pepper",
+        "almond",
+        "floral",
+        "spice"
+      ],
       "review": [
         "leather",
         "bread",
@@ -89472,6 +90100,30 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "coffee",
+          "bread",
+          "leather",
+          "tea",
+          "woody",
+          "cocoa",
+          "pepper",
+          "almond",
+          "floral",
+          "spice"
+        ],
+        "text": "H. Upmann No.2 — 몬테크리스토 No.2의 '내부자용 복사본', 모든 업만은 단일 공장(구 RyJ 공장)에서 생산. CA 94: '흙·너트·커피빈의 단단한 코어, 3년 연속 블라인드 우수'; 92(2014): 너티·그레이엄·가죽 → 로스트 커피빈, 솔티 우디 피니시; 92(2020): 라이트 티·우드 → 초콜릿·너트·블랙페퍼; 2024: 아몬드 페이스트·아몬드 쿠키; 2026: 베르가못·가죽·넛맥·카다멈.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/14684/name/cigars",
+          "https://www.cigaraficionado.com/ratings/17125/name/cigars",
+          "https://www.cigaraficionado.com/ratings/26485/name/h-upmann-no-2"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -89488,8 +90140,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89498,8 +90150,18 @@
     "specs": {
       "length_in": "6.1",
       "ring_gauge": "52",
-      "strength": "Light to Medium",
-      "factory_vitola": "Pirámides"
+      "strength": "medium-full",
+      "factory_vitola": "Pirámides",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Pirámide (6⅛×52)"
+    ],
+    "ratings": {
+      "ca": 94
     }
   },
   "h-upmann-half-corona": {
@@ -89507,7 +90169,18 @@
     "brand": "H. Upmann",
     "name": "Half Corona",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "caramel",
+        "woody",
+        "nuts",
+        "cedar",
+        "dried_fruit",
+        "cinnamon",
+        "bread",
+        "mineral",
+        "pepper"
+      ],
       "review": [
         "tobacco",
         "bread",
@@ -89519,6 +90192,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "caramel",
+          "woody",
+          "nuts",
+          "cedar",
+          "dried_fruit",
+          "cinnamon",
+          "bread",
+          "mineral",
+          "pepper"
+        ],
+        "text": "H. Upmann Half Corona(2011) — 3½×44, 20~30분 쿠반 입문·점심용 베스트셀러. CA 90(2025): '느리고 시원한 연소, 꽃향·단맛·카라멜, 탱기 우드, 너티 피니시'; 2023: 시더·과일, 시나몬, 페퍼 피니시; 2021: 드라이·솔티 → 미네랄 → 쿠키 반죽; 2017: 꽃·빵 → 솔티 흙.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26245/name/h-upmann-half-corona",
+          "https://www.cigaraficionado.com/ratings/24639/name/h-upmann-half-corona-odd",
+          "https://www.cigaraficionado.com/ratings/22853/name/h-upmann-half-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89548,8 +90244,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89558,11 +90254,20 @@
     "specs": {
       "length_in": "3.5",
       "ring_gauge": "44",
-      "strength": "Light to Medium",
+      "strength": "medium",
       "factory_vitola": "Half Corona",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Half Corona (3½×44, 박스 25 / 틴 5)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "h-upmann-connossieur-no-2": {
     "id": "h-upmann-connossieur-no-2",
@@ -89747,7 +90452,18 @@
     "brand": "H. Upmann",
     "name": "Connossieur A (Habanos Specialist)",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "tea",
+        "cedar",
+        "dried_fruit",
+        "nuts",
+        "oak",
+        "citrus",
+        "cream",
+        "honey",
+        "sweet"
+      ],
       "review": [
         "cream",
         "cedar",
@@ -89757,6 +90473,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "tea",
+          "cedar",
+          "dried_fruit",
+          "nuts",
+          "oak",
+          "citrus",
+          "cream",
+          "honey",
+          "sweet"
+        ],
+        "text": "H. Upmann Connossieur A — 2017 Habanos Specialist 한정으로 출시, 이후 정규. CA 90(2021): 오크·꽃향 → 건과일·호두·누가; 2022: 토스티 → 크리미·너티·레몬필; 2026: 라벤더·복숭아·진저, 오렌지 마말레이드. (h-upmann-connoisseur-a와 동일 시가)",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23058/name/h-upmann-connossieur-a-toro",
+          "https://www.cigaraficionado.com/ratings/26728/name/h-upmann-connossieur-a-toro"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -89771,8 +90509,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89781,8 +90519,18 @@
     "specs": {
       "length_in": "5.5",
       "ring_gauge": "52",
-      "strength": "Light to Medium",
-      "factory_vitola": "Genios"
+      "strength": "medium",
+      "factory_vitola": "Genios",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Toro (5½×52)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "h-upmann-connossieur-b-habanos-specialist": {
@@ -89790,7 +90538,14 @@
     "brand": "H. Upmann",
     "name": "Connossieur B (Habanos Specialist)",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "nuts",
+        "dried_fruit",
+        "toast",
+        "sweet",
+        "cream"
+      ],
       "review": [
         "cream",
         "cedar",
@@ -89800,6 +90555,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "nuts",
+          "dried_fruit",
+          "toast",
+          "sweet",
+          "cream"
+        ],
+        "text": "H. Upmann Connossieur B(2018, Habanos Specialist 한정) — CA 2018: '커피빈·카페오레·피넛이 건무화과 단맛과 아름답게 조화, 토스티 피니시'(£12.22).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20365/name/h-upmann-connossieur-b-toro"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -89814,8 +90586,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89824,8 +90596,18 @@
     "specs": {
       "length_in": "5.9",
       "ring_gauge": "54",
-      "strength": "Light to Medium",
-      "factory_vitola": "Geniales"
+      "strength": "medium",
+      "factory_vitola": "Geniales",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Toro (5½×52?)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "bolivar-belicosos-finos": {
@@ -89833,7 +90615,19 @@
     "brand": "Bolívar",
     "name": "Belicosos Finos",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "cocoa",
+        "coffee",
+        "pepper",
+        "leather",
+        "nuts",
+        "honey",
+        "caramel",
+        "brown_sugar",
+        "spice",
+        "oak"
+      ],
       "review": [
         "cedar",
         "cinnamon",
@@ -89846,6 +90640,30 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "cocoa",
+          "coffee",
+          "pepper",
+          "leather",
+          "nuts",
+          "honey",
+          "caramel",
+          "brown_sugar",
+          "spice",
+          "oak"
+        ],
+        "text": "Bolívar Belicosos Finos — '쿠바의 전형적 풀바디 피구라도', 강한 쿠반을 원할 때의 기본 선택. CA 95 **2020 Top25**: '흙·코코아·커피빈 기반에 레드페퍼·가죽 — 강하지만 세련됨, 숙성보다 지금 피우길'; 94(2026): 너티·얼시·오키, 카페오레·흑설탕·피칸 샌디, 가죽·베이킹 스파이스; 94(2017·2015): 소금·너트·초콜릿·그레이엄; 2023: 흙 → 너트·꿀·카라멜·코코아 파우더; 2019: 몰티드 초콜릿·가죽·커피빈·레드페퍼.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22644/name/cigars",
+          "https://www.cigaraficionado.com/ratings/26530/name/bolivar-belicoso-fino-figurado",
+          "https://www.cigaraficionado.com/ratings/20138/name/cigars"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89881,8 +90699,8 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-11-19",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89895,12 +90713,21 @@
       "factory_vitola": "Campanas",
       "country": "Cuba",
       "length": "5.5",
-      "ring": "52"
+      "ring": "52",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba"
     },
     "aliases": [
       "Bolivar",
       "Bolivar Belicosos Finos"
-    ]
+    ],
+    "vitolas": [
+      "Campana (5½×52 Belicoso), 드레스 박스/캐비닛"
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "bolivar-tubos-no-2": {
     "id": "bolivar-tubos-no-2",
@@ -90091,17 +90918,14 @@
     "name": "Royal Coronas",
     "notes": {
       "official": [
-        "leather",
         "earth",
-        "coffee",
-        "cocoa",
-        "spice",
-        "pepper",
         "nuts",
-        "almond",
-        "dried_fruit",
-        "cinnamon",
-        "citrus"
+        "caramel",
+        "citrus",
+        "tea",
+        "floral",
+        "cedar",
+        "spice"
       ],
       "review": [
         "cedar",
@@ -90125,24 +90949,21 @@
         "source": "official",
         "vitola": "",
         "tags": [
-          "leather",
           "earth",
-          "coffee",
-          "cocoa",
-          "spice",
-          "pepper",
           "nuts",
-          "almond",
-          "dried_fruit",
-          "cinnamon",
-          "citrus"
+          "caramel",
+          "citrus",
+          "tea",
+          "floral",
+          "cedar",
+          "spice"
         ],
-        "text": "Bolívar Royal Coronas — 4⅞×50 로부스토, 볼리바르 대표작이자 쿠반 로부스토 중 가장 강한 축. 1994 창간호 CA 93: '파워풀·스파이시, 가죽·시나몬·넛맥·초콜릿, 너티 피니시'; 2013 Top25 #21: '가죽·흙에 점점 강해지는 초콜릿·스파이시 리코리스'; 92: '토스티·페퍼리, 가죽·자두, 아몬드 피니시' / '커피빈·스파이시·흙·아몬드' / '넛맥·히코리·오크·시트러스·트로피컬 프루트, 카푸치노 피니시'(튜보); 2024: 오렌지필·스위트티 → 흙·헤이즐넛·카라멜.",
+        "text": "Bolívar Royal Coronas — 4⅞×50 로부스토, 과거 CA Cigar of the Year(2006). 2024 89: '오렌지필·스위트 티 → 흙·헤이즐넛·카라멜'; 2026: 꽃·민트 → 오렌지필·흙·진저, 시더 피니시; CigarCentury 집계 CA 2021 92/2022·2023 94.",
         "confidence": "high",
         "urls": [
-          "https://www.cigaraficionado.com/ratings/16985/name/bolivar-royal-corona",
-          "https://www.cigaraficionado.com/ratings/1027/name/bolivar-royal-corona-robusto",
-          "https://www.cigaraficionado.com/ratings/23466/name/bolivar-royal-corona-tubo"
+          "https://www.cigaraficionado.com/ratings/25011/name/bolivar-royal-corona-robusto",
+          "https://www.cigaraficionado.com/ratings/27203/name/bolivar-royal-corona-robusto",
+          "https://www.cigarcentury.com/en/cigars/bolivar-royal-coronas"
         ]
       },
       {
@@ -90209,16 +91030,16 @@
     "specs": {
       "length_in": "4.9",
       "ring_gauge": "50",
-      "strength": "full",
+      "strength": "medium-full",
       "factory_vitola": "Robustos",
       "strength_felt": "medium-full",
       "country": "Cuba",
-      "wrapper": "Cuba (Vuelta Abajo)",
+      "wrapper": "Cuba",
       "binder": "Cuba",
       "filler": "Cuba"
     },
     "vitolas": [
-      "4⅞″ × 50 (Robusto)"
+      "Robusto (4⅞×50)"
     ],
     "aliases": [
       "Bolivar",
@@ -90227,7 +91048,7 @@
       "볼리바르 로열 코로나"
     ],
     "ratings": {
-      "ca": 93
+      "ca": 92
     }
   },
   "bolivar-libertador-lcdh": {
@@ -90923,7 +91744,18 @@
     "brand": "Trinidad",
     "name": "Fundadores",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "grass",
+        "cinnamon",
+        "coffee",
+        "caramel",
+        "toast",
+        "pepper",
+        "mineral",
+        "bread",
+        "brown_sugar"
+      ],
       "review": [
         "coffee",
         "bread",
@@ -90935,6 +91767,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "grass",
+          "cinnamon",
+          "coffee",
+          "caramel",
+          "toast",
+          "pepper",
+          "mineral",
+          "bread",
+          "brown_sugar"
+        ],
+        "text": "Trinidad Fundadores(1998) — 외교관·귀빈용이던 트리니다드의 최초 공개 사이즈, 7½×40 란세로, 피그테일 캡. CA 92(2022): '세이버리와 스위트의 복합 — 꽃·풀 → 시나몬·카푸치노·카라멜, 토스트·블랙페퍼·미네랄 피니시'; 2020: 꽃 → 우디, 그레이엄·누가·시나몬, 흑설탕; 2012: 커피빈·스파이스·흙. 2024 평가 있음(£65).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23259/name/trinidad-fundadores",
+          "https://www.cigaraficionado.com/ratings/21584/name/trinidad-fundadores-panetela",
+          "https://www.cigaraficionado.com/ratings/15221/name/trinidad-fundadores-panetela"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -90964,8 +91819,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -90974,18 +91829,36 @@
     "specs": {
       "length_in": "7.6",
       "ring_gauge": "40",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Laguito Especial",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Laguito Especial (7½×40 Lancero, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "trinidad-coloniales": {
     "id": "trinidad-coloniales",
     "brand": "Trinidad",
     "name": "Coloniales",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "caramel",
+        "cinnamon",
+        "dark_chocolate",
+        "coffee",
+        "floral",
+        "spice",
+        "sweet"
+      ],
       "review": [
         "spice",
         "butter",
@@ -90997,6 +91870,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "caramel",
+          "cinnamon",
+          "dark_chocolate",
+          "coffee",
+          "floral",
+          "spice",
+          "sweet"
+        ],
+        "text": "Trinidad Coloniales — 5¼×44 코로나, 피그테일. CA 2014: '작은 시가치고 대담 — 가죽·솔티드 카라멜, 스파이시 진저·세미스위트 초콜릿'; 2011: 프레시 진저 스파이스 → 커피, 꽃향 피니시. 단단한 화이트 애시.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/17570/name/trinidad-coloniales-corona",
+          "https://www.cigaraficionado.com/ratings/15760/name/trinidad-coloniales-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -91026,8 +91919,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91036,18 +91929,36 @@
     "specs": {
       "length_in": "5.2",
       "ring_gauge": "44",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Coloniales",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Coloniales (5¼×44 Corona, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "trinidad-reyes": {
     "id": "trinidad-reyes",
     "brand": "Trinidad",
     "name": "Reyes",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "mineral",
+        "spice",
+        "pepper",
+        "almond",
+        "nuts",
+        "cinnamon",
+        "sweet"
+      ],
       "review": [
         "coffee",
         "honey",
@@ -91059,6 +91970,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "mineral",
+          "spice",
+          "pepper",
+          "almond",
+          "nuts",
+          "cinnamon",
+          "sweet"
+        ],
+        "text": "Trinidad Reyes — 4⅜×40 짧은 트리니다드, 피그테일. CA 90(2020); 2016: '진하고 짭짤한 캐릭터, 진저스냅, 대담한 블랙페퍼 피니시'; 2012: 매우 솔티·얼시 → 아몬드로 순화. 작지만 강한 편.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22265/name/trinidad-reyes-petit-corona",
+          "https://www.cigaraficionado.com/ratings/18897/name/trinidad-reyes-petit-corona",
+          "https://www.cigaraficionado.com/ratings/15825/name/trinidad-reyes-petit-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -91089,8 +92021,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91099,18 +92031,34 @@
     "specs": {
       "length_in": "4.3",
       "ring_gauge": "40",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Reyes",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Reyes (4⅜×40 Petit Corona, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "trinidad-robustos-extra": {
     "id": "trinidad-robustos-extra",
     "brand": "Trinidad",
     "name": "Robustos Extra",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "nuts",
+        "floral",
+        "cedar",
+        "sweet",
+        "honey"
+      ],
       "review": [
         "coffee",
         "bread",
@@ -91123,6 +92071,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "nuts",
+          "floral",
+          "cedar",
+          "sweet",
+          "honey"
+        ],
+        "text": "Trinidad Robustos Extra — 6⅛×50, 피그테일. CA 93(2026, 박스 2024.11): '밝은 토로, 느리고 시원한 연소에 단단한 애시'. £67.70.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26937/name/trinidad-robusto-extra-toro"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -91140,8 +92105,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91150,8 +92115,18 @@
     "specs": {
       "length_in": "6.1",
       "ring_gauge": "50",
-      "strength": "Medium",
-      "factory_vitola": "Dobles PT"
+      "strength": "medium",
+      "factory_vitola": "Dobles PT",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Robusto Extra (6⅛×50, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 93
     }
   },
   "trinidad-vigia": {
@@ -91349,7 +92324,14 @@
     "brand": "Trinidad",
     "name": "Media Luna",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "cream",
+        "earth",
+        "sweet",
+        "woody",
+        "coffee"
+      ],
       "review": [
         "coffee",
         "earth",
@@ -91369,6 +92351,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "cream",
+          "earth",
+          "sweet",
+          "woody",
+          "coffee"
+        ],
+        "text": "Trinidad Media Luna(2019) — 4½×50 쇼트 로부스토. CA 91(2025, 박스 2021.11): 드로우 균일, 번은 약간 물결; 2020 평가.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26125/name/trinidad-media-luna-robusto",
+          "https://www.cigaraficionado.com/ratings/21865/name/trinidad-media-luna-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -91410,8 +92410,8 @@
         "title": "Trinidad Media Luna"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91420,7 +92420,7 @@
     "specs": {
       "length_in": "4.5",
       "ring_gauge": "50",
-      "strength": "Medium",
+      "strength": "medium",
       "factory_vitola": "Marinas",
       "strength_felt": "medium",
       "country": "Cuba",
@@ -91429,6 +92429,12 @@
       "filler": "Cuba",
       "length": "4 1/2 Inches",
       "ring": "50"
+    },
+    "vitolas": [
+      "Media Luna (4½×50 Robusto, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "trinidad-topes": {
@@ -91475,7 +92481,14 @@
     "brand": "Trinidad",
     "name": "La Trova (LCDH)",
     "notes": {
-      "official": [],
+      "official": [
+        "tobacco",
+        "bread",
+        "nuts",
+        "caramel",
+        "cinnamon",
+        "sweet"
+      ],
       "review": [
         "coffee",
         "earth",
@@ -91483,6 +92496,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "tobacco",
+          "bread",
+          "nuts",
+          "caramel",
+          "cinnamon",
+          "sweet"
+        ],
+        "text": "Trinidad La Trova(2017 LCDH 전용) — 6½×52 카뇨나소 에스페시알. CA 2018: '프레시 토바코·밀·너트에 카라멜·진저스냅의 단맛으로 균형'.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20191/name/trinidad-la-trova-toro"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -91495,8 +92525,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91505,8 +92535,18 @@
     "specs": {
       "length_in": "6.5",
       "ring_gauge": "52",
-      "strength": "Medium",
-      "factory_vitola": "Cañonazo Especial"
+      "strength": "medium",
+      "factory_vitola": "Cañonazo Especial",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Cañonazo Especial (6½×52, 피그테일, LCDH 2017)"
+    ],
+    "ratings": {
+      "ca": 92
     }
   },
   "trinidad-villa-lcdh": {
@@ -94623,7 +95663,16 @@
     "brand": "Cohiba",
     "name": "Behike 52",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "coffee",
+        "cream",
+        "spice",
+        "nuts",
+        "sweet",
+        "cedar"
+      ],
       "review": [
         "coffee",
         "cedar",
@@ -94635,6 +95684,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "coffee",
+          "cream",
+          "spice",
+          "nuts",
+          "sweet",
+          "cedar"
+        ],
+        "text": "Cohiba Behike BHK 52(2010) — 엘 라기토 전용 생산, 식물 꼭대기의 희귀 메디오 티엠포 잎을 쓰는 코이바 최상위 라인. CA 97 **2010 Cigar of the Year** '오랜만에 나온 쿠바 최고의 시가, 클래식'; 94(2019·2021). CA '쿠바의 새 스타 시가'에서 Robusto·Esplendido·Siglo VI를 모두 능가한다고 평. 개당 $263+(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/14676/name/cohiba-behike-bhk-52-robusto",
+          "https://www.cigaraficionado.com/ratings/21566/name/cohiba-behike-bhk-52-robusto",
+          "https://www.cigaraficionado.com/article/ten-facts-about-cohiba-behike-cuba-s-top-cigar-brand"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -94664,23 +95734,40 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "medium-full",
-      "strength": "full"
+      "strength": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Laguito No.4 (4¾×52 Petit Robusto, 피그테일, 박스 10)"
+    ],
+    "ratings": {
+      "ca": 97
+    }
   },
   "cohiba-behike-54": {
     "id": "cohiba-behike-54",
     "brand": "Cohiba",
     "name": "Behike 54",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "coffee",
+        "spice",
+        "cocoa",
+        "cream",
+        "nuts"
+      ],
       "review": [
         "cedar",
         "earth",
@@ -94692,6 +95779,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "coffee",
+          "spice",
+          "cocoa",
+          "cream",
+          "nuts"
+        ],
+        "text": "Cohiba Behike BHK 54 — 베히케 3종 중 중간 사이즈, 메디오 티엠포 블렌드. CA 94(2013 Top25): '대담한 가죽 연기에 단단한 흙 코어, 커피빈 — 풍부하고 기억에 남음, 비싸지만 값어치'. 개당 $328(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16972/name/cohiba-behike-bhk-54",
+          "https://www.cigaraficionado.com/ratings/16341/name/cohiba-behike-bhk-54"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -94721,23 +95827,39 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "medium-full",
-      "strength": "full"
+      "strength": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Laguito No.5 (5¾×54, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 94
+    }
   },
   "cohiba-behike-56": {
     "id": "cohiba-behike-56",
     "brand": "Cohiba",
     "name": "Behike 56",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "leather",
+        "earth",
+        "spice",
+        "cream",
+        "nuts"
+      ],
       "review": [
         "coffee",
         "butter",
@@ -94749,6 +95871,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "leather",
+          "earth",
+          "spice",
+          "cream",
+          "nuts"
+        ],
+        "text": "Cohiba Behike BHK 56 — 베히케 중 가장 두꺼운 6½×56. CA 90(2015); 2013: '밝고 베인 많은 외형, 우디한 연기에 풍부한 가죽, 점화 전 래퍼가 살짝 거미(gummy)'. CA는 '3종 중 56은 완전히 받아들인 적 없다'고 평(52·54 대비 낮은 점수). 개당 $365(2026).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18108/name/cohiba-behike-bhk-56",
+          "https://www.cigaraficionado.com/ratings/15682/name/cohiba-behike-bhk-56",
+          "https://www.cigaraficionado.com/article/ten-facts-about-cohiba-behike-cuba-s-top-cigar-brand"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -94779,16 +95920,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "full",
-      "strength": "full"
+      "strength": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Laguito No.6 (6½×56, 피그테일)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "cohiba-maduro-5-magicos": {
     "id": "cohiba-maduro-5-magicos",
@@ -94897,7 +96047,15 @@
     "brand": "Cohiba",
     "name": "Maduro 5 Genios",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "sweet",
+        "earth",
+        "spice",
+        "coffee",
+        "cocoa",
+        "honey"
+      ],
       "review": [
         "cocoa",
         "caramel",
@@ -94909,6 +96067,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "sweet",
+          "earth",
+          "spice",
+          "coffee",
+          "cocoa",
+          "honey"
+        ],
+        "text": "Cohiba Maduro 5 Genios — 5년 숙성 마두로 래퍼 라인의 로부스토 엑스트라(5½×52). CA 88~91(Mágicos 94~95 대비 다소 낮음). 라인 공통: 소금·너트·꿀 단맛과 흙·스파이스·커피의 균형, 쿠반 마두로의 희소성.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25896/name/cohiba-maduro-5-magicos",
+          "https://www.cigaraficionado.com/ratings/26613/name/cohiba-maduro-5-magicos-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -94939,16 +96116,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "medium",
-      "strength": "medium to full"
+      "strength": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Genios (5½×52 Robusto Extra)"
+    ],
+    "ratings": {
+      "ca": 91
+    }
   },
   "montecristo-linea-1935-maltes": {
     "id": "montecristo-linea-1935-maltes",
@@ -95513,7 +96699,14 @@
     "brand": "H. Upmann",
     "name": "Connoisseur B",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "nuts",
+        "dried_fruit",
+        "toast",
+        "sweet",
+        "cream"
+      ],
       "review": [
         "woody",
         "pepper",
@@ -95524,6 +96717,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "nuts",
+          "dried_fruit",
+          "toast",
+          "sweet",
+          "cream"
+        ],
+        "text": "H. Upmann Connossieur B(2018, Habanos Specialist 한정) — CA 2018: '커피빈·카페오레·피넛이 건무화과 단맛과 아름답게 조화, 토스티 피니시'(£12.22).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20365/name/h-upmann-connossieur-b-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -95551,15 +96761,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba",
+      "strength": "medium"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Toro (5½×52?)"
+    ],
+    "ratings": {
+      "ca": 91
+    }
   },
   "h-upmann-royal-robusto": {
     "id": "h-upmann-royal-robusto",
@@ -95679,7 +96899,14 @@
     "brand": "Trinidad",
     "name": "La Trova",
     "notes": {
-      "official": [],
+      "official": [
+        "tobacco",
+        "bread",
+        "nuts",
+        "caramel",
+        "cinnamon",
+        "sweet"
+      ],
       "review": [
         "earth",
         "coffee",
@@ -95691,6 +96918,23 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "tobacco",
+          "bread",
+          "nuts",
+          "caramel",
+          "cinnamon",
+          "sweet"
+        ],
+        "text": "Trinidad La Trova(2017 LCDH 전용) — 6½×52 카뇨나소 에스페시알. CA 2018: '프레시 토바코·밀·너트에 카라멜·진저스냅의 단맛으로 균형'.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20191/name/trinidad-la-trova-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -95720,16 +96964,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "medium",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Cañonazo Especial (6½×52, 피그테일, LCDH 2017)"
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "quai-d-orsay-senadores": {
     "id": "quai-d-orsay-senadores",
