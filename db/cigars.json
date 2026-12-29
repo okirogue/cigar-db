@@ -78234,7 +78234,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -78247,7 +78247,14 @@
       "factory_vitola": "Magnum 50",
       "strength_felt": "medium"
     },
-    "vitolas": []
+    "vitolas": [
+      "6⅛″ × 50 (Magnum 50 / Double Robusto)"
+    ],
+    "aliases": [
+      "Hoyo de Monterrey Magnum 50",
+      "Upmann Magnum 50",
+      "업만 매그넘 50"
+    ]
   },
   "h-upmann-magnum-52": {
     "id": "h-upmann-magnum-52",
