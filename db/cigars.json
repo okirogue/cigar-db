@@ -10585,10 +10585,16 @@
     "name": "Encore",
     "notes": {
       "official": [
-        "spice",
-        "pepper",
+        "oak",
+        "tea",
+        "caramel",
         "citrus",
-        "woody"
+        "sweet",
+        "nuts",
+        "toast",
+        "brown_sugar",
+        "floral",
+        "spice"
       ],
       "review": [
         "grass",
@@ -10609,6 +10615,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "oak",
+          "tea",
+          "caramel",
+          "citrus",
+          "sweet",
+          "nuts",
+          "toast",
+          "brown_sugar",
+          "floral",
+          "spice"
+        ],
+        "text": "E.P. Carrillo Encore(2018, Tabacalera La Alianza 도미니카) — Ernesto Perez-Carrillo 최초의 니카라과 퓨로, 박스프레스. 래퍼 숙성 2년 더 기다려 출시. Majestic CA 96 **2018 Cigar of the Year**: '오크·차 → 카라멜 단맛, 캔디드 오렌지필의 탱기한 시트러스 — 우아하고 섬세'; 93: '잉글리시 브렉퍼스트 티·오렌지필·스위트 카라멜, 오크 백본'; Celestial 96(2025 재평가), Valientes 90(그레이엄·아몬드·스위트 허브), El Primero: 흑설탕·오크·시트러스·스파이스 / 토피·라벤더.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/e-p-carrillo-encore-majestic-2018",
+          "https://www.cigaraficionado.com/ratings/20615/name/e.p.-carrillo-encore-majestic-miscellaneous",
+          "https://www.cigaraficionado.com/ratings/25891/name/e-p-carrillo-encore-celestial"
+        ]
+      },
       {
         "source": "official:casacarrillo",
         "vitola": "",
@@ -10655,28 +10684,34 @@
         "text": "A 96-rated Nicaraguan Puro by Cigar Aficionado from one of the most respected Dominican cigar companies in the business, E.P. Carrillo Encore will have you cheering for a second as soon as you finish your first. Yes, all references to a musical encore in both this description and the cigar's frontmark are intentional. What, you didn't know that years ago a young Ernesto Perez-Carrillo was hoping to be a famous jazz drummer before coming back to his roots as a fourth-generation cigar-maker? Well, now you do. Treating tobacco blending as much an art as a science, Carrillo sourced a wide variety of fine Nicaraguan longleaf aged in tercios, meaning tied into bundles within royal palm leaves, resulting in a smooth yet powerful smoke you'll want to revisit again and again. On occasion, the look and feel of a cigar speaks directly to the performance that the lucky smoker is about to experience. Heavily laden with succulent tobacco the box-pressed barrel of an E.P. Carrillo Encore wears its cream-colored foot ribbon and dual copper and gold bands with confidence, reflective of its creator's skill as developed through years of rigorous practice and training. The toothy, oily wrapper contains the aroma of rich tobacco and crisp fresh hay, thrilling the nose while the tongue detects a flourish of pepper during the cold draw test. Beginning dry and with deep notes of turned earth and charred oak when first lit, the cigar's flavor soon brightens and expands to include black tea and sweet cream . Building slowly into full-bodied flavor, the strength remains a firm medium even as a crescendo of leather, citrus, and caramel washes over the palate. Only a virtuoso of tobacco such as Ernesto Perez-Carrillo could create a monumental smoke like the E.P. Carrillo Encore. These premium cigars are a ticket to taste, relaxation, and pure enjoyment so pour yourself a favorite beverage, put on some swinging tunes, and sit back. Just don't be surprised when you light up another."
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "6⅛&#8221; × 50 &#8220;Celestial&#8221;"
+      "Majestic (5⅜×52)",
+      "Celestial (6⅛×50)",
+      "Valientes (6⅛×52 Torpedo)",
+      "El Primero (7×50 Churchill)"
     ],
     "specs": {
-      "wrapper": "Nicaragua",
+      "wrapper": "Nicaragua (Jalapa, 약 2년 추가 숙성)",
       "binder": "Nicaragua",
-      "filler": "Nicaragua Share Share Share Pin Reviews 4",
+      "filler": "Nicaragua",
       "vitolas": [
         "Medium Full Sizes Majestic 53/8x52",
         "Celestial 61/8x50",
         "El Primero 67/8x54"
       ],
       "vitola": "6⅛&#8221; × 50 &#8220;Celestial&#8221;",
-      "factory": "Tabacalera La Alianza S.A. (Dominican Republic) Production: Regular Production"
+      "factory": "Tabacalera La Alianza S.A. (Dominican Republic) Production: Regular Production",
+      "country": "Dominican Republic",
+      "strength": "medium"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "ratings": {
       "dojo": {
         "score": 88,
         "url": "https://cigardojo.com/2019/02/perez-carrillo-encore-celestial/"
-      }
+      },
+      "ca": 96
     },
     "seed": {
       "shops": "cigarpage+cigarplace",
@@ -29618,6 +29653,12 @@
     "name": "Flathead",
     "notes": {
       "official": [
+        "dark_chocolate",
+        "coffee",
+        "molasses",
+        "nuts",
+        "pepper",
+        "earth",
         "leather",
         "sweet"
       ],
@@ -29635,6 +29676,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "coffee",
+          "molasses",
+          "nuts",
+          "pepper",
+          "earth",
+          "leather",
+          "sweet"
+        ],
+        "text": "CAO Flathead(2013) — 핫로드·핀업 콘셉트, 세상에서 가장 납작한 헤드의 박스프레스. 브로드리프 래퍼 + 커네티컷 하바노 바인더 + 니카·도미니카 필러. 풀바디. CA V660 Carb 95(2015 Top25 #?), V642 Piston 91: '모카·캔디드 피칸·당밀 → 초콜릿·숯 피니시' / '매우 다크한 초콜릿·강배전 커피·레드페퍼'; Sparkplug 90; V21 90; Resonator 89.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18777/name/cao-flathead-v660-carb",
+          "https://www.cigaraficionado.com/ratings/25088/name/cao-flathead-v642-piston",
+          "https://www.cigaraficionado.com/ratings/22301/name/cao-flathead-v642-piston"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -29669,27 +29731,35 @@
         "text": "CAO Flathead is the newest cigar from CAO, made in Nicaragua at the Scandinavian Tobacco factory in Esteli. Inspired by grease monkeys and rock 'n roll, Flathead is box-pressed, flat-headed, and funky. All sizes are named after car parts, and the box has a removable top that can be used as wall décor. This hot new stick has Nicaraguan ligero and Dominican fillers, a Habano Connecticut binder, and a dark, well-marbled Connecticut broadleaf wrapper. Buckle up, because this hot rod gives one heck of a ride. The CAO Flathead line, earned an impressive 95 rating , with the V660 Carb securing the #3 spot on Cigar Aficionado’s Top 25 Cigars of 2015 list . (Shop other CAO Cigars ) CAO Flathead starts its ignition with a strong, thick river of sweet, chocolatey flavor. The overall base is earthy, with just a few hints of pepper and coffee sprinkled about. As it evolves, a rich sweetness begins to dominate the flavor profile, giving bursts of floral and cocoa notes. Flathead is maduro and ligero at its best, with a wonderful mix of sweet, spicy, and strong. CAO Flathead is not your typical maduro. It's complex, full-bodied , and blended to appeal to seasoned aficionados. Flathead pairs well with coffee, dark rum, and dark beer, and can be enjoyed at any time of the day. Comparable cigars include Oliva Serie V Maduro and LFD Double Ligero Maduro. CAO Flathead has without a doubt put CAO cigars back in the spotlight, as nobody can wait to get their hands on one."
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "V554 Camshaft (Robusto) 5.5x54",
-      "V642 Piston (Toro) 6x42",
-      "V660 Carb (Gordo) 6x60",
-      "V770 Big Block 7x70"
+      "V554 Camshaft",
+      "V642 Piston (6½×42)",
+      "V660 Carb (6×60)",
+      "V770 Big Block",
+      "Sparkplug (5½×54)",
+      "V21 Carb (6×60)",
+      "Resonator (8×60)"
     ],
-    "updated": "2026-12-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
     "specs": {
-      "binder": "Connecticut Habano",
-      "filler": "Dominican Piloto Cubano Ligero , Nicaraguan Ligero",
-      "strength": "medium to full"
+      "binder": "USA Connecticut Habano",
+      "filler": "Nicaragua, Dominican Republic",
+      "strength": "full",
+      "wrapper": "USA Connecticut Broadleaf",
+      "country": "Nicaragua"
     },
     "aliases": [
       "CAO Flathead Robusto",
       "Flathead Camshaft"
-    ]
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "cavalier-tres-delincuentes": {
     "id": "cavalier-tres-delincuentes",
@@ -41188,7 +41258,15 @@
     "brand": "CAO",
     "name": "Flathead Steel Horse",
     "notes": {
-      "official": [],
+      "official": [
+        "spice",
+        "pepper",
+        "cocoa",
+        "oak",
+        "coffee",
+        "earth",
+        "leather"
+      ],
       "review": [
         "pepper",
         "coffee",
@@ -41196,6 +41274,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "cocoa",
+          "oak",
+          "coffee",
+          "earth",
+          "leather"
+        ],
+        "text": "CAO Flathead Steel Horse(2015) — 오토바이 콘셉트 Flathead 파생, 플랫 헤드. 커네티컷 하바노 그루에소 오스쿠로 래퍼 + 브라질 아라피라카 바인더 + 니카·도미니카 필러. 풀바디. 리뷰: 깊고 어둡고 위험한 블렌드, 스파이시한 브라질 담배. 원조 Flathead V660 Carb는 CA 95(2015 Top25).",
+        "confidence": "high",
+        "urls": [
+          "https://klarocigars.com/blogs/expert-reviews/cao-flathead-steel-horse-review",
+          "https://mikescigars.com/brands/cao-flathead-steel-horse",
+          "https://www.cigaraficionado.com/ratings/18777/name/cao-flathead-v660-carb"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -41207,12 +41305,25 @@
         "text": "When CAO Flathead cigars were introduced, they paid homage to our fascinations with hot rods and muscle cars. CAO is now hitting the road on two wheels with the new CAO Flathead Steel Horse . Rigidly square-pressed like the original, Steel Horse are full-bodied sticks featuring a unique blend of Honduran, Dominican, and Nicaraguan filler tobacco, a Brazilian Arapiraca binder, all wrapped in a dark Connecticut Habano Oscuro wrapper. (Shop other CAO Cigars ) CAO Flathead Steel Horse is a very complex cigar which has flavor notes that change as you smoke it. What starts out as a strong full bodied peppery blast , mellows to a nice mocha and earth by the second half. Each puff transforms and blends perfectly with the last. While the pepper may mellow, this cigar stays full and robust the whole way through. You may or may not be a motorcycle enthusiast, either way this is a great cigar for after dinner or after a long ride. CAO is constantly trying new things and the 5-country blend on the CAO Flathead Steel Horse is something everyone who likes heavier cigars needs to try."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
-    }
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Habano Grueso Oscuro",
+      "binder": "Brazil Arapiraca",
+      "filler": "Nicaragua, Dominican Republic",
+      "country": "Nicaragua",
+      "strength": "full"
+    },
+    "vitolas": [
+      "Handbrake (5×54)",
+      "Roadkill (5½×58)",
+      "Apehanger (5⅞×58)",
+      "Bullneck (6×66)"
+    ]
   },
   "cao-flavours-bella-vanilla": {
     "id": "cao-flavours-bella-vanilla",
@@ -41649,9 +41760,16 @@
     "name": "Italia",
     "notes": {
       "official": [
-        "cream",
         "sweet",
-        "spice"
+        "spice",
+        "cream",
+        "dried_fruit",
+        "molasses",
+        "brown_sugar",
+        "earth",
+        "toast",
+        "espresso",
+        "cocoa"
       ],
       "review": [
         "sweet",
@@ -41662,6 +41780,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "sweet",
+          "spice",
+          "cream",
+          "dried_fruit",
+          "molasses",
+          "brown_sugar",
+          "earth",
+          "toast",
+          "espresso",
+          "cocoa"
+        ],
+        "text": "CAO Italia(2004) — 이탈리아 베네벤토 담배를 필러에 쓴 최초의 공개 블렌드. 온두라스 하바노 래퍼·바인더 + 이탈리아·페루·니카 필러. 공식: 풀플레이버·스파이시, 단맛과 길고 굵은 피니시. CA Ciao 92: '크리미, 잘 익은 사과·당밀·흑설탕, 길고 스파이시한 피니시'; Novella 91(2006 Top25 #13); Box-Press 90. 베네벤토 담배는 단맛 + 토스티한 흙내음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/14169/name/c-a-o-italia-novella-robusto",
+          "https://www.cigarsinternational.com/mmao/cao-italia-gondola/2040166/",
+          "https://www.cigaraficionado.com/ratings/19353/name/c-a-o-italia-ciao"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -41685,18 +41826,29 @@
         "text": "CAO Italia is an infamous outside-the-box cigar from a company known for its innovative blending techniques. After searching long and hard for new ways to blend a great-tasting cigar, the team from CAO stumbled upon a part of Italy known as Benevento, where cigar tobacco not only grows, it flourishes! Taking what they found in Italy and combining it with a blend of Peruvian and Nicaraguan filler, an Honduran binder, along with a Honduran habano wrapper, CAO created the Italia, a cigar that has turned out to be one of the most successful cigars CAO has ever brought out. (Shop other CAO Cigars ) Flavorful, rich, and potent, CAO Italia begins with a chocolatey sweetness that intensifies as the cigar progresses. There are bold, earthy flavors, along with an array of spicy pepper and some sweet floral notes as well. This cigar is inevitably unique and very satisfying in the flavor department. CAO Italia is medium-full in body and flavor, making it a great cigar for intermediate and experienced smokers alike. A complex cigar like this combines beautifully with red wine and bourbon. Enjoy after a pasta dinner for a true Italian experience! Other great and unique cigars from CAO include Brazilia and America. Italian tobacco in a premium cigar? You better believe it! Shop other CAO Cigars:"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Ciao (5×56)",
+      "Novella (4½×46)",
+      "Piazza (6×50)",
+      "Positano",
+      "Gondola",
+      "Largo"
+    ],
     "specs": {
-      "wrapper": "Honduran",
-      "binder": "Honduran",
-      "filler": "Italian , Nicaraguan , Peruvian",
-      "strength": "medium"
+      "wrapper": "Honduras Habano",
+      "binder": "Honduras",
+      "filler": "Italy (Benevento), Peru, Nicaragua",
+      "strength": "medium-full",
+      "country": "Honduras"
+    },
+    "ratings": {
+      "ca": 92
     }
   },
   "cao-la-traviata-maduro": {
@@ -42495,7 +42647,18 @@
     "brand": "Casa Magna",
     "name": "Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "white_pepper",
+        "cedar",
+        "earth",
+        "vanilla",
+        "caramel",
+        "nuts",
+        "toast",
+        "hay",
+        "coffee"
+      ],
       "review": [
         "cream",
         "bread",
@@ -42509,6 +42672,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "white_pepper",
+          "cedar",
+          "earth",
+          "vanilla",
+          "caramel",
+          "nuts",
+          "toast",
+          "hay",
+          "coffee"
+        ],
+        "text": "Casa Magna Connecticut(2022, Quesada TABADEX 도미니카) — 2008 Cigar of the Year Casa Magna Colorado의 커네티컷 버전, 바인더·필러는 여전히 니카. 마스터 블렌더: '어시, 화이트페퍼·시더·가죽'. Cigar Dojo: 화이트페퍼 많고, 시더·버터 토스트·커스터드 크리미. CA Toro 87: '짚·건초·풀·발사우드 → 그레이엄·말린 허브, 달콤한 피니시' / '시더 → 바닐라·카라멜·캐슈, 토스티 피니시'; Robusto 87. 리테일: 크리미·스파이시, 흙·커피.",
+        "confidence": "high",
+        "urls": [
+          "https://cigardojo.com/2023/04/quesada-casa-magna-connecticut-robusto/",
+          "https://www.cigaraficionado.com/ratings/25759/name/casa-magna-connecticut-toro-toro",
+          "https://cigar-coop.com/2022/06/cigar-news-quesada-cigars-to-launch-casa-magna-connecticut-at-2022-pca-trade-show.html"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -42528,19 +42714,28 @@
         "title": "Casa Magna Connecticut Toro"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
       "country": "Dominican Republic",
-      "wrapper": "Ecuador (Connecticut)",
+      "wrapper": "Ecuador Connecticut Shade",
       "binder": "Nicaragua",
       "filler": "Nicaragua",
       "length": "6 1/2 Inches",
-      "ring": "52"
+      "ring": "52",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (6½×52)",
+      "Toro Gordo (6×56)"
+    ],
+    "ratings": {
+      "ca": 87
     }
   },
   "casa-magna-domus-magnus-ii": {
@@ -45175,16 +45370,56 @@
     "brand": "Cusano",
     "name": "M1",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "citrus",
+        "woody",
+        "nuts",
+        "sweet",
+        "cedar"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "citrus",
+          "woody",
+          "nuts",
+          "sweet",
+          "cedar"
+        ],
+        "text": "Cusano M1(1990년대 말, 현 Davidoff 산하 밸류 브랜드) — 'Celebrity Series' 첫 번들, 마카누도 스타일을 반값에 노린 블렌드(M=Macanudo). 에콰도르 커네티컷 셰이드 래퍼 + 더블 바인더 + 도미니카 필러, Hendrik Kelner 감독. 마일드. 리테일: 스위트 크림·시트러스, 우디 저류 / 멜로우·너티·은은한 단맛 / 크리미·시더. 현재 온두라스 AgroIndustrias Laepe 제조.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigarsinternational.com/p/cusano-m1-connecticut-cigars/1513529/",
+          "https://www.jrcigars.com/cigars/handmade-cigars/cusano-cigars/cusano-m1-bundle",
+          "https://cigar-coop.com/2016/06/cigar-news-cusano-revamps-bundled-line-introduces-cusano-n1-nicaragua.html"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
-    }
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Ecuador Connecticut / Dominican (double binder)",
+      "filler": "Dominican Republic",
+      "country": "Honduras (구 Dominican Republic)",
+      "strength": "mild"
+    },
+    "vitolas": [
+      "Corona (6×43)",
+      "Robusto",
+      "Churchill (7×48 / 6¾×48)",
+      "Gordo (6×60)"
+    ]
   },
   "cusano-mc": {
     "id": "cusano-mc",
@@ -49581,16 +49816,56 @@
     "brand": "El Septimo",
     "name": "The Alexandra Collection",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "spice",
+        "cocoa",
+        "coffee",
+        "sweet",
+        "woody",
+        "nuts"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "spice",
+          "cocoa",
+          "coffee",
+          "sweet",
+          "woody",
+          "nuts"
+        ],
+        "text": "El Septimo The Alexandra Collection — 여성 흡연자를 겨냥해 만든 코스타리카 퓨로(산호세 근교 재배), 어둡고 오일리한 마두로 래퍼, 블렌드 상세 비공개. Coco(리게로 2·세코 6·볼라도 1): 마일드-미디엄, 시더·스파이스·그레이엄·코코아; Marilyn: 미디엄, 넛맥·다크로스트 커피·초콜릿. 우디 → 단맛으로 전환. 리테일: 시더·가죽·페퍼·코코아·스위트 스파이스. 개당 $26~31.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/el-septimo-cigar",
+          "https://www.coronacigar.com/el-septimo-the-alexandra-collection-marilyn",
+          "https://www.cigarcentury.com/en/cigars/el-septimo-alexandra-collection-coco"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
-    }
+    },
+    "specs": {
+      "wrapper": "Costa Rica (maduro, 상세 비공개)",
+      "binder": "Costa Rica",
+      "filler": "Costa Rica (일부 자료: + Dominican Republic)",
+      "country": "Costa Rica",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Coco (5¼×52 Robusto)",
+      "Marilyn (5×58)"
+    ]
   },
   "el-septimo-culinary-collection": {
     "id": "el-septimo-culinary-collection",
@@ -50444,7 +50719,16 @@
     "brand": "Esteban Carreras",
     "name": "Chupacabra Hellcat",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "espresso",
+        "cream",
+        "pepper",
+        "earth",
+        "butter",
+        "cocoa",
+        "cedar"
+      ],
       "review": [
         "cream",
         "leather",
@@ -50462,6 +50746,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "espresso",
+          "cream",
+          "pepper",
+          "earth",
+          "butter",
+          "cocoa",
+          "cedar"
+        ],
+        "text": "Esteban Carreras Chupacabra Hellcat(2016) — 베스트셀러 Chupacabra(하바노 오스쿠로)의 산안드레스 래퍼 버전, 바인더·필러 동일(니카). 극단적 박스프레스 + 피그테일 캡 + 커버드 풋. halfwheel: 크리미 레더·비터 에스프레소 지배, 강도는 미디엄 유지; Stogie Press: 가벼운 블랙페퍼로 시작, 흙·버터. 리테일: 풀바디·풀플레이버. $8~10.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/esteban-carreras-chupacabra-hellcat-toro-grande/130336/",
+          "https://cigar-coop.com/2016/08/cigar-news-esteban-carreras-chupacabra-hell-cat-debuts-at-2016-ipcpr.html",
+          "https://klarocigars.com/blogs/expert-reviews/esteban-carreras-chupacabra-hellcat-review"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -50485,21 +50790,28 @@
         "title": "Esteban Carreras Chupacabra Hellcat Toro Grande"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
       "country": "Nicaragua",
-      "wrapper": "Mexican San Andrés",
+      "wrapper": "Mexican San Andrés Maduro",
       "binder": "Nicaragua",
       "filler": "Nicaragua",
       "length": "6 1/2 Inches",
       "ring": "54",
-      "strength_felt": "medium"
-    }
+      "strength_felt": "medium",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Robusto Grande (5½×54)",
+      "Toro Grande (6½×54)",
+      "Sesenta (6×58)",
+      "Hellcatito (4½×44)"
+    ]
   },
   "esteban-carreras-chupacabra-maduro": {
     "id": "esteban-carreras-chupacabra-maduro",
@@ -92737,7 +93049,19 @@
     "brand": "Cohiba",
     "name": "Maduro 5 Magicos",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "sweet",
+        "honey",
+        "earth",
+        "spice",
+        "cinnamon",
+        "coffee",
+        "pepper",
+        "oak",
+        "citrus",
+        "tobacco"
+      ],
       "review": [
         "dark_chocolate",
         "coffee",
@@ -92749,6 +93073,30 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "sweet",
+          "honey",
+          "earth",
+          "spice",
+          "cinnamon",
+          "coffee",
+          "pepper",
+          "oak",
+          "citrus",
+          "tobacco"
+        ],
+        "text": "Cohiba Maduro 5 Mágicos(2007) — 5년 숙성 마두로 래퍼의 쿠반 코이바(쿠반 마두로는 드묾), 4½×52. CA 95(2024): '달콤한 히코리 → 솔티드 피넛, 꿀·프레시 토바코 피니시', 94 **2024 Top25 #8**: '스파이스·흙 코어에 넛맥·시나몬 하모니'; 2026 94: '흙·페퍼·강배전 커피에 밝은 너티'; 2022: 소금·리코리스·오크·시트러스. Genios(5½×52) 88~91.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/cohiba-maduro-5-magicos-2024",
+          "https://www.cigaraficionado.com/ratings/25382/name/cohiba-maduro-5-m%C3%A1gicos-robusto",
+          "https://www.cigaraficionado.com/ratings/24916/name/cohiba-maduro-5-magicos-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -92778,16 +93126,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
       "strength_felt": "medium-full",
-      "strength": "medium to full"
+      "strength": "medium-full",
+      "wrapper": "Cuba Maduro (5년 숙성)",
+      "binder": "Cuba",
+      "filler": "Cuba (El Laguito, 3차 발효)",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "4½″ × 52 (Mágicos / 쇼트 로부스토)"
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "cohiba-maduro-5-genios": {
     "id": "cohiba-maduro-5-genios",
@@ -100778,14 +101135,41 @@
     "name": "Black",
     "notes": {
       "official": [
-        "cocoa",
+        "dark_chocolate",
+        "espresso",
+        "leather",
+        "spice",
         "coffee",
+        "woody",
+        "dried_fruit",
         "nuts",
-        "espresso"
+        "toast"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "espresso",
+          "leather",
+          "spice",
+          "coffee",
+          "woody",
+          "dried_fruit",
+          "nuts",
+          "toast"
+        ],
+        "text": "Cohiba Black(2006, General Cigar Dominicana, Daniel Núñez 블렌드) — 미국 코이바 중 가장 어두운 브로드리프 래퍼, 크리스탈 튜브 포장. 마스터 블렌더: 다크초콜릿·에스프레소·가죽·은은한 스파이스. CA Corona 88: '아니스·리코리스·커피, 너티·토스티 피니시'; Churchill 88: '우디·위티, 리코리스 피니시' / '건포도 단맛·스파이시'; Robusto 86; Supremo 84.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/11332/name/cohiba-black-corona-corona",
+          "https://www.cigaraficionado.com/ratings/14389/name/cohiba-black-churchill-churchill",
+          "https://cigarcountry.com/brand/page/cohiba-black/"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -100798,15 +101182,27 @@
         "text": "Rich , Chocolate , Coffee , Nutty Drink. An espresso of a cigar with a gorgeous, well-oiled wrapper, Cohiba Black cigars boast a characteristic deep color and rich, concentrated flavor"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Corona (5½×42)",
+      "Robusto (5½×49)",
+      "Supremo (6×54)",
+      "Churchill (7×49)",
+      "Gigante",
+      "Pequeños"
+    ],
     "specs": {
-      "binder": "Connecticut Broadleaf",
-      "filler": "Dominican Piloto Cubano",
-      "strength": "medium to full"
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic, Mexico (일부 자료: + Nicaragua)",
+      "strength": "medium-full",
+      "wrapper": "USA Connecticut Broadleaf",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 88
+    }
   },
   "cohiba-us-blue": {
     "id": "cohiba-us-blue",
@@ -100814,14 +101210,41 @@
     "name": "Blue",
     "notes": {
       "official": [
-        "leather",
-        "earth",
         "cream",
-        "cinnamon"
+        "cocoa",
+        "caramel",
+        "cinnamon",
+        "earth",
+        "coffee",
+        "white_pepper",
+        "leather",
+        "sweet"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "cocoa",
+          "caramel",
+          "cinnamon",
+          "earth",
+          "coffee",
+          "white_pepper",
+          "leather",
+          "sweet"
+        ],
+        "text": "Cohiba Blue(2017, General Cigar, Jhonys Diaz 블렌드) — '가성비 코이바'($9~10.5). 온두라스 OSA 로사도 래퍼·바인더 + 온두라스·니카 오메테페·도미니카 피로토 필러. 리테일(JR): 은은한 단맛, 벨벳 같은 코코아·카라멜·시나몬. halfwheel: 크리미·오트밀·화이트페퍼로 시작. CA Robusto 86, Rothschild 86('흙·커피·숯, 짧고 거친 피니시'), Churchill 85. Holt's 81(혹평), Cigar Place 89.",
+        "confidence": "high",
+        "urls": [
+          "https://www.famous-smoke.com/cigaradvisor/cohiba-blue-announced",
+          "https://halfwheel.com/cohiba-blue-robusto",
+          "https://www.cigaraficionado.com/ratings/21096/name/cohiba-blue-rothschild-robusto"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -100834,16 +101257,25 @@
         "text": "Leather , Earth , Cream , Cinnamon Drink. Cohiba is the ultimate modern luxury brand among cigar smokers, a cigar brand that represents the pinnacle of success for consumers looking to experience luxury"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Rothschild (4½×50)",
+      "Robusto (5½×50)",
+      "Toro (6×54)",
+      "Churchill (7½×50)"
+    ],
     "specs": {
-      "wrapper": "Honduran",
-      "binder": "Honduran",
-      "filler": "Dominican , Honduran , Nicaraguan",
-      "strength": "medium"
+      "wrapper": "Honduras Olancho San Agustín (OSA) Rosado",
+      "binder": "Honduras OSA",
+      "filler": "Honduras (Jamastrán), Nicaragua (Ometepe), Dominican Republic (Piloto Cubano)",
+      "strength": "medium",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 86
+    }
   },
   "cohiba-us-c8-2025": {
     "id": "cohiba-us-c8-2025",
@@ -101011,13 +101443,43 @@
     "name": "Connecticut",
     "notes": {
       "official": [
-        "cream",
         "nuts",
+        "woody",
+        "citrus",
+        "toast",
+        "floral",
+        "pepper",
+        "cinnamon",
+        "grass",
+        "hay",
         "spice"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "woody",
+          "citrus",
+          "toast",
+          "floral",
+          "pepper",
+          "cinnamon",
+          "grass",
+          "hay",
+          "spice"
+        ],
+        "text": "Cohiba Connecticut(2019, General Cigar Dominicana) — 미국 코이바 최초의 커네티컷 셰이드 래퍼(에콰도르 로스리오스 빈세스강변 구름 재배), 산안드레스 바인더, 브라질·도미니카·니카 필러. 마일드-미디엄, 코이바 중 가장 순함. CA Robusto 88: '너티·허브, 발사우드·시트러스, 스파이시 피니시'; Toro: 토스티·꽃향, 드라이 우드·오렌지필; Crystal Robusto: 우디·너티에 블랙페퍼·시나몬; Gigante 89/87(풀·짚·건초). halfwheel 2019 Top25 #21.",
+        "confidence": "high",
+        "urls": [
+          "https://blindmanspuff.com/?p=38695",
+          "https://www.cigaraficionado.com/ratings/21399/name/cohiba-connecticut-robusto-toro",
+          "https://halfwheel.com/top-25-cigars-2019/top-25-2019-21/"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -101029,16 +101491,25 @@
         "text": "Cream , Nuts , Spice Drink. The decadent Cohiba Connecticut is exactly that. The Connecticut features smooth, creamy notes, and epitomizes everything you'd expect from a Cohiba Cigar"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro (6½×52)",
+      "Gigante (6×60)",
+      "Crystal Robusto Tubo"
+    ],
     "specs": {
-      "wrapper": "Ecuadorian Connecticut Shade",
-      "binder": "Mexican",
-      "filler": "Brazilian , Dominican , Nicaraguan",
-      "strength": "medium"
+      "wrapper": "Ecuador Connecticut Shade (Los Ríos, 자연 구름 그늘)",
+      "binder": "Mexican San Andrés",
+      "filler": "Brazil Mata Fina, Dominican Piloto Cubano·Olor, Nicaragua Jalapa",
+      "strength": "mild-medium",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 89
+    }
   },
   "cohiba-us-macassar": {
     "id": "cohiba-us-macassar",
@@ -101189,11 +101660,30 @@
         "dark_chocolate",
         "cocoa",
         "coffee",
-        "cream"
+        "cream",
+        "earth",
+        "spice"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "cocoa",
+          "coffee",
+          "cream",
+          "earth",
+          "spice"
+        ],
+        "text": "Cohiba Riviera(2023) — 미국 코이바 최초의 멕시코 래퍼·최초 박스프레스·니카 제조. Robusto CA 92 **2024 Top25 #20**(2004년 이후 비쿠반 코이바 첫 Top25).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25925/name/cohiba-riviera-robusto-robusto"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -101206,15 +101696,24 @@
         "text": "Rich , Dark Chocolate , Coffee , Cream Drink. Learn more about Cohiba Riviera"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×52)",
+      "Toro",
+      "Gigante"
+    ],
     "specs": {
-      "wrapper": "and Nicaraguan Condega",
-      "binder": "Honduran Connecticut",
-      "strength": "medium to full"
+      "wrapper": "Mexican San Andrés",
+      "binder": "Honduras Broadleaf",
+      "strength": "medium-full",
+      "filler": "Honduras, Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 92
+    }
   },
   "cohiba-us-royale": {
     "id": "cohiba-us-royale",
@@ -118521,10 +119020,33 @@
     "brand": "Dominion",
     "name": "Uncle Charlie",
     "notes": {
-      "official": [],
+      "official": [
+        "cocoa",
+        "earth",
+        "spice",
+        "coffee",
+        "sweet"
+      ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "earth",
+          "spice",
+          "coffee",
+          "sweet"
+        ],
+        "text": "Dominion Cigars(캐나다 뉴웨스트민스터 출발, Steve Ricker) 'Uncle Charlie' — 개별 블렌드 정보 미확인. Dominion 라인 공통 사양(Neptune): 온두라스 제조, 커네티컷 브로드리프 래퍼 + 에콰도르 수마트라 바인더 + 니카 필러. Classic 라인은 에콰도르 수마트라 래퍼·할라파 바인더(코코아 향). 노트는 추정, 미검증.",
+        "confidence": "low",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/dominion",
+          "https://stogiepress.com/dominion-classic-cigar-review/"
+        ]
+      },
       {
         "source": "official:dominioncigar",
         "vitola": "Grand Toro 6 x 54",
@@ -118537,12 +119059,13 @@
       "Grand Toro 6 x 54"
     ],
     "specs": {
-      "wrapper": "San Andrés Mexican Maduro",
-      "binder": "Dominican",
-      "filler": "Dominican, Nicaraguan",
-      "strength": "medium to full"
+      "wrapper": "USA Connecticut Broadleaf (Dominion 마두로 계열 기준)",
+      "binder": "Ecuador Sumatra",
+      "filler": "Nicaragua",
+      "strength": "medium-full",
+      "country": "Honduras"
     },
-    "updated": "2026-10-09",
+    "updated": "2026-12-29",
     "aliases": [
       "dominion Uncle Charlie",
       "Uncle Charlie Maduro"
@@ -118557,7 +119080,15 @@
     "brand": "Caldwell",
     "name": "The Last Tsar",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "grass",
+        "nuts",
+        "cream",
+        "tobacco",
+        "spice",
+        "sweet"
+      ],
       "review": [
         "citrus",
         "woody",
@@ -118569,6 +119100,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "grass",
+          "nuts",
+          "cream",
+          "tobacco",
+          "spice",
+          "sweet"
+        ],
+        "text": "Caldwell The Last Tsar(2015, 1주년 기념 → 정규) — Eastern Standard와 같은 에콰도르 커네티컷×아라피라카 하이브리드 래퍼를 더 오래 발효. 도미니카 Tabacalera William Ventura/Caldwell 공장. 공식: '균형 잡히고 섬세하다가 갑자기 턱을 때리는 니코틴 펀치'. CA Churchill 88: '우디·풀, 간헐적 너티, 탱기 피니시'. CigarsLover Toro 94: 스위트 토바코·너티·크리미, 스파이스 층. 리테일: 우디·너티·탱기 피니시.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/caldwell-the-last-tsar/86735/",
+          "https://www.cigaraficionado.com/ratings/19513/name/the-last-tsar-churchill-churchill",
+          "https://store.cigarfederation.com/collections/all/products/caldwell-the-last-tsar"
+        ]
+      },
       {
         "source": "review:cigar-coop",
         "vitola": "Belicoso 5.5 x 52",
@@ -118586,16 +119137,21 @@
     ],
     "verified": true,
     "vitolas": [
-      "Belicoso 5.5 x 52",
-      "Churchill 7 x 47",
-      "Rothschild"
+      "Belicoso (5½×52)",
+      "Toro (6×50)",
+      "Corona",
+      "Churchill (7×48)",
+      "Rothschild (4¾×48)"
     ],
     "specs": {
-      "wrapper": "Arapiraca Connecticut Shade Hybrid Maduro",
+      "wrapper": "Ecuador 'Dark Connecticut' (Connecticut Shade × Arapiraca 하이브리드, 마두로 가공)",
       "strength": "full",
-      "factory": "Tabacalera William Ventura (Dominican Republic)"
+      "factory": "Tabacalera William Ventura (Dominican Republic)",
+      "binder": "비공개 (Dominican HVA 20/20·Carbonell로 알려짐)",
+      "filler": "비공개 (Dominican Corojo·Negrito로 알려짐)",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-09",
+    "updated": "2026-12-29",
     "aliases": [
       "The Tsar",
       "Caldwell The Tsar"
@@ -118603,6 +119159,9 @@
     "seed": {
       "shops": "user-suggestion",
       "cuban": false
+    },
+    "ratings": {
+      "ca": 88
     }
   },
   "casdagli-traditional-line": {
@@ -118611,22 +119170,16 @@
     "name": "Traditional Line",
     "notes": {
       "official": [
-        "citrus",
-        "vanilla",
-        "cream",
-        "tobacco",
-        "nuts",
-        "cinnamon",
-        "cedar",
-        "coffee",
-        "oak",
-        "pepper",
-        "toast",
-        "woody",
         "dark_chocolate",
         "cocoa",
         "earth",
-        "spice"
+        "vanilla",
+        "oak",
+        "woody",
+        "cedar",
+        "coffee",
+        "pepper",
+        "leather"
       ],
       "review": [
         "bread",
@@ -118635,6 +119188,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "cocoa",
+          "earth",
+          "vanilla",
+          "oak",
+          "woody",
+          "cedar",
+          "coffee",
+          "pepper",
+          "leather"
+        ],
+        "text": "Casdagli Traditional Line(2013) — Jeremy Casdagli 브랜드, Hendrik Kelner Jr.(Kelner Boutique Factory) 블렌드. 도미니카 코투이 래퍼 + 켈너 패밀리 리저브 바인더 + 펜실베니아 브로드리프·도미니카·니카 필러. 공식 노트 Robusto: 다크초콜릿·코코아·흙·바닐라·훈연 우드·오크(미디엄); Cotton Tail: 바닐라·시더·커피·오크·페퍼; 25 Aniversario: 다크초콜릿·시더·페퍼·코코아·바닐라. 20년 전 쿠반 블렌드를 재현한 풍부하고 달콤한 프로필. 리테일: 크리미 바닐라·헤이즐넛 커피·시더·흙·가죽 피니시.",
+        "confidence": "high",
+        "urls": [
+          "https://casdaglicigars.com/?p=1435",
+          "https://casdaglicigars.com/?p=1440",
+          "https://oxfordcigarcompany.com/casdagli-traditional-line-robusto"
+        ]
+      },
       {
         "source": "official:casdagli",
         "vitola": "Grand Café 7.5 x 39",
@@ -118713,15 +119289,20 @@
     ],
     "verified": true,
     "vitolas": [
-      "Grand Café 7.5 x 39 (Lancero)"
+      "Robusto (4.9×50)",
+      "Cotton Tail (5×52-64 Figurado)",
+      "Super Belicoso (5.7×60)",
+      "Grand Café (7.5×39 Lancero)",
+      "Grand Café Maduro",
+      "25 Aniversario (7.5×52)"
     ],
     "specs": {
-      "wrapper": "Brazilian Cubra",
-      "binder": "Dominican",
-      "filler": "Dominican, Nicaraguan, Peruvian",
+      "wrapper": "Dominican Cotuí",
+      "binder": "Dominican (Kelner Family Reserve)",
+      "filler": "USA Pennsylvania Broadleaf (숙성), Dominican Republic, Nicaragua (+ Peru 일부 사이즈)",
       "strength": "medium",
       "factory": "Kelner Boutique Factory (Dominican Republic)",
-      "country": "Dominican Republic (Kelner Boutique Factory)",
+      "country": "Dominican Republic",
       "vitolas": [
         "Cotton Tail (Figurado) 5x52-64",
         "Robusto 4.9x50",
@@ -118731,7 +119312,7 @@
         "Grand Cafe Maduro (Lancero) 7.5x39"
       ]
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "aliases": [
       "Traditional Line Grand Cafe",
       "Casdagli Grand Café"
@@ -122485,7 +123066,14 @@
     "brand": "El Septimo",
     "name": "The Emperor Collection Augustus (Connecticut)",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "cedar",
+        "nuts",
+        "sweet",
+        "dried_fruit",
+        "hay"
+      ],
       "review": [
         "cedar",
         "hay",
@@ -122496,6 +123084,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "cedar",
+          "nuts",
+          "sweet",
+          "dried_fruit",
+          "hay"
+        ],
+        "text": "El Septimo The Emperor Collection Augustus Connecticut(2022) — 역대 황제 헌정 10종 컬렉션(Augustus·Alexander III·Napoleon·Yao·King Sargon·Vartan 등) 중 가장 저렴한 $10~14 로부스토이자 엘셉티모 최초의 커네티컷 시드 래퍼. 5년 숙성 담배, 4개 지역 블렌드(비공개). 마일드-미디엄, 컬렉션 중 가볍고 크리미한 편. CA 2024.3/4 90점. 리테일: 프루티.",
+        "confidence": "medium",
+        "urls": [
+          "https://halfwheel.com/el-septimo-the-emperor-collection-alexander-iii/420253",
+          "https://www.topcubans.com/cuban-brands/el-septimo/augustus-connecticut-emperor-collection.html?cur=GBP",
+          "https://www.havanahouse.co.uk/product-category/cigars/costa-rican-cigars/el-septimo-cigars/emperor-collection"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -122515,16 +123122,18 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "Robusto 5x52"
+      "Augustus Connecticut (5×52 Robusto)"
     ],
     "specs": {
-      "wrapper": "Connecticut-seed",
-      "strength": "mild to medium",
-      "country": "Costa Rica"
+      "wrapper": "Connecticut seed (El Septimo 최초의 커네티컷, 산지 비공개)",
+      "strength": "mild-medium",
+      "country": "Costa Rica",
+      "binder": "Costa Rica (비공개)",
+      "filler": "4개 지역 (비공개; 리테일: Dominican Republic·Nicaragua·Peru), 5년 숙성"
     },
-    "updated": "2026-11-19",
+    "updated": "2026-12-29",
     "aliases": [
       "Augustus Cesar",
       "Emperor Augustus",
@@ -122532,6 +123141,9 @@
     ],
     "seed": {
       "cuban": false
+    },
+    "ratings": {
+      "ca": 90
     }
   },
   "el-septimo-emperor-collection-alexander-iii": {
@@ -122693,7 +123305,14 @@
     "brand": "Esteban Carreras",
     "name": "187 Maduro",
     "notes": {
-      "official": [],
+      "official": [
+        "cocoa",
+        "coffee",
+        "earth",
+        "spice",
+        "sweet",
+        "pepper"
+      ],
       "review": [
         "cedar",
         "spice",
@@ -122705,6 +123324,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "coffee",
+          "earth",
+          "spice",
+          "sweet",
+          "pepper"
+        ],
+        "text": "Esteban Carreras 187 — 'Deadly Serious Cigars' 시리즈(187=캘리포니아 형법 살인 조항), Tabacalera Carreras 에스텔리, Craig Cunningham 블렌드. 래퍼부터 필러까지 100% 니카라과, 어둡고 오일리한 마두로 래퍼. 가성비($7대). 구체 테이스팅 노트는 공식 자료 없음 — 마두로 계열 코코아·커피·흙 추정.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/esteban-carreras-187",
+          "https://www.cigarcentury.com/en/cigars/esteban-carreras-187-toro",
+          "https://kohnhed.com/?p=5905"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "Toro 6x50",
@@ -122725,21 +123363,20 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "Petit 4x38",
-      "Corona 5.5x42",
-      "Toro 6x50",
-      "Torpedo 6.75x52"
+      "Robusto",
+      "Toro",
+      "Gordo"
     ],
     "specs": {
-      "wrapper": "Nicaragua (Maduro)",
+      "wrapper": "Nicaragua Maduro (dark, oily)",
       "binder": "Nicaragua",
       "filler": "Nicaragua",
       "country": "Nicaragua",
-      "strength": "Medium-Full"
+      "strength": "medium-full"
     },
-    "updated": "2026-11-24",
+    "updated": "2026-12-29",
     "aliases": [
       "187",
       "187 Maduro",
