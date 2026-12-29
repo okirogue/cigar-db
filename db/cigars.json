@@ -16603,12 +16603,43 @@
     "name": "Black",
     "notes": {
       "official": [
+        "cherry",
         "cocoa",
-        "leather"
+        "leather",
+        "spice",
+        "nuts",
+        "caramel",
+        "coffee",
+        "vanilla",
+        "dark_chocolate",
+        "cream"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cherry",
+          "cocoa",
+          "leather",
+          "spice",
+          "nuts",
+          "caramel",
+          "coffee",
+          "vanilla",
+          "dark_chocolate",
+          "cream"
+        ],
+        "text": "Joya Black(2016) — JdN 최초의 멕시코 산안드레스 래퍼, 모던 리브랜딩 라인(Red→Black). CA Nocturno 93(2017)/91 **2017 Top25 #22**: '블랙체리·코코아 닙이 가죽·누가·페퍼민트 힌트로 고양'; Robusto: 블랙체리·스파이스 → 따뜻한 너티, 카라멜 피니시; Toro: 우디·초콜릿, 스파이스, 크리미 피니시; Doble Robusto 91: 흙·커피·바닐라빈, 베이킹 초콜릿 피니시. $6~8 가성비.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20156/name/joya-black-nocturno-toro",
+          "https://www.cigaraficionado.com/ratings/19233/name/joya-black-robusto-robusto",
+          "https://www.cigaraficionado.com/ratings/19231/name/joya-black-toro"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -16625,23 +16656,33 @@
         "text": "Joya Black is a medium-bodied, full flavor smoke especially designed and blended for the modern smoker. A medium-bodied, full flavor smoke especially designed and blended for the modern smoker. STRENGTH 3/5 Profile A BALANCED, RICH AND PLEASANT SMOKING EXPERIENCE WRAPPER MEXICAN SAN ANDRÉS BINDER NICARAGUAN FILLER NICARAGUAN RATINGS &amp; AWARDS A BALANCED, RICH AND PLEASANT SMOKING EXPERIENCE Modern in spirit, fuller in flavor and stronger in attitude."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Nocturno (6¼×46)",
+      "Toro (6×52)",
+      "Doble Robusto (5×56)"
+    ],
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "medium",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "medium-full",
       "vitolas": [
         "Nocturno 61/4x50",
         "Toro 6x52",
         "Robusto 51/4x50",
         "Doble Robusto 5x56"
-      ]
+      ],
+      "wrapper": "Mexican San Andrés",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": [
       "joya black"
-    ]
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "joya-de-nicaragua-cabinetta": {
     "id": "joya-de-nicaragua-cabinetta",
@@ -16706,15 +16747,37 @@
     "name": "Red",
     "notes": {
       "official": [
-        "nuts",
+        "woody",
+        "honey",
+        "spice",
         "pepper",
-        "bread",
         "leather",
-        "coffee"
+        "nuts",
+        "cinnamon"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "honey",
+          "spice",
+          "pepper",
+          "leather",
+          "nuts",
+          "cinnamon"
+        ],
+        "text": "Joya Red(2014) — JdN의 첫 모던 리브랜딩, 리게로 대신 낮은 프라이밍으로 강도를 낮춘 데일리 니카 퓨로. CA Robusto 89(2016): '우디 미디엄, 꿀·베이킹 스파이스'; Cañonazo 91(2019); Robusto 2022: '할라페뇨 스파이스로 시작, 우드·가죽으로 균형, 너티 피니시'. $6~8.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18505/name/joya-red-robusto",
+          "https://www.cigaraficionado.com/ratings/23473/name/joya-red-robusto-robusto",
+          "https://www.cigarsinternational.com/product/joya-de-nicaragua-red/J2R-PM.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -16736,23 +16799,35 @@
         "text": "CRIOLLO (CLARO) BINDER NICARAGUAN FILLER NICARAGUAN RATINGS &amp; AWARDS A PLEASANT SMOKE WITH CAPTIVATING FLAVORS This is a Medium bodied cigar. The combination of these Premiun tobaccos from our beloved Nicaragua results in a balanced blend with medium strength and captivating flavors. Smooth nutty notes and hints of peppers."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Half Corona (3¾×46)",
+      "Short Churchill (4¾×48)",
+      "Robusto (5¼×50)",
+      "Toro (6×52)",
+      "Cañonazo (5½×52)",
+      "Cigarillos"
+    ],
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (Estelí·Condega·Jalapa, 낮은 프라이밍)",
       "strength": "medium",
       "vitolas": [
         "Half Corona 33/4x46",
         "Short Churchill 43/4x48",
         "Robusto 51/4x50",
         "Toro 6x52"
-      ]
+      ],
+      "wrapper": "Nicaragua Habano (Criollo)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": [
       "joya red"
-    ]
+    ],
+    "ratings": {
+      "ca": 91
+    }
   },
   "joya-de-nicaragua-silver": {
     "id": "joya-de-nicaragua-silver",
@@ -16810,13 +16885,40 @@
     "notes": {
       "official": [
         "cream",
-        "pepper",
         "nuts",
-        "spice"
+        "cedar",
+        "cinnamon",
+        "citrus",
+        "toast",
+        "vanilla",
+        "honey",
+        "sweet"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "nuts",
+          "cedar",
+          "cinnamon",
+          "citrus",
+          "toast",
+          "vanilla",
+          "honey",
+          "sweet"
+        ],
+        "text": "Joya de Nicaragua Número Uno — 원래 니카라과 대사가 각국 정상에게 선물하던 비매품 블렌드, 2018 공개 후 Obras Maestras(울트라 프리미엄)로 정식 출시. L'Ambassadeur CA 95 **2020 Top25 #6**: '절제의 미학, 가볍지만 캐릭터 있는 시가'; 92(2020), 91(2023·2026). Le Premier 92: 마시멜로·레몬 누가·피칸, 시더·시나몬, 피칸 샌디 쿠키 피니시. 강한 니카 시가로 유명한 JdN의 정반대 방향.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/joya-de-nicaragua-numero-uno-l-ambassadeur-0",
+          "https://www.cigaraficionado.com/ratings/26816/name/joya-de-nicaragua-numero-uno-le-premier",
+          "https://www.neptunecigar.com/cigars/joya-de-nicaragua-numero-uno-l-ambassadeur"
+        ]
+      },
       {
         "source": "official:joya",
         "vitola": "",
@@ -16843,22 +16945,34 @@
         "text": "Joya de Nicaragua and Drew Estate have been doing big things in the world of cigars recently, and many would argue that Joya de Nicaragua Numero Uno is the crowning achievement. The story behind this blend is that long before it became a commercially available cigar for purchase, it was a blend handed out as a diplomatic gift by Nicaraguan ambassadors and government officials to visiting dignitaries. It is also said that the blend was originally destined to be a special handout at Drew Estate events across the US. Nevertheless, Numero Uno is thankfully here for all of us to enjoy, and what a treat it is! Produced by individual pairs of cigar rollers at Fabrica de Tabacos Joya de Nicaragua, this blend is part of Joya de Nicaragua's Obras Maestras series, translated simply as \"Masterpieces,\" the brand's most limited and sought-after products. On the surface, Numero Uno seems to be a simple blend, using Nicaraguan filler and binder tobaccos and an Ecuadorian Connecticut wrapper leaf. In reality, however, this cigar is a high-end performer and offers some of the most luxurious flavor available on today's market. Don't believe us? We can let the 95 rating in Cigar Aficionado do the talking, along with the high placing Numero Uno earned on the Top 25 list for 2020."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "L'Ambassadeur (6⅝×44 Lonsdale, 팬테일 캡)",
+      "Le Premier (6⅞×48 Churchill)",
+      "L'Attaché (5½×42 Corona)"
+    ],
     "specs": {
-      "strength": "medium body",
+      "strength": "mild-medium",
       "vitolas": [
         "Literally. L’Ambassadeur 65/8x44"
       ],
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "wrapper": "Ecuador Connecticut",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "numero uno l'ambassadeur",
+      "obras maestras"
+    ],
+    "ratings": {
+      "ca": 95
+    }
   },
   "joya-de-nicaragua-rosalones": {
     "id": "joya-de-nicaragua-rosalones",
@@ -22890,7 +23004,17 @@
     "brand": "Gran Habano",
     "name": "Habano #3",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "cedar",
+        "nuts",
+        "leather",
+        "honey",
+        "caramel",
+        "coffee",
+        "spice",
+        "sweet"
+      ],
       "review": [
         "leather",
         "cedar",
@@ -22902,6 +23026,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "cedar",
+          "nuts",
+          "leather",
+          "honey",
+          "caramel",
+          "coffee",
+          "spice",
+          "sweet"
+        ],
+        "text": "Gran Habano Habano #3(George Rico, 온두라스 다닐리) — 니카라과 하바노 래퍼 + 니카 바인더 + 니카·코스타리카·멕시코 필러. CA Lunch Break 90 **2019 Best Buy**: '흙·시더 주축에 너티한 가죽, 꿀·솔티드 카라멜의 달콤한 피니시'; Churchill 88: 로스트 커피빈·스위트 스파이스, 밀 피니시; 2026 Lunch Break 87. 리테일: 시더·스파이스·커피·로스트 너트. CigarsLover: 너티·시더우드·가죽.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/21505/name/gran-habano-habano-no-3-lunch-break",
+          "https://www.cigaraficionado.com/ratings/11230/name/gran-habano-habano-no-3-churchill-no-3",
+          "https://www.cigarslover.com/en/gran-habano-habano-3-gran-robusto-1/"
+        ]
+      },
       {
         "source": "review:dojo",
         "vitola": "",
@@ -22927,18 +23073,32 @@
         "text": "Gran Habano Habano #3 cigars are the most classic offering from George Rico out of his overwhelmingly popular Gran Habano lineup. Rolled in Danli, Honduras, these sticks were introduced in 2003 along with sister cigars Connecticut #1 and Corojo #5. They sport a bold filler blend consisting of tobaccos from Costa Rica, Mexico, and Nicaragua and binders from Nicaragua. They are then finished with a rich Nicaraguan Habano wrapper leaf that brings the whole mix together. (Shop other Gran Habano Cigars ) The dark brown wrapper is covered in veins. A firm draw brings forth solid and steady clouds of smoke, producing a meaty flavor profile with notes of caramel and black cherry. The finish is short and clean and overall, the cigar is very simple and basic—not too complex, nothing fancy, just a good, pleasant anytime cigar. Because the Habano #3 is so simple in its flavor profile, it's a great choice for the golf course or just to relax after lunch. Medium-bodied beer pairs very well with it, and best of all, the price is very much on the affordable side. It is medium-bodied and great for smokers of all experience levels. Comparable sticks include Gran Habano Corojo #5 and Oliva Serie O."
       }
     ],
-    "verified": false,
+    "verified": true,
     "ratings": {
       "dojo": {
         "score": 88,
         "url": "https://cigardojo.com/2013/02/gran-habano-habano-3-rothschild-cigar-review/"
-      }
+      },
+      "ca": 90
     },
-    "vitolas": [],
-    "updated": "2026-10-17",
+    "vitolas": [
+      "Lunch Break (4½×40)",
+      "Robusto (5×52)",
+      "Gran Robusto (6×54)",
+      "Churchill (7×48)",
+      "Imperiales (6×60)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano (Jalapa)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua, Costa Rica, Mexico",
+      "country": "Honduras (G.R. Tabacaleras Unidas)",
+      "strength": "medium-full"
     }
   },
   "gurkha-nicaragua-series": {
@@ -30274,7 +30434,17 @@
     "brand": "Foundation Cigar Co.",
     "name": "The Tabernacle Havana Seed CT #142",
     "notes": {
-      "official": [],
+      "official": [
+        "cinnamon",
+        "vanilla",
+        "citrus",
+        "coffee",
+        "spice",
+        "wood",
+        "clove",
+        "earth",
+        "pepper"
+      ],
       "review": [
         "spice",
         "earth",
@@ -30284,6 +30454,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cinnamon",
+          "vanilla",
+          "citrus",
+          "coffee",
+          "spice",
+          "wood",
+          "clove",
+          "earth",
+          "pepper"
+        ],
+        "text": "Foundation The Tabernacle Havana Seed CT No.142(2019) — 원조 Tabernacle(브로드리프)의 자매 블렌드, 커네티컷에서 기른 쿠반 시드 하바나 No.142 래퍼 + 산안드레스 바인더 + 온두라스·니카 필러. CA Doble Corona 90; Lancero: '콜라 같은 시나몬·바닐라·오렌지필, 리코리스·커피, 피트 스카치 연상 스모키 피니시'; David 86: 리코리스·시나몬·우드·클로브; Robusto 88(2026). Cigar Coop 92 'Box Worthy'.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/21368/name/tabernacle-havana-seed-ct-no-142-doble-corona-churchill",
+          "https://www.cigaraficionado.com/ratings/23775/name/tabernacle-havana-seed-ct-no-142-lancero-panetela",
+          "https://halfwheel.com/the-tabernacle-havana-seed-ct-142-corona/293756/"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -30297,12 +30489,30 @@
         "text": " Nicholas Melillo&#8217;s Foundation Cigar Company will introduce a new blend at the 2018 IPCPR trade show: Tabernacle Havana Seed CT #142. Nicholas Melillo explains, “It’s unknown exactly who brought the seed to the River Valley or its origin in Cuba from where it came, although we do know it arrived between 1870 and 1880. It is somewhat smaller and smoother than broadleaf and grows upright on the stalk making for better yields. On one hand it reflects characteristics that are very different from broadleaf; while it’s spicy and earthy like Cuban tobacco, with hints of cedar, it also has a pronounced sweetness like Connecticut Broadleaf.” The Havana Seed CT has been evolving in the Connecticut River Valley for well over 100 years. “I’ve been working with particular farmers in the valley since 2014 to help optimize the plant’s overall health while maintaining the seeds unbelievable flavor characteristics. The culmination of these efforts involved combining the seed with Havana Seed #38 and Havana Seed #1207, also known asPage-Comstock-The end result is Havana #142.” “While the leaf is incredibly oily and full flavored, the leaf itself is quite thin, making for an extended fermentation process, and at lower heat. The tobacco has been curing for almost 3 years in Nicaragua under the watchful eyes of Abdel Fernandez and myself. The tediousness involved in developing Havana Seed CT #142 is well worth it, as the leaf is incredibly flavorful and unlike any other tobacco in the world.” The box depicts Ras Tafari Makonnen as King Regent before he was crowned as the Haile Selassie, and the brand will consist of four sizes to include a 6 x 52 Toro, 5 x50 Robusto, 5 ¼ x 46 Corona, and a 7 x 54 Double Corona. Wrapper &#8211; Havana Seed #142 Grown in Connecticut Binder – San Andres Mexico Filler – Esteli, Jalapa and Jamastran The brand will be displayed at the IPCPR 2018 in Las Vegas, and begin shipping to retailers throughout the country in late September/October. "
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-06",
+    "verified": true,
+    "vitolas": [
+      "Corona (5¼×46)",
+      "Robusto (5×50)",
+      "Toro (6×52)",
+      "Doble Corona (7×54)",
+      "Lancero (7×40)",
+      "Goliath (5×58)",
+      "David (5×54 Perfecto)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Havana Seed No.142 (쿠반 시드 커네티컷 재배)",
+      "binder": "Mexican San Andrés",
+      "filler": "Honduras, Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium-full"
+    },
+    "ratings": {
+      "ca": 90
     }
   },
   "foundation-co-upsetters": {
@@ -52149,7 +52359,16 @@
     "brand": "Foundation Cigar Co.",
     "name": "Olmec Maduro",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "spice",
+        "coffee",
+        "cherry",
+        "cocoa",
+        "espresso",
+        "sweet",
+        "dark_chocolate"
+      ],
       "review": [
         "butter",
         "spice",
@@ -52162,6 +52381,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "spice",
+          "coffee",
+          "cherry",
+          "cocoa",
+          "espresso",
+          "sweet",
+          "dark_chocolate"
+        ],
+        "text": "Foundation Olmec Maduro(2022, Nick Melillo, AJ Fernandez 제조) — 산안드레스 지역을 다스린 고대 올멕 문명 헌정. 오일 보존을 위해 저온 서서히 발효한 산안드레스 네그로 래퍼 + 3년 숙성 니카 필러. 리테일: 카카오·에스프레소·스파이스. CA Grande 94 **2025 Top25 #22**: '강하고 복합적 — 흙·스파이스·커피빈 층이 조화되다 블랙체리 피니시'; Double Corona 93, Corona Gorda 91, Robusto 90.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/olmec-maduro-grande-2025",
+          "https://www.cigarsinternational.com/product/olmec-maduro/FCP-PM.html",
+          "https://www.cigaraficionado.com/ratings/24795/name/olmec-maduro-double-corona-churchill"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -52178,11 +52418,28 @@
         "text": "Foundation Cigars and AJ Fernandez have teamed up once again, and this time the masterpiece is of the maduro variety! Behold, Olmec Maduro ! This stick is part 2 of a 2-cigar series which pays homage to the land of the ancient Olmecs, now modern-day Veracruz, Tabasco, and San Andres Tuxtla. In other words, it is the part of Mexico that is known for growing some of the best maduro tobacco on the planet. Olmec Maduro is handmade at the AJ Fernandez factory in Nicaragua using only the finest Nicaraguan filler and binder tobacco. This extensively aged package is then finished with a dark, oily, and absolutely gorgeous San Andres Maduro wrapper leaf grown in the very region the brand honors. Spicy, flavorful, and rich, Olmec Maduro has garnered quite a bit of admiration, not to mention multiple 90+ ratings in Cigar Aficionado , the highest being a very respectable 94 . Housed in a beautiful cedar chest, Olmec Maduro wears a yellow and black band reminiscent of a classic Cuban cigar at first glance. The construction leaves nothing to be desired, as this cigar is produced at one of the world’s foremost cigar factories, and AJ Fernandez leaves no detail overlooked. An easy draw produces thick bursts of smoke, which at first puff offer astounding flavors of spice and coffee. Cedar, cocoa, and cinnamon are quick to join the party, and as the cigar progresses, the rich, earthy core makes its way to the forefront. A black cherry finish ties the package together, and overall Olmec Maduro finishes strong as a full-bodied cigar . Well-balanced, complex, and packed with flavor, Olmec Maduro is a connoisseur’s dream-come-true. This especially applies to cigar fanatics that tend to lean towards maduro cigars, as we all know there is just something special about a good San Andres Maduro. Pair this flavor bomb with black coffee or tawny port for a truly invigorating experience, and feel free to see how it stacks up to such other top San Andres sticks as La Historia or The Wise Man Maduro . Whether a long-time supporter of AJ Fernandez, a fan of today’s Foundation Cigars, or just someone that appreciates a good, solid maduro stick, Olmec Maduro by Foundation Cigars is a gem that deserves a spot in your humidor."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Mexican San Andrés Negro (저온 장기 발효)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (3년 베일 숙성)",
+      "country": "Nicaragua",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Corona Gorda (5½×48)",
+      "Robusto (5×50)",
+      "Toro (6×52)",
+      "Grande (6×60)",
+      "Double Corona (7×54)"
+    ],
+    "ratings": {
+      "ca": 94
     }
   },
   "foundation-co-tabernacle": {
@@ -52284,7 +52541,17 @@
     "brand": "Foundation Cigar Co.",
     "name": "The Wise Man Corojo",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "cinnamon",
+        "bread",
+        "nuts",
+        "honey",
+        "spice",
+        "pepper",
+        "cedar",
+        "cream"
+      ],
       "review": [
         "earth",
         "cedar",
@@ -52297,6 +52564,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "cinnamon",
+          "bread",
+          "nuts",
+          "honey",
+          "spice",
+          "pepper",
+          "cedar",
+          "cream"
+        ],
+        "text": "Foundation The Wise Man Corojo — 2015년 데뷔작 El Güegüense('현자')의 재탄생. 2024년부터 Pepin·Jaime Garcia의 My Father 공장(에스텔리) 생산. 니카 퓨로, 코로호 '99 래퍼. CA Corona 91; Lancero: '우디, 시나몬·그레이엄·허니 피넛, 넛맥 피니시'; Toro·Double Corona 89(마일드-미디엄 평가). Holt's: 페핀 특유 스파이스가 있으나 과하지 않음. 원조 El Güegüense Corona Gorda 92 **2016 Top25 #25**. 자매 Wise Man Maduro(산안드레스)는 95 **2018 Top25 #3**.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26553/name/the-wise-man-corojo-lancero-panetela",
+          "https://www.holts.com/clubhouse/node/1562",
+          "https://www.cigaraficionado.com/ratings/19471/name/el-gueegueense-corona-gorda-toro"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -52313,11 +52602,28 @@
         "text": "It’s been over a decade since Nicholas Melillo’s Foundation Cigar Company debuted with El Gueguense and rocked the world of premium cigars. Now, more blends are being introduced year by year, and El Gueguense is now represented in its English translation: The Wise Man. 2024 marked the release of The Wise Man Corojo cigar , a Nicaraguan-made masterpiece that seriously spiced things up for the brand (literally). Formerly made by Aganorsa Leaf, The Wise Man, along with all Foundation cigars, are now produced at the world famous My Father factory in Nicaragua, with blending and production being overseen by none other than Don Pepin and Jaime Garcia. That being said, it’s not surprising that Foundation now offers a top-notch Corojo stick, and a darned good one at that. In fact, this package is a Nicaraguan puro, meaning all tobacco used for the blend comes from the fertile soil of Nicaragua—wrapper, filler, and binder. Every leaf is grown in Nicaragua’s finest growing regions of Esteli, Jalapa, and Condega, and the wrapper leaf is a gorgeous red-hued Nicaraguan Corojo, one of Don Pepin’s favorites. Not that such a stellar concoction needs any additional selling points, but The Wise Man Corojo has earned multiple high ratings in Cigar Aficionado, including a very respectable 91 in early 2025 . The cedar chest housing the cigars is exquisite, adorned in striking blue and gold. Matching blue and gold bands accented with a green cross distinguish the Corojo variant of the brand, while the construction leaves absolutely nothing to be desired. The easy draw produces thick, billowing clouds of white smoke that initially hit the palate with a blast of bold, spicy Pepin pepper . The intensity lingers for a while before giving way to a refined medley of coffee, tea leaves, and baker’s spices — flavors often found in ultra-premium Nicaraguan Corojo cigars. A subtle touch of cocoa on the finish rounds out the experience, and when the smoke clears, The Wise Man Corojo lands just a notch below full-bodied. Made for the most experienced connoisseurs, The Wise Man Corojo is alluring in every aspect, from its complex, classic Nicaraguan flavor profile to its stout body and rich, powerful undertones. It pairs beautifully with bourbon, dark rum, or full-bodied beer, but can accompany a hot cup of black coffee just as well. Similar in stature to Don Pepin Blue or the celebrated Flor de Las Antillas , this spicy Corojo creation is sure to satisfy even the pickiest cigar freak. Do you consider yourself to be wise? If so, your best bet at this point is to try a Wise Man Corojo and experience what the new, improved Foundation Cigar Company has to offer."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Corojo '99 (Jalapa)",
+      "binder": "Nicaragua (Estelí·Jalapa)",
+      "filler": "Nicaragua (Estelí, Condega, Jalapa; Corojo '99·Criollo '98)",
+      "country": "Nicaragua",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Corona (5×48)",
+      "Robusto",
+      "Toro (6×52)",
+      "Lancero",
+      "Double Corona (7×54)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "foundation-co-wise-man-maduro": {
@@ -52832,7 +53138,18 @@
     "brand": "Gran Habano",
     "name": "Connecticut #1",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "cedar",
+        "honey",
+        "hay",
+        "cream",
+        "leather",
+        "toast",
+        "bread",
+        "coffee",
+        "woody"
+      ],
       "review": [
         "cream",
         "earth",
@@ -52842,6 +53159,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "cedar",
+          "honey",
+          "hay",
+          "cream",
+          "leather",
+          "toast",
+          "bread",
+          "coffee",
+          "woody"
+        ],
+        "text": "Gran Habano Connecticut #1 — 에콰도르 커네티컷 셰이드 래퍼 + 니카 바인더·필러, 가성비 마일드-미디엄. CA Lunch Break 90: '허브·시더로 시작해 피칸 너티함이 터지고 가죽·토스트·그레이엄이 받침'; Churchill: 짚·건초 캐릭터에 너트·꿀의 생동감 있는 단맛; Imperiales 87: 우디, 꿀·너트·짚. Holt's: 너트·커피빈·가죽, 크리미 피니시. 마카누도보다 풍미 있는 입문 커네티컷.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24476/name/gran-habano-connecticut-no-1-lunch-break-petit-corona",
+          "https://www.cigaraficionado.com/ratings/25404/name/gran-habano-connecticut-no-1-churchill-churchill",
+          "https://www.holts.com/cigars/all-cigar-brands/gran-habano-connecticut-1.html"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -52855,11 +53195,28 @@
         "text": "Gran Habano #1 Connecticut cigars are the smoothest, mildest, most easy-to-smoke blend from the otherwise high-powered Gran Habano brand. Handmade in Danli, Honduras, these beauties include a concoction of medium-bodied Nicaraguan filler and binder tobaccos and a golden brown Ecuador Connecticut wrapper leaf. Like all Gran Habano blends, the #1 Connecticut is the product of brand owners Guillermo and George Rico. (Shop other Gran Habano Cigars ) This top-rated blend, which earned an impressive 90 rating from Cigar Aficionado , showcases the expert craftsmanship and consistency that have made Gran Habano a respected name among cigar enthusiasts worldwide. These cigars are well-made with an easy draw. The smoke is thick and gray, coating the palate with creamy, earthy flavors including hints of nuts and vanilla. The finish is short and clean, leaving behind a tiny hint of grass. They are pleasant, smooth, and well-balanced. Medium-bodied. The #1 Connecticut cigars are a terrific, wallet-friendly choice for beginners and intermediate smokers. They are wonderful for any time of day and pair well with white wine. They are comparable to Oliva Connecticut Reserve and Camacho Connecticut, two other fine Connecticut-wrapped medium-strength sticks. Take it easy, relax, and grab a Gran Habano #1 Connecticut cigar today!"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Honduras (G.R. Tabacaleras Unidas)",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Lunch Break (4½×40)",
+      "Robusto (5×52)",
+      "Gran Robusto (6×54)",
+      "Churchill (7×48)",
+      "Imperiales (6×60)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "gran-habano-corojo-5-maduro": {
@@ -52867,7 +53224,17 @@
     "brand": "Gran Habano",
     "name": "Corojo #5 Maduro",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "dark_chocolate",
+        "espresso",
+        "dried_fruit",
+        "earth",
+        "leather",
+        "spice",
+        "cocoa",
+        "coffee"
+      ],
       "review": [
         "spice",
         "nuts",
@@ -52880,6 +53247,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "dark_chocolate",
+          "espresso",
+          "dried_fruit",
+          "earth",
+          "leather",
+          "spice",
+          "cocoa",
+          "coffee"
+        ],
+        "text": "Gran Habano Corojo #5 Maduro(2014) — 베스트셀러 Corojo #5(CA 89~91)의 마두로 버전. 동일 블렌드에 리게로 추가 + 어두운 적갈색 니카라과 코로호 마두로 래퍼 → 그란하바노 중 가장 강한 풀바디. 리테일(Mike's): 크림·초콜릿·에스프레소·과일; Holt's: '더 어둡고 달콤한 버전'. Blind Man's Puff: 가죽·세미스위트 코코아, 플레이버 90. CA Churchill 82(2020). 원조 #5: 스파이시·얼시, 진저·오렌지필.",
+        "confidence": "high",
+        "urls": [
+          "https://atlanticcigar.com/gran-habano-corojo-5-maduro-triumph",
+          "https://mikescigars.com/gran-habano-5-corojo-maduro-grandioso",
+          "https://www.cigaraficionado.com/ratings/22544/name/gran-habano-corojo-no-5-maduro-churchill-churchill"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -52896,11 +53285,30 @@
         "text": "Gran Habano Corojo Maduro #5 is a cigar with a long name, a long history, and most likely a long future ahead of it. Made down in Honduras under the supervision of George Rico, Corojo Maduro #5 is the maduro-clad sister cigar of the celebrated classic Corojo #5 that seems to have been around forever. The Gran Habano name is synonymous with value, quality, and versatility, and appeals to cigar smokers of every stature. For most, the maduro version of Corojo #5 is a welcomed addition to the lineup. It consists of a filler and binder blend of Nicaraguan and Costa Rican tobaccos married with a dark, toothy Nicaraguan Corojo Maduro leaf. The result is a unique cigar that's sure to leave a big impression. Modern, Cuban-style packaging and bands give Corojo Maduro #5 a high-end feel, ideally complementing the superb construction and gorgeous Nicaraguan Corojo Maduro wrapper leaves. A firm draw delivers ample amounts of heavy white smoke, coating the palate with a spicy array of nutty, earthy flavors. Coffee, black pepper, and chocolate are the main notes , along with a hint of cherry and floral flavor on the retrohale. A spicy, clean finish ties the bold, rich package together very nicely. Gran Habano Corojo Maduro #5 is very full-bodied. There's no way around it. The original Corojo #5 was full-bodied, to begin with, but this one takes it a step further. Experienced cigar connoisseurs should be the main crowd for this one. It pairs beautifully with tawny port and dark rum and can even be enjoyed with coffee. Corojo Maduro #5 can be compared to Camacho Triple Maduro and Partagas Black, other full-bodied maduro cigars that, like this one, just seem to be put together beautifully. If you love maduros, if you love full-bodied cigars, if you love value, and if you love quality, look no further than Gran Habano Corojo Maduro #5. We promise you won't regret it. (Shop other Gran Habano Cigars )"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Corojo Maduro",
+      "binder": "Nicaragua (Corojo)",
+      "filler": "Nicaragua, Costa Rica (리게로 추가)",
+      "country": "Honduras (G.R. Tabacaleras Unidas)",
+      "strength": "full"
+    },
+    "vitolas": [
+      "Robusto (5×52)",
+      "Gran Robusto (6×54)",
+      "Churchill (7×48)",
+      "Imperiales (6×60)",
+      "Triumph (7¼×58)",
+      "Czar (6×66)",
+      "Grandioso (7×70)"
+    ],
+    "ratings": {
+      "ca": 82
     }
   },
   "gran-habano-g-a-r-white": {
@@ -54287,10 +54695,13 @@
     "name": "Ghost",
     "notes": {
       "official": [
-        "sweet",
-        "earth",
         "cocoa",
-        "cinnamon"
+        "earth",
+        "cinnamon",
+        "sweet",
+        "leather",
+        "pepper",
+        "dark_chocolate"
       ],
       "review": [
         "butter",
@@ -54303,6 +54714,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "earth",
+          "cinnamon",
+          "sweet",
+          "leather",
+          "pepper",
+          "dark_chocolate"
+        ],
+        "text": "Gurkha Ghost(2012 IPCPR) — PDR Cigars(Abe Flores)와 협업, 홀로그램 포일 포장. 브라질 아라피라카 마두로 래퍼 + 도미니카 크리오요 '98 바인더 + 도미니카·니카 필러. 공식: '달콤하고 흙내 나는 베이스에 코코아·시나몬이 길게 남는 미디엄 바디'. Neptune: 다크 코코아·흙·가죽·페퍼, 아라피라카의 자연 단맛. CA Shadow 88(2014)/84, Asura 82(번트 왁스·메탈릭 혹평). 리테일 홍보용 '93점'은 CA 기록과 불일치.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigar-coop.com/2012/11/assessment-update-gurkha-ghost.html",
+          "https://www.neptunecigar.com/cigars/gurkha-ghost-shadow",
+          "https://www.cigaraficionado.com/ratings/17044/name/gurkha-ghost-shadow-robusto"
+        ]
+      },
       {
         "source": "official:gurkha",
         "vitola": "",
@@ -54329,21 +54760,33 @@
         "text": "Do you believe in Ghosts? We don't know if we do or not, but one thing we do believe in is Gurkha's Ghost cigar. When a brand releases as many variants as Gurkha does, there can be a fear that they are spreading themselves too thin, but after lighting up a Gurkha Ghost, it is definite they truly put their all into every cigar they make. A wonderful medium-bodied cigar that is full of flavor, this is a stick not to fear but to embrace. Made in the Dominican Republic, this stick features a fantastic blend of Dominican and Nicaraguan filler with a Dominican Criollo 98 binder and a luxurious Brazilian Arapiraca maduro wrapper. (See all Gurkha Cigars ) The large Gurkha band is black and silver and perfectly accents the color of the wrapper. The dark Brazilian tobacco has a sheen to it and the oily nature made us excited to smoke it. The smell before match touched foot was one of cedar, and that carried on throughout the smoking experience. The first half of this cigar had an almost chocolate-like sweetness paired off with a nice pepper. After the initial puffs, these notes paired down and the body did as well. As with all Gurkhas, the construction was impeccable. The draw was fantastic, and the burn was perfect. Paranormal investigations seem to be all the rage these days, but you don't have to invest in all that extra equipment to find a great cigar. Gurkha Ghost will fit that bill nicely. From wrapper, to flavor, to construction, this is a great smoke for anyone who loves medium-bodied cigars. We enjoyed ours after dinner with a dark roast coffee, but could definitely enjoy this anytime of day. For another great cigar with a beautiful Brazilian wrapper, give the CAO Brazilia a try."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
     "specs": {
-      "wrapper": "Brazilian Arapiraca Maduro",
-      "filler": "Nicaraguan, Dominican",
-      "strength": "Medium to Full",
+      "wrapper": "Brazil Arapiraca Maduro",
+      "filler": "Dominican Republic, Nicaragua",
+      "strength": "medium-full",
       "vitolas": [
         "Dominican Republic Sizes Shadow 5x52",
         "Asura 6x54",
         "Exorcist 6x60"
-      ]
+      ],
+      "binder": "Dominican Criollo '98",
+      "country": "Dominican Republic (PDR Cigars, Abe Flores)"
+    },
+    "vitolas": [
+      "Shadow (5×52 Robusto)",
+      "Asura (6×54 Toro)",
+      "Spook (Short XO 60)",
+      "Angel (6×60)",
+      "Exorcist"
+    ],
+    "ratings": {
+      "ca": 88
     }
   },
   "gurkha-ghost-connecticut": {
@@ -58600,7 +59043,17 @@
     "brand": "Joya de Nicaragua",
     "name": "Clasico",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "toast",
+        "vanilla",
+        "oak",
+        "nuts",
+        "honey",
+        "citrus",
+        "cedar",
+        "sweet"
+      ],
       "review": [
         "cream",
         "bread",
@@ -58618,6 +59071,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "toast",
+          "vanilla",
+          "oak",
+          "nuts",
+          "honey",
+          "citrus",
+          "cedar",
+          "sweet"
+        ],
+        "text": "Joya de Nicaragua Clásico (구 Antaño Connecticut, 2020; 2024 'Clásico Original'로 리네이밍) — 에콰도르 커네티컷 셰이드 래퍼의 마일드-미디엄 JdN. CA Clásico Original Robusto 90(2025): '멜로우하지만 풍부·크리미, 토스트·바닐라·오크 → 코코넛 피니시'; Antaño Connecticut Robusto 93(2020 Top), Toro: 토스티드 아몬드·베이킹 스파이스·오렌지 크림시클; Corona Gorda: 꿀·바닐라, 우드·빵반죽·소금; 2023 Robusto: 피넛·시더·바닐라·꿀. 자매 Clásico Medio Siglo(니카 래퍼)는 83~84 혹평.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/25544/name/joya-de-nicaragua-clasico-original-robusto-robusto",
+          "https://www.cigaraficionado.com/ratings/22115/name/joya-de-nicaragua-antano-connecticut-toro-toro",
+          "https://www.cigaraficionado.com/ratings/24711/name/joya-de-nicaragua-antano-connecticut-robusto"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -58641,20 +59116,31 @@
         "title": "Joya de Nicaragua Clásico Original Green Room Selection"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
       "country": "Nicaragua",
-      "wrapper": "Ecuador (Connecticut-seed)",
+      "wrapper": "Ecuador Connecticut Shade",
       "binder": "Nicaragua",
       "filler": "Nicaragua",
       "length": "6 Inches",
       "ring": "54",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (6×52)",
+      "Belicoso",
+      "Corona Gorda",
+      "Churchill"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "joya-de-nicaragua-clasico-claro-original": {
@@ -87094,7 +87580,15 @@
     "brand": "Hoyo de Monterrey",
     "name": "Epicure de Luxe (LCDH)",
     "notes": {
-      "official": [],
+      "official": [
+        "toast",
+        "citrus",
+        "coffee",
+        "cream",
+        "sweet",
+        "woody",
+        "nuts"
+      ],
       "review": [
         "cocoa",
         "cedar",
@@ -87107,6 +87601,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "toast",
+          "citrus",
+          "coffee",
+          "cream",
+          "sweet",
+          "woody",
+          "nuts"
+        ],
+        "text": "Hoyo de Monterrey Epicure de Luxe(2012.10, LCDH 전용) — 라 카사 델 하바노 한정 4½×52 마히코스. CA 90(2013): '토스티, 오렌지필·카푸치노 터치, 균형 잡히고 잘 만들어짐'. Cigar Inspector: 매끈한 중간 갈색 래퍼, 'HdM 최고작 중 하나'. 오요 특유의 마일드-미디엄 크리미·너티 프로필. 참고: Epicure Especial(5½×50) CA 94(2021, 카라멜·커피빈·초콜릿 아몬드).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16321/name/hoyo-de-monterrey-epicure-de-luxe",
+          "https://www.cigarinspector.com/?p=14314"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -87124,8 +87637,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87134,8 +87647,18 @@
     "specs": {
       "length_in": "4.5",
       "ring_gauge": "52",
-      "strength": "Light",
-      "factory_vitola": "Mágicos"
+      "strength": "mild-medium",
+      "factory_vitola": "Mágicos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Mágicos (4½×52 Petit Robusto, 박스 10)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "hoyo-de-monterrey-elegantes-lcdh": {
@@ -87143,7 +87666,14 @@
     "brand": "Hoyo de Monterrey",
     "name": "Elegantes (LCDH)",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "woody",
+        "nuts",
+        "white_pepper",
+        "coffee",
+        "sweet"
+      ],
       "review": [
         "cocoa",
         "cedar",
@@ -87156,6 +87686,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "woody",
+          "nuts",
+          "white_pepper",
+          "coffee",
+          "sweet"
+        ],
+        "text": "Hoyo de Monterrey Elegantes(2016 LCDH 한정, 2017 초 출시) — Epicure de Luxe에 이은 두 번째 HdM LCDH 전용, 6¼×47 타코스 퍼펙토. CA 90(2017, 박스 2016.11) → 86(2019). halfwheel: 시나몬 브라운 오일리 래퍼, 크리미한 시작. CigarsLover(프리릴리즈): 고급 우드·화이트페퍼·커피, 마일드-라이트에서 미디엄으로 상승, 코 아로마 우드·너트.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/19488/name/hoyo-de-monterrey-elegantes-figurado",
+          "https://halfwheel.com/hoyo-de-monterrey-elegantes-preproduction/111155",
+          "https://www.cigarslover.com/hoyo-de-monterrey-elegantes/"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -87173,8 +87722,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87183,8 +87732,18 @@
     "specs": {
       "length_in": "6.2",
       "ring_gauge": "47",
-      "strength": "Light",
-      "factory_vitola": "Tacos"
+      "strength": "mild-medium",
+      "factory_vitola": "Tacos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Tacos (6¼×47 Perfecto, 박스 10)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "hoyo-de-monterrey-escogidos-lcdh": {
@@ -87951,7 +88510,17 @@
     "brand": "H. Upmann",
     "name": "Connossieur No.2",
     "notes": {
-      "official": [],
+      "official": [
+        "dried_fruit",
+        "cocoa",
+        "caramel",
+        "bread",
+        "floral",
+        "woody",
+        "citrus",
+        "sweet",
+        "cinnamon"
+      ],
       "review": [
         "cream",
         "cedar",
@@ -87961,6 +88530,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dried_fruit",
+          "cocoa",
+          "caramel",
+          "bread",
+          "floral",
+          "woody",
+          "citrus",
+          "sweet",
+          "cinnamon"
+        ],
+        "text": "H. Upmann Connossieur No.2(2021, 5¼×51 Duke) — 로부스토급 쿠반 업만. CA 92(2022): '오일리 적갈색, 플랫 헤드. 달콤·꽃향, 카라멜·초콜릿·진저브레드가 우디 코어 위에'; 2021 90: '건무화과·코코아 파우더·건포도·그레이엄 → 따뜻한 진저브레드 피니시'; 2026 88: 꽃·우디·탱기, 오렌지필·사과 사이다, 초콜릿-누가 단맛. 업만 라인 중 가장 달콤한 편.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23654/name/h-upmann-connossieur-no-2-robusto",
+          "https://www.cigaraficionado.com/ratings/22801/name/h-upmann-connossieur-no-2",
+          "https://www.cigaraficionado.com/ratings/26620/name/h-upmann-connossieur-no-2"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -87975,8 +88566,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87985,8 +88576,18 @@
     "specs": {
       "length_in": "5.3",
       "ring_gauge": "51",
-      "strength": "Light to Medium",
-      "factory_vitola": "Bohemios"
+      "strength": "medium",
+      "factory_vitola": "Bohemios",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "Robusto (5¼×51, Duke 비톨라)"
+    ],
+    "ratings": {
+      "ca": 92
     }
   },
   "h-upmann-noellas-lcdh": {
@@ -93669,7 +94270,18 @@
     "brand": "H. Upmann",
     "name": "Connoisseur A",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "tea",
+        "cedar",
+        "dried_fruit",
+        "nuts",
+        "oak",
+        "citrus",
+        "cream",
+        "honey",
+        "sweet"
+      ],
       "review": [
         "leather",
         "cedar",
@@ -93680,6 +94292,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "tea",
+          "cedar",
+          "dried_fruit",
+          "nuts",
+          "oak",
+          "citrus",
+          "cream",
+          "honey",
+          "sweet"
+        ],
+        "text": "H. Upmann Connossieur A(2017) — Connossieur No.1·B에 이은 'A' 사이즈(5½×52), 쿠반 미디엄. CA 90(2021): '오크·꽃향 시작, 간헐적 탱기 → 건과일·호두·누가 피니시'; 2022: '토스티 → 달콤·크리미, 너티, 레몬필, 레몬 미네랄 피니시'; 2023 88: 꽃·차 → 탱기 시더·건과일; 2026: 라벤더·복숭아·진저, 우드·진저브레드·호밀, 오렌지 마말레이드 피니시. 업만 특유 우디·너티 미디엄 프로필에 꽃·시트러스가 더해짐.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23058/name/h-upmann-connossieur-a-toro",
+          "https://www.cigaraficionado.com/ratings/23797/name/h-upmann-connossieur-a-toro",
+          "https://www.cigaraficionado.com/ratings/26728/name/h-upmann-connossieur-a-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -93708,15 +94343,25 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": true
     },
     "specs": {
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba",
+      "strength": "medium"
     },
-    "updated": "2026-10-31",
-    "vitolas": []
+    "updated": "2026-12-29",
+    "vitolas": [
+      "Toro (5½×52, 'A' 비톨라, 박스 25)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "h-upmann-connoisseur-b": {
     "id": "h-upmann-connoisseur-b",
@@ -106360,11 +107005,38 @@
     "notes": {
       "official": [
         "cream",
-        "cedar"
+        "cedar",
+        "woody",
+        "bread",
+        "toast",
+        "nuts",
+        "sweet",
+        "spice"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "cedar",
+          "woody",
+          "bread",
+          "toast",
+          "nuts",
+          "sweet",
+          "spice"
+        ],
+        "text": "Gispert Natural(2003, Altadis USA, 온두라스 Flor de Copán 공장) — 19세기 쿠반 브랜드의 비쿠반 부활. 에콰도르 커네티컷 셰이드 래퍼 + 온두라스 바인더 + 온두라스·니카 필러. 가성비($3~5) 마일드-미디엄, 입문용. CA Churchill 90: '라이트 크림·드라이 우드, 토스티·브레디, 화이트초콜릿 힌트'; Toro 88: 브레디·토스티·화이트초콜릿·밀. 공식: 크리미·스무스·시더. 자매: Maduro(산안드레스, CA 90) / Intenso(브로드리프, AJ Fernandez).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/9120/name/gispert-churchill-churchill",
+          "https://cigarworld.com/cigars/gispert/natural",
+          "https://en.wikipedia.org/wiki/Gispert"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -106384,14 +107056,19 @@
         "text": "These smoother and moderately-priced cigars have a storied pedigree that traces back to 19th century Cuba. Gispert Natural – Altadis USA – Crafting Cigars Great Since 1918 Under the supervision of renowned cigar maker Melo Bueso, these mellow – to medium-bodied cigars are hand crafted in the La Flor de Copan Cigar Factory in Honduras. An Ecuadorian Connecticut shade wrapper with Honduran binder and Honduran and Nicaraguan fillers give these smokes a smooth and creamy, with a cedar-like finish."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×52)",
+      "Toro (6×50)",
+      "Belicoso",
+      "Churchill (7×54)"
+    ],
     "specs": {
-      "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan",
-      "strength": "mild to medium",
+      "binder": "Honduras",
+      "filler": "Honduras, Nicaragua",
+      "strength": "mild-medium",
       "country": "Honduras",
-      "wrapper": "Ecuadorian Connecticut Shade",
+      "wrapper": "Ecuador Connecticut Shade",
       "vitolas": [
         "Corona 5 1/2x44",
         "Toro 6x50",
@@ -106400,8 +107077,11 @@
         "Churchill 7x54"
       ]
     },
-    "updated": "2026-10-17",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 90
+    }
   },
   "h-upmann-us-175th-anniversary": {
     "id": "h-upmann-us-175th-anniversary",
@@ -107334,11 +108014,39 @@
     "name": "Sumatra",
     "notes": {
       "official": [
-        "cream"
+        "earth",
+        "oak",
+        "leather",
+        "pepper",
+        "cream",
+        "coffee",
+        "woody",
+        "tea"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "oak",
+          "leather",
+          "pepper",
+          "cream",
+          "coffee",
+          "woody",
+          "tea"
+        ],
+        "text": "Hoyo de Monterrey Dark Sumatra(General Cigar, 온두라스) — 원조 Hoyo보다 풀바디인 수마트라 시리즈. 에콰도르 수마트라 래퍼 + 커네티컷 브로드리프 바인더 + 도미니카·온두라스·니카 필러. Holt's: '강건한 흙 코어에 오크·가죽·페퍼, 가벼운 크림 코팅'. CA Espresso 88(2006): 커피·가죽·우드; Excalibur Dark Sumatra 89: 우디·시더, 차, 토스티, 가죽 피니시. 2019년 AJ Fernandez가 Hoyo La Amistad Dark Sumatra로 재블렌드(니카 제조).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.holts.com/clearance/hoyo-de-monterrey-dark-sumatra.html",
+          "https://mikescigars.com/brands/hoyo-de-monterrey-dark-sumatra",
+          "https://www.jrcigars.com/blending-room/?p=21109"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -107348,16 +108056,27 @@
         "text": "Rich , Strong , Creamy Drink. Learn about Hoyo de Monterrey, one of the fullest flavored Honduran cigars you can put a match to, blended with Nicaraguan, Honduran and Dominican filler"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto",
+      "Toro",
+      "Espresso (4½×50)",
+      "Ebano (6×45)",
+      "Media Noche",
+      "Noche"
+    ],
     "specs": {
-      "wrapper": "Ecuadorian Sumatra",
-      "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran , Nicaraguan",
-      "strength": "medium"
+      "wrapper": "Ecuador Sumatra",
+      "binder": "USA Connecticut Broadleaf",
+      "filler": "Dominican Republic, Honduras, Nicaragua",
+      "strength": "full",
+      "country": "Honduras (현 Hoyo La Amistad 버전은 Nicaragua AJ Fernandez)"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 88
+    }
   },
   "joya-de-nicaragua-antano-1970-shut-box": {
     "id": "joya-de-nicaragua-antano-1970-shut-box",
@@ -122326,7 +123045,14 @@
     "brand": "Gurkha",
     "name": "Governor's Private Blend",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "spice",
+        "coffee",
+        "caramel",
+        "sweet",
+        "nuts"
+      ],
       "review": [
         "cedar",
         "spice",
@@ -122336,6 +123062,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "spice",
+          "coffee",
+          "caramel",
+          "sweet",
+          "nuts"
+        ],
+        "text": "Gurkha Governor's Private Blend — 오일리한 에콰도르 하바노 래퍼 + 도미니카 바인더 + 콜롬비아(코로호) 필러, 미디엄 바디. 리테일(CI): '시더·스파이스·커피에 가끔 카라멜 단맛'; Neptune: 스파이스·커피·시더, 전반적 자연 단맛. CA 평가 기록 없음. Gurkha 중 가성비 라인($4~6).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigarsinternational.com/product/gurkha-governors-private-blend/GPR-PM.html",
+          "https://www.neptunecigar.com/cigar/gurkha-governor-s-private-blend"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -122354,20 +123098,20 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
       "Robusto",
-      "Double Perfecto 6x60",
-      "XO 6x60"
+      "Double Perfecto",
+      "XO (6×60)"
     ],
     "specs": {
-      "wrapper": "Ecuadorian Habano",
+      "wrapper": "Ecuador Habano (oily, maduro-tone)",
       "binder": "Dominican Republic",
-      "filler": "Corojo",
+      "filler": "Colombia (Corojo 롱필러; 리테일 표기 혼재)",
       "strength": "medium",
       "country": "Dominican Republic"
     },
-    "updated": "2026-11-12",
+    "updated": "2026-12-29",
     "aliases": [
       "Governors Select",
       "Governor's Select",
