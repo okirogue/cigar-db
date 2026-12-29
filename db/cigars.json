@@ -2284,7 +2284,12 @@
       "official": [
         "cocoa",
         "vanilla",
-        "nuts"
+        "coffee",
+        "woody",
+        "sweet",
+        "dark_chocolate",
+        "toast",
+        "spice"
       ],
       "review": [
         "cocoa",
@@ -2301,6 +2306,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "vanilla",
+          "coffee",
+          "woody",
+          "sweet",
+          "dark_chocolate",
+          "toast",
+          "spice"
+        ],
+        "text": "Rocky Patel A.L.R.(Aged, Limited, Rare) Second Edition(2019.10) — 2016 초판과 완전히 다른 블렌드, 롤링 후 2년 숙성. 박스프레스. Toro CA 96 **2023 Top25 #4**: '넛맥·저먼 초콜릿 케이크·코코넛 셰레드가 입안을 가득 채우는 풍만한 토로'; 94 **2019 Top25 #5**: '몰티드 초콜릿·바닐라 → 코코넛·우드, 균형과 우아함'; Sixty 91: 우드·코코아·커피빈, 긴 토스티 피니시; Robusto 89.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24628/name/rocky-patel-a-l-r-second-edition-toro-toro",
+          "https://www.cigaraficionado.com/ratings/21687/name/rocky-patel-a-l-r-second-edition-toro-toro",
+          "https://www.cigaraficionado.com/ratings/25307/name/rocky-patel-a-l-r-second-edition-toro-toro"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -2330,22 +2356,34 @@
         "text": "It's finally happened that after so long of a self-imposed rest, the Rocky Patel A.L.R. Second Edition cigar is here. Where else but the cigar world would you find short term gains so easily tossed aside in the hopes for future glory? When first blended by Patel, the secret blend of Nicaraguan tobaccos that form the core of these hefty vitolas could have been an immediate hit, raking in a bunch of 90 ratings and perhaps a Top 25 for the year. Instead, after sealing the luscious longleaf beneath a phenomenally fermented San Andres wrapper, Rocky let the cigars gently age for at least two solid years. His patience has been rewarded with a #4 of 2023 ranking on the back of a stellar score of 96 . You experienced aficionados out there might think you are prepared for the rich depth of flavor provided by the Rocky Patel A.L.R. Second Edition, but you'll be glad to know you're not. Occupying that same heady airspace as the Arturo Fuente Rosado Sungrown Magnum R or the Alec Bradley Tempus, these unique cigars taste like nothing else in the world. Sure, there's plenty of cocoa to be had thanks to the San Andres wrapper and Patel's aging rooms have imparted just the right amount of cedar , but beyond the earth, the malt, the vanilla cream there sits something more. Past the sweet butterscotch, the bitter orange peel, the meaty char, and the hints of spicy red pepper , you'll find those subtle, unnamed, and elusive flavors that all cigar smokers seek. Aged. Limited. Rare. While Rocky had time on his side in creating these medium-full bodied gems, you however do not. Only 120,000 Rocky Patel A.L.R. Second Edition cigars were produced and if that seems like a lot, just wait. They'll be sold out before you know it. Enjoy them while they're here, because we don't know when we'll see their like again."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro (6½×52)",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "strength": "Medium",
+      "strength": "medium-full",
       "vitolas": [
         "Sixty 6x60"
       ],
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (파텔 소유 Condega·Estelí 농장)",
+      "wrapper": "Mexican San Andrés",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "a.l.r. second edition",
+      "aged limited rare 2nd"
+    ],
+    "ratings": {
+      "ca": 96
+    }
   },
   "rocky-patel-bold-nish-patel": {
     "id": "rocky-patel-bold-nish-patel",
@@ -3179,7 +3217,16 @@
     "brand": "Rocky Patel",
     "name": "Java Maduro",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "cocoa",
+        "dark_chocolate",
+        "espresso",
+        "sweet",
+        "cream",
+        "earth",
+        "vanilla"
+      ],
       "review": [
         "coffee",
         "dark_chocolate",
@@ -3188,6 +3235,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "cocoa",
+          "dark_chocolate",
+          "espresso",
+          "sweet",
+          "cream",
+          "earth",
+          "vanilla"
+        ],
+        "text": "Rocky Patel Java Maduro by Drew Estate — 로키파텔·드루에스테이트 첫 협업, 코코아·에스프레소 빈으로 인퓨즈(아로마룸 기법)한 니카 블렌드 + 브라질 마타피나 마두로 래퍼, 박스프레스, 스위트 팁. 공식: '시장 최고의 커피 인퓨즈드 시가'. 노트: 커피·코코아·다크초콜릿·흙, 후반 단맛·스파이스; 유저: '모카', 초콜릿이 입술에. 자매: Java Latte(커네티컷), Red, Mint. CA 평가 없음(인퓨즈드).",
+        "confidence": "high",
+        "urls": [
+          "https://www.famous-smoke.com/cigaradvisor/buying-guides/cigar-advisor-guide-java-rocky-patel-cigars",
+          "https://cigarcountry.com/brand/rocky-patel-java-maduro/",
+          "https://neptunecigar.com/java-cigar"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -3200,23 +3268,37 @@
         "text": "If you’ve ever savored the perfect pairing of a fine cigar with a hot cup of coffee, a few pieces of rich dark chocolate, or even better—all three together—then you already understand the excitement behind the Rocky Patel Java Maduro . For those who haven’t yet experienced this harmonious trio of flavors, now is the time to discover what makes this cigar truly special. A collaboration between Rocky Patel Cigars and the flavor experts at Drew Estate, the Java Maduro combines Nicaraguan filler and binder beneath a Brazilian Mata Fina wrapper , all infused with the bold aromas of Mocha Java espresso and fine cocoa ."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Corona",
+      "Robusto (5½×50)",
+      "Toro (6×50)",
+      "The 58",
+      "Xpress"
+    ],
     "specs": {
       "vitolas": [
         "Cigar Details SIZES x-press 4x32",
         "Corona 5x42",
         "Wafe 5x46",
         "Toro 6x50"
-      ]
+      ],
+      "wrapper": "Brazil Mata Fina Maduro (3년 숙성)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (La Gran Fabrica Drew Estate)",
+      "strength": "medium"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "flags": "infused",
       "shops": "cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [
+      "drew estate java",
+      "java by drew estate maduro"
+    ]
   },
   "rocky-patel-java-mint": {
     "id": "rocky-patel-java-mint",
@@ -3371,12 +3453,38 @@
         "citrus",
         "pepper",
         "cocoa",
-        "spice",
-        "nuts"
+        "leather",
+        "woody",
+        "mineral",
+        "nuts",
+        "spice"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "vanilla",
+          "caramel",
+          "citrus",
+          "pepper",
+          "cocoa",
+          "leather",
+          "woody",
+          "mineral",
+          "nuts",
+          "spice"
+        ],
+        "text": "Rocky Patel Number 6(2020) — 블렌드 테스트 6번 배치가 그대로 이름이 된 온두라스 중심 블렌드, 코로호 시드 래퍼. Corona CA 93 **2020 Top25 #9**: '바닐라·카라멜·오렌지필·블랙페퍼·코코아빈이 층층이, 스파이시·너티 피니시'; Sixty 94(2025); Robusto 90: 페퍼리 시작 → 가죽·넛맥, 쫀득한 카라멜 피니시; Toro: 가죽·우드·미네랄 → 풀·스위트 진저.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22112/name/rocky-patel-number-6-corona-corona",
+          "https://www.cigaraficionado.com/ratings/22642/name/rocky-patel-number-6-corona-corona",
+          "https://www.cigaraficionado.com/ratings/25745/name/rocky-patel-number-6-sixty"
+        ]
+      },
       {
         "source": "official:rockypatel",
         "vitola": "",
@@ -3404,24 +3512,34 @@
         "text": "Making cigars that earn high ratings and rave reviews is nothing new to Rocky Patel, but with Number 6, he may have just outdone himself. Introduced in 2019, the Number 6 is one of Rocky Patel's cigars still made in the company's Honduran factory, El Paraiso. This masterpiece features high-end tobaccos from two different countries, all patiently aged and hand selected specially for this blend. As for that blend, the wrapper is a golden brown Corojo leaf from Honduras, the binder is a Honduran Jamastran leaf, and the filler blend consists of Honduran and Nicaraguan tobacco from Jamastran and Jalapa, respectively. The result is a medium-bodied cigar presenting a plethora of flavor and balance, exclusively aimed at the most discriminating cigar snobs. Rocky once again hit one out of the park, as Number 6 earned a 95 rating in Cigar Aficionado and a top 10 spot on the famed magazine's Top 25 Cigars of 2020."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Corona",
+      "Robusto (5½×50)",
+      "Toro",
+      "Churchill Shaggy Foot",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "wrapper": "Honduran Corojo",
-      "binder": "Honduran",
-      "strength": "Medium",
+      "wrapper": "Honduras Corojo-seed",
+      "binder": "Honduras",
+      "strength": "medium-full",
       "vitolas": [
         "Honduran SIZES Corona 6x44",
         "Sixty 6x60"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduras, Nicaragua",
+      "country": "Honduras (El Paraíso)"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 94
+    }
   },
   "rocky-patel-ray-lewis-legends-52": {
     "id": "rocky-patel-ray-lewis-legends-52",
@@ -3533,12 +3651,40 @@
     "brand": "Rocky Patel",
     "name": "Special Edition",
     "notes": {
-      "official": [],
+      "official": [
+        "caramel",
+        "coffee",
+        "cocoa",
+        "leather",
+        "nuts",
+        "floral",
+        "sweet"
+      ],
       "review": [
         "butter"
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "caramel",
+          "coffee",
+          "cocoa",
+          "leather",
+          "nuts",
+          "floral",
+          "sweet"
+        ],
+        "text": "Rocky Patel Special Edition(2017) — 오프라인 B&M 전용 박스프레스 니카 퓨로, 하바노 마두로 래퍼. CA Robusto 92(2017); Toro: '오일이 배어나는 큰 박스프레스, 카라멜·커피빈·초콜릿 단맛에 약간의 산미'; Sixty 90: 가죽·너티, 꽃향 단맛, 몰티드 초콜릿 피니시.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/19654/name/rocky-patel-special-edition-robusto-toro",
+          "https://www.cigaraficionado.com/ratings/19871/name/rocky-patel-special-edition-toro-toro",
+          "https://cigarcountry.com/brand/rocky-patel-special-edition/"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -3548,20 +3694,31 @@
         "text": "Rocky Patel has released more cigars bearing his name than pretty much anyone on the scene. It seems like every season, he has a new limited release coming out or a new commemorative blend. Perhaps he ran out of names over the years, or maybe he just wanted to set this one apart, but either way, Rocky Patel Special Edition is certainly a cigar deserving of its title. Made by hand at the TaviCusa factory in Nicaragua, this blend features a mix of small batch Nicaraguan filler and binder tobacco and a dark, oily Ecuadoran Habano wrapper. Simple as it may sound on paper, the blend works, and so much so that it promptly earned a 92 rating in Cigar Aficionado, proving that Rocky Patel and his team still have that magic touch, even after all these years."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "strength": "medium-bodied",
+      "strength": "medium-full",
       "vitolas": [
         "Sixty 6x60"
-      ]
+      ],
+      "wrapper": "Ecuador Habano Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (TaviCusa)"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 92
+    }
   },
   "rocky-patel-sun-grown-maduro": {
     "id": "rocky-patel-sun-grown-maduro",
@@ -4032,10 +4189,13 @@
     "name": "The Edge Habano",
     "notes": {
       "official": [
-        "cedar",
         "spice",
         "pepper",
+        "woody",
+        "leather",
+        "cedar",
         "cocoa",
+        "sweet",
         "earth"
       ],
       "review": [
@@ -4049,6 +4209,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "woody",
+          "leather",
+          "cedar",
+          "cocoa",
+          "sweet",
+          "earth"
+        ],
+        "text": "Rocky Patel The Edge Habano(2015) — 2004년 Edge(Corojo·Maduro) 라인 최초의 니카라과 퓨로, 별도 공장 생산. 오일리한 하바노 래퍼. Torpedo CA 94 **2015 Top25 #7**: '컨트리 스타일 — 스파이시·우디, 히코리·가죽'; Battalion 90(2024). 리테일: 스파이스·페퍼·시더에 달콤한 긴 피니시, 때로 초콜릿. 파텔 중 가장 강한 축, $6~11 가성비.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18781/name/the-edge-habano-torpedo",
+          "https://www.cigarsinternational.com/p/rocky-patel-the-edge-habano-cigars/1410976/",
+          "https://www.famous-smoke.com/brand/rocky-patel-the-edge-habano-cigars"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -4076,24 +4257,34 @@
         "text": "Few could have imagined a serious upgrade to the award-winning Edge line from Rocky Patel, but The Edge Habano took the cigar world by storm upon its release, quickly becoming one of the most sought-after variants in the portfolio. The first and only Nicaraguan puro in the lineup, this blend is crafted of premium Nicaraguan tobacco from the country’s most fertile growing regions for binder and filler alike. Production is handled in Nicaragua as well, where each leaf is patiently aged and expertly rolled into a full-bodied masterpiece dressed in a dark, oily Habano-seed Ecuadorian wrapper. Earning ratings as high as 94 in Cigar Aficionado , The Edge Habano was also honored as the #7 Cigar of the Year in 2015 , cementing its reputation as one of Rocky Patel’s finest creations. Packed in simple black wooden chests, each cigar is finished with a distinctive blue foot band denoting the Habano variety. Flawless construction ensures an effortless draw, an even burn, and minimal touch-ups. Dense clouds of white smoke flood the palate with bold Nicaraguan spice and earthy tobacco richness , before transitioning into a complex medley of cedar, cinnamon, and pepper . The finish is crisp, powerful, and remarkably clean, offering depth and balance throughout the experience. Unlike some of its milder Edge counterparts, The Edge Habano is geared toward seasoned smokers who appreciate a robust, high-octane profile. Its strength may overwhelm beginners, but for aficionados who crave intensity, it delivers in spades. Best paired with bourbon, black coffee, or a full-bodied beer, this cigar shines when enjoyed on a full stomach. Thanks to its Nicaraguan DNA, The Edge Habano stands apart from the rest of the Edge family and instead draws comparisons to powerhouse cigars like Don Pepin Garcia Blue Label or Oliva Serie O. Strong, refined, and affordably priced, it’s no surprise this blend has become a staple among hardcore cigar enthusiasts. If you’re a fan of bold, full-bodied cigars that don’t break the bank, The Edge Habano is the one for you."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Toro (6×52)",
+      "Torpedo (6×52)",
+      "Gran Robusto (5½×54)",
+      "Battalion (6×60)"
+    ],
     "specs": {
       "vitolas": [
         "Cigar Details SIZES Toro 6x52",
         "Torpedo 6x52",
         "Battalion 6x60"
       ],
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "full"
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (Estelí, Condega, Jalapa)",
+      "strength": "full",
+      "wrapper": "Nicaragua Habano (일부 리테일: Ecuador Habano)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 94
+    }
   },
   "rocky-patel-edge-maduro": {
     "id": "rocky-patel-edge-maduro",
@@ -4258,10 +4449,44 @@
     "brand": "Rocky Patel",
     "name": "Vintage 1990",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "toast",
+        "earth",
+        "sweet",
+        "cocoa",
+        "coffee",
+        "espresso",
+        "leather",
+        "cedar",
+        "molasses"
+      ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "toast",
+          "earth",
+          "sweet",
+          "cocoa",
+          "coffee",
+          "espresso",
+          "leather",
+          "cedar",
+          "molasses"
+        ],
+        "text": "Rocky Patel Vintage 1990(2003) — 로키 파텔이 자기 이름을 건 첫 블렌드. 온두라스 탈랑가 밸리의 희귀 1990년산 브로드리프 래퍼(U.S. Cigar Sales 보유분). 박스프레스. Robusto CA 92(당시 파텔 최고점)/90: '너티·얼시·스위트, 미디엄-풀'; Torpedo 91: 너티·토스티, 코코아·누가; Churchill 90(코코넛·커피빈), 2021: 민트·리코리스 → 가죽·토스트·에스프레소, 코코아·아몬드 피니시; 2025 88: 헤비 로스트 커피·다크 토스트·당밀. Juniors 92(틴).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/14315/name/rocky-patel-vintage-1990-robusto",
+          "https://www.cigaraficionado.com/ratings/15506/name/rocky-patel-vintage-1990-torpedo-figurado",
+          "https://www.cigaraficionado.com/ratings/22831/name/rocky-patel-vintage-1990-churchill"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -4275,10 +4500,17 @@
         "text": "The Rocky Patel Vintage 1990 holds a special place in history as the first cigar to officially bear Rocky Patel’s name, marking the brand's transition from the Indian Tabac era to a household name. This medium-bodied, box-pressed classic is defined by its extraordinary aging process. At its core is a blend of 8-year-old Nicaraguan and Dominican fillers held together by a Nicaraguan binder. The star of the show, however, is the 12-year-old Honduran Broadleaf Maduro wrapper . This extensive aging mellows the tobacco significantly, resulting in a rich, smooth, and complex smoke that appeals to both novices and seasoned aficionados."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Juniors (4×38)",
+      "Petit Corona",
+      "Robusto (5½×50)",
+      "Toro (6×52)",
+      "Torpedo (6¼×52)",
+      "Churchill (7×48)"
+    ],
     "specs": {
-      "strength": "medium-bodied",
+      "strength": "medium-full",
       "vitolas": [
         "Cigar Details SIZES Juniors 4x38",
         "Perfecto 4x48",
@@ -4287,14 +4519,21 @@
         "Churchill Glass Tube 7x48",
         "Toro Tubo 6x50",
         "Sixty 6x60"
-      ]
+      ],
+      "wrapper": "Honduras Broadleaf (1990년산, Talanga Valley)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua, Dominican Republic",
+      "country": "Honduras"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 92
+    }
   },
   "rocky-patel-vintage-1992": {
     "id": "rocky-patel-vintage-1992",
@@ -116853,15 +117092,39 @@
     "name": "Hamlet 25th Year",
     "notes": {
       "official": [
-        "cocoa",
         "cedar",
-        "white_pepper",
-        "pepper",
-        "woody"
+        "leather",
+        "coffee",
+        "spice",
+        "vanilla",
+        "woody",
+        "dried_fruit",
+        "earth"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "leather",
+          "coffee",
+          "spice",
+          "vanilla",
+          "woody",
+          "dried_fruit",
+          "earth"
+        ],
+        "text": "Rocky Patel Hamlet 25th Year(2017 IPCPR) — 전 Habanos 앰배서더 Hamlet Paredes의 두 번째 로키파텔 블렌드(첫 번째는 Tabaquero), 업계 25주년 기념, Tabaquero보다 순한 미디엄. 공식: '스파이시, 시더·가죽·다크로스트 커피'. CA Toro/Robusto/Sixty 모두 86: '누가·바닐라 단맛이 날카로운 우디함·허브 뒷맛과 충돌'. Cigar Snob 92(2017 #11), Busted Wallet 9.7; Katman은 '직선적, Paredes답지 않다' 평. Blind Man's Puff: 건포도 향, 플레이버 89.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20413/name/hamlet-25th-year-toro-toro",
+          "https://blindmanspuff.com/blind-cigar-review-rocky-patel-hamlet-25th-year/",
+          "https://cigarcountry.com/product/rocky-patel-hamlet-25th-year-anniversary-toro"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -116875,15 +117138,25 @@
         "text": "Chocolate , Cedar , White Pepper , Black Pepper , Woody Available. Learn about Rocky Patel Hamlet 25th Year Cigars. Check out reviews and get details on Hamlet 25th Year"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro (6×52)",
+      "Sixty (6×60)",
+      "Salomon (7⅝)"
+    ],
     "specs": {
-      "binder": "Pennsylvania Broadleaf",
-      "filler": "Honduran , Nicaraguan",
-      "strength": "medium"
+      "binder": "USA Pennsylvania Broadleaf",
+      "filler": "Nicaragua, Honduras",
+      "strength": "medium",
+      "wrapper": "Ecuador Habano",
+      "country": "Nicaragua (TaviCusa)"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 86
+    }
   },
   "rocky-patel-hamlet-tabaquero": {
     "id": "rocky-patel-hamlet-tabaquero",
@@ -117355,14 +117628,40 @@
     "notes": {
       "official": [
         "cream",
-        "earth",
-        "bread",
         "woody",
-        "spice"
+        "cedar",
+        "nuts",
+        "citrus",
+        "hay",
+        "toast",
+        "sweet",
+        "oak"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "woody",
+          "cedar",
+          "nuts",
+          "citrus",
+          "hay",
+          "toast",
+          "sweet",
+          "oak"
+        ],
+        "text": "Rocky Patel Vintage 1999 Connecticut — Vintage 시리즈의 마일드 커네티컷, 1999년산 미국 커네티컷 셰이드 래퍼. 공식: '케인 슈거·오크·스파이스의 매우 멜로우한 런치 시가'. CA Toro 88(최고), Churchill(2026): '색만큼 가벼움 — 토스티, 시더·너트·오렌지필, 크리미'; Torpedo: 우디·크리미, 건초·미네랄, 페이퍼리 피니시(감점); Petit Corona 87, Sixty 85. Cigar Snob·Cigar Journal 91.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26490/name/rocky-patel-1999-vintage-connecticut-churchill-churchill",
+          "https://www.cigaraficionado.com/ratings/24250/name/rocky-patel-vintage-1999-connecticut-torpedo-figurado",
+          "https://www.rockypatel.com/?p=2187"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -117376,17 +117675,30 @@
         "text": "Creamy , Earth , Toasty , Wood , Spice Available. Learn about Rocky Patel Vintage 1999 Connecticut Cigars. Check out reviews and get details on Vintage 1999 Connecticut"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Minis",
+      "Juniors (4×38)",
+      "Petit Corona (4½×44)",
+      "Perfecto (4×48)",
+      "Robusto (5×50)",
+      "Toro (6½×52)",
+      "Torpedo",
+      "Churchill (7×48)",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
-      "strength": "mild to medium",
-      "wrapper": "Ecuador Connecticut (1999 vintage)",
+      "binder": "Nicaragua",
+      "filler": "Dominican Republic, Nicaragua",
+      "strength": "mild-medium",
+      "wrapper": "USA Connecticut Shade (1999년산, 8년 숙성 홍보)",
       "country": "Honduras"
     },
-    "updated": "2026-12-18",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 88
+    }
   },
   "rocky-patel-vintage-90": {
     "id": "rocky-patel-vintage-90",
