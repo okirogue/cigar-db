@@ -2970,8 +2970,11 @@
     "name": "Gold Label",
     "notes": {
       "official": [
+        "oak",
+        "brown_sugar",
+        "pepper",
         "earth",
-        "caramel",
+        "cocoa",
         "coffee"
       ],
       "review": [
@@ -2986,6 +2989,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "oak",
+          "brown_sugar",
+          "pepper",
+          "earth",
+          "cocoa",
+          "coffee"
+        ],
+        "text": "Rocky Patel Gold Label — 박스프레스, 에콰도르 하바노 래퍼. CA Robusto 92(2024)·94(2026, 풀바디). Holt's: 초반 쓴맛 → 오크·흑설탕·페퍼로 균형. Sixty·15th Anniversary 계열의 묵직한 블렌드.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26427/name/rocky-patel-gold-label-robusto-toro",
+          "https://www.holts.com/clubhouse/node/1581"
+        ]
+      },
       {
         "source": "official:rockypatel",
         "vitola": "",
@@ -3018,17 +3039,24 @@
         "text": "Rocky Patel is known for having more blends and brands than just about anyone in the business, but 2024 was a bit of a different year for the famous tobacco tycoon. One regular production blend was introduced to the world of premium cigars, and that one blend was a darned good one: Rocky Patel Gold Label. Made at Rocky’s own Tabacalera Villa Cuba S.A. in Esteli, Nicaragua, Gold Label was built from the ground up to be luxurious and sophisticated, but at the same time reasonably priced for a cigar of its stature. Well, once again, Rocky hit the nail on the head! Double Connecticut binders (both Broadleaf and Shade) hug a blend of filler leaves from Jalapa and Esteli—Nicaragua’s most fertile growing regions. To finish things off, a dark, oily Habano wrapper from Ecuador is applied and the whole package is aggressively box-pressed. The result is a top-shelf gem that has earned numerous 90+ ratings in Cigar Aficionado and changed the way many people look at Rocky Patel cigars. Brown and gold chests house the beautifully pressed vitolas, and each cigar wears a brown and gold band and a full-length gold foil wrap. Opulent in appearance, the construction matches, as this precision-made beast of a cigar blasts out clouds of thick smoke on each and every puff, never shorting the palate of the complex flavor that was worked so hard for. Toasty, earthy notes are pronounced from the start, along with black pepper and coffee. The coffee note remains throughout the entire smoking experience, and the core of the flavor profile is a nutty, rich tobacco. Hints of cocoa and cinnamon linger in the background, and the finish is sweet and smooth. Medium-full-bodied and beautifully complex, Gold Label is most certainly a cigar made with the true connoisseur in mind. Made for the experienced, Rocky Patel Gold Label is a cigar that further rounds out the higher end of Rocky’s ever-growing portfolio. Layered flavor and medium-full-bodied richness makes it a stick that always satisfies and is always appropriate as a celebratory stick. Pair it with black coffee for a bold and invigorating experience or enjoy it alongside a glass of your favorite dark rum or port wine for a relaxing evening affair. Some have called it a more affordable version of Conviction , others have compared it to the ever-popular Decade . Whatever the case, we can guarantee that Rocky Patel Gold Label is a cigar that once you enjoy, you’ll never forget."
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [],
     "specs": {
-      "strength": "Medium"
+      "strength": "full",
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 94
+    }
   },
   "rocky-patel-grand-reserve": {
     "id": "rocky-patel-grand-reserve",
@@ -4413,10 +4441,16 @@
     "name": "White Label",
     "notes": {
       "official": [
-        "cedar",
         "cream",
-        "sweet",
-        "butter"
+        "nuts",
+        "leather",
+        "butter",
+        "citrus",
+        "white_pepper",
+        "hay",
+        "cedar",
+        "honey",
+        "almond"
       ],
       "review": [
         "cedar",
@@ -4435,6 +4469,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "nuts",
+          "leather",
+          "butter",
+          "citrus",
+          "white_pepper",
+          "hay",
+          "cedar",
+          "honey",
+          "almond"
+        ],
+        "text": "Rocky Patel White Label(2022, TaviCusa 니카) — RP 포트폴리오 최고가($19~21). 7년 숙성 미국산 커네티컷 셰이드 래퍼, 10년 숙성 온두라스·니카 필러. 마스터 블렌더 노트: 시더·마누카 꿀·화이트페퍼, 흙내음. 리테일: 크림·너트·가죽, 브라운 버터·화이트 케이크·시트러스·페퍼 / 가죽·코코아·스위트 크림. CA Churchill 89(2026): '짚·건초 → 카푸치노·허브·아몬드'; Robusto 87; Sixty: 차·우드 → 너티·토스티, 페퍼리·어시 피니시.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26761/name/rocky-patel-white-label-churchill",
+          "https://cigarcountry.com/product/rocky-patel-white-label-toro",
+          "https://www.cigarking.com/rocky-patel-white-label-1"
+        ]
+      },
       {
         "source": "official:rockypatel",
         "vitola": "",
@@ -4479,26 +4536,34 @@
         "text": "Rocky Patel is known for having one of the broadest portfolios in the business, ranging from wallet-friendly value cigars to industry-shaking connoisseur specialties. With the Rocky Patel White Label, we have what some are calling the finest cigar ever to bear the company’s unmistakable trademark. According to the company, “For over 10 years, Rocky tried to find the perfect name and brand to go along with this amazing composition of Nicaragua’s finest.” Nicaragua’s finest, indeed—not only referring to its country of origin, home to Tabacalera Villa Cuba S.A., but also to the expertly fermented binder and filler tobacco contained within. In addition, Rocky added Jamastran Valley leaves from Honduras to the recipe, along with just a touch of his “undisclosed” secret ingredient. A golden-brown Connecticut wrapper encompasses the whole package, and all the tobacco used in the construction of this luxurious treat has been aged for no less than a decade. Sounds amazing, right? Cedar chests bound in white leather and overlaid inside with rose gold house the precision-constructed vitolas, each one adorned with an ornate white band featuring rose gold accents. Rolled only by Rocky Patel’s finest, this flavor bomb offers a smooth and easy draw, producing immense clouds of thick white smoke with every puff. The journey begins with espresso and white pepper—both in generous measure. This soon settles into an array of creamy tobacco flavors with hints of cinnamon, cocoa nibs, and earthy undertones. A rich core of spicy raw tobacco lies at the center of it all, with a finish that is long, sweet, and beautifully pronounced. Medium-bodied and intricately complex, the White Label is undoubtedly the kind of cigar any connoisseur longs for. Made for the experienced, this aficionado’s gem is the embodiment of exactly what a top-shelf cigar should be. It performs beautifully every time, it is rich, complex, and unique, and its medium-bodied attributes never become overpowering or harsh. It pairs beautifully with scotch or bourbon and makes a fine celebratory cigar for life’s most special events. This high-end Connecticut beauty falls into a special group of connoisseur-level cigars including Diamond Crown and Padron Damaso , both similar in stature and overall flavor, so if you have fallen in love with either, this one is a definite must-try. Whether you are a devout fan of Rocky Patel cigars or just want something exquisite for a formal event, Rocky Patel White Label is a cigar that will doubtless make an unforgettable impression."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro",
+      "Churchill (7×48)",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "strength": "Medium",
+      "strength": "mild-medium",
       "vitolas": [
         "STRENGTH Medium SIZES Robusto 5x50",
         "Churchill 7x48",
         "Sixty 6x60"
       ],
-      "wrapper": "USA Connecticut Shade (aged)",
-      "binder": "Nicaragua",
-      "filler": "Honduras, Nicaragua",
+      "wrapper": "USA Connecticut Shade (2회 발효, 7년 숙성)",
+      "binder": "Nicaragua (Estelí)",
+      "filler": "Honduras (Jamastrán), Nicaragua + 비공개 (10년 숙성)",
       "country": "Nicaragua"
     },
-    "updated": "2026-12-18",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 89
+    }
   },
   "rocky-patel-winter-collection": {
     "id": "rocky-patel-winter-collection",
@@ -9192,13 +9257,39 @@
     "name": "Flor de las Antillas",
     "notes": {
       "official": [
+        "cedar",
         "spice",
+        "pepper",
+        "coffee",
         "cocoa",
-        "cream"
+        "earth",
+        "sweet",
+        "nuts"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "spice",
+          "pepper",
+          "coffee",
+          "cocoa",
+          "earth",
+          "sweet",
+          "nuts"
+        ],
+        "text": "My Father Flor de las Antillas(2012, 가르시아 가족 My Father Cigars S.A. 에스텔리) — 니카 퓨로, 나만히 Las Marías 농장 로사도 선그로운 래퍼 + 더블 바인더, 박스프레스. Toro CA 96 **2012 Cigar of the Year**(당시 $6.90). 미디엄-풀. 선그로운 래퍼가 스파이스·힘을 줌. 10th Anniversary 노트: 시더·다크커피·페퍼, 코코아·흙·넛맥·마지팬 단맛. 2016 Maduro 버전(에콰도르 하바노 오스쿠로) 별도.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16207/name/flor-de-las-antillas-toro",
+          "https://www.cigaraficionado.com/brand/flor-de-las-antillas",
+          "https://halfwheel.com/review-father-flor-de-las-antillas-toro/26398/"
+        ]
+      },
       {
         "source": "official:myfather",
         "vitola": "",
@@ -9219,20 +9310,30 @@
         "text": "Smooth , Creamy , Spice , Cocoa Available. Learn about My Father Flor de Las Antillas Cigars. Check out reviews and get details on Flor de Las Antillas"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (6×52)",
+      "Toro Gordo (6½×56)",
+      "Belicoso (5½×52)",
+      "Petit Robusto"
+    ],
     "specs": {
-      "wrapper": "Sun Grown",
-      "binder": "Nicaragua",
-      "strength": "Full-Bodied",
+      "wrapper": "Nicaragua Rosado Sun Grown (Las Marías 농장, 쿠바 시드 Corojo)",
+      "binder": "Nicaragua (double binder)",
+      "strength": "medium-full",
       "vitolas": [
         "NUMBER 1. Robusto 5x50",
         "Petaca 3 Tubos - Toros 6x50"
       ],
-      "filler": "Nicaraguan"
+      "filler": "Nicaragua (Estelí)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 96
+    }
   },
   "my-father-fonseca-mexico-edition": {
     "id": "my-father-fonseca-mexico-edition",
@@ -10001,11 +10102,14 @@
     "name": "Le Bijou 1922",
     "notes": {
       "official": [
-        "cocoa",
+        "dark_chocolate",
         "dried_fruit",
         "leather",
-        "sweet",
-        "mineral"
+        "caramel",
+        "pepper",
+        "earth",
+        "cocoa",
+        "spice"
       ],
       "review": [
         "dark_chocolate",
@@ -10015,6 +10119,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "dried_fruit",
+          "leather",
+          "caramel",
+          "pepper",
+          "earth",
+          "cocoa",
+          "spice"
+        ],
+        "text": "My Father Le Bijou 1922 — 페핀 가르시아가 1922년생 아버지에게 바친 라인(2009). 오리지널 My Father(에콰도르 래퍼)와 달리 니카 퓨로, 쿠바 시드 오스쿠로 래퍼로 더 어둡고 강함. Torpedo Box Pressed CA 97 **2015 Cigar of the Year** — '힘과 섬세함의 이상적 조합'; Churchill 94(2022 #7): '다크초콜릿 코팅 건포도' 인상. 리테일: Raisinets·가죽·카라멜 프레첼. 풀바디.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigars/my-father-le-bijou-1922-torpedo-box-pressed-2015",
+          "https://www.cigaraficionado.com/ratings/24437/name/my-father-le-bijou-1922-churchill-churchill",
+          "https://www.cigarsdirect.com/collections/my-father-cigars-le-bijou-1922"
+        ]
+      },
       {
         "source": "official:myfather",
         "vitola": "",
@@ -10054,20 +10179,29 @@
         "text": "Steeped in a traditional tobacco family of fathers and sons, the My Father Le Bijou 1922 is a tribute by Don Pepin to his own father. Le Bijou means \"the jewel\" in French, and 1922 is the year Don Pepin's father was born. The My Father Le Bijou 1922 blend is a Nicaraguan puro that makes use of the delicious Habano Oscuro leaf for its wrapper. The Torpedo (Box Press) was named the #1 Cigar of the Year for 2015 by Cigar Aficionado magazine. The flavors most prevalent after lighting continued to be that of bitter dark chocolate, tobacco, and some baking spices , but the Pepin blast of pepper still never really showed. Sure, there was a bit of pepper here and there, but not what we're used to. Trust me, the cigar is still good. It's just shocking to not have a pepper blast. The My Father Le Bijou 1922, is a beautiful cigar that comes in one of the prettiest boxes I've ever seen, making it a great gift for your father, your son, or even the father of your children. Though on second thoughts, you might just want to keep them all for yourself. This cigar is well deserving of the #1 spot."
       }
     ],
-    "verified": false,
+    "verified": true,
     "ratings": {
       "dojo": {
         "score": 98,
         "url": "https://cigardojo.com/2012/07/my-father-lil-bijou-grand-robusto/"
-      }
+      },
+      "ca": 97
     },
-    "vitolas": [],
-    "updated": "2026-10-17",
+    "vitolas": [
+      "Petit Robusto",
+      "Robusto (5¼×50)",
+      "Grand Robusto (5.6×55)",
+      "Toro (6×52)",
+      "Torpedo Box Pressed (6⅛×52)",
+      "Churchill (7×50)"
+    ],
+    "updated": "2026-12-29",
     "specs": {
-      "wrapper": "Habano Oscuro-Oscuro",
+      "wrapper": "Nicaragua Habano Oscuro (쿠바 시드, 'oscuro-oscuro')",
       "binder": "Nicaragua",
-      "strength": "Full-Bodied",
-      "filler": "Nicaraguan"
+      "strength": "full",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
     "aliases": [
       "my father le bijou 1922"
@@ -11466,19 +11600,43 @@
     "name": "American Sun Grown",
     "notes": {
       "official": [
+        "leather",
+        "earth",
+        "caramel",
         "nuts",
-        "coffee",
-        "toast",
-        "spice",
-        "oak",
-        "espresso",
-        "cocoa",
+        "cedar",
         "sweet",
-        "woody"
+        "pepper",
+        "dried_fruit",
+        "spice",
+        "coffee"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "caramel",
+          "nuts",
+          "cedar",
+          "sweet",
+          "pepper",
+          "dried_fruit",
+          "spice",
+          "coffee"
+        ],
+        "text": "Alec Bradley American Sun Grown — American Classic(온두라스 커네티컷)의 진한 형제, 니카 퓨로. 할라파 하바노 선그로운 래퍼. 공식: 미디엄, 달콤함. CA Churchill 91: '가죽·흙 기반에 토피 단맛, 캐슈 피니시'; Corona: 달콤한 시더·사과·카라멜에 숯내; Churchill 89: 감초·콜라·흙·블랙페퍼; 2021 Churchill: 건포도·말린 자두·시리얼. 리테일: 블랙페퍼·시더·너트·은은한 단맛.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/20330/name/alec-bradley-american-sun-grown-blend-churchill-churchill",
+          "https://alecbradley.com/cigars/american-sun-grown",
+          "https://www.pipesandcigars.com/product/alec-bradley-american-sun-grown/ABE-PM.html"
+        ]
+      },
       {
         "source": "official:alecbradley",
         "vitola": "",
@@ -11511,26 +11669,37 @@
         "text": "Alec Bradley American Sungrown is the newest member of the American Classic line of cigars. Blended to be fuller and more bold, this Nicaraguan puro is made up of the same all-Nicaraguan filler and binder blend as the original American Classic, combined with a robust Nicaraguan Sun-Grown Habano wrapper leaf. This makes for one serious cigar, and a definite hit among serious aficionados."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Corona (5½×42)",
+      "Toro (6×50)",
+      "Torpedo (6⅛×52)",
+      "Churchill (7×48)",
+      "Gordo (6×60)"
+    ],
     "specs": {
-      "wrapper": "Nicaraguan",
-      "binder": "Nicaraguan",
-      "strength": "Medium",
+      "wrapper": "Nicaragua Habano Sun Grown (Jalapa)",
+      "binder": "Nicaragua (Estelí)",
+      "strength": "medium-full",
       "vitolas": [
         "American Sun Grown Robusto 5x50",
         "X 42 Toro 6x50",
         "Gordo 6x60",
         "X 52 Churchill 7x48"
       ],
-      "filler": "Nicaraguan"
+      "filler": "Nicaragua (Estelí·Condega)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 91
+    }
   },
   "alec-bradley-black-market": {
     "id": "alec-bradley-black-market",
@@ -13764,19 +13933,41 @@
     "name": "Project 40 Maduro",
     "notes": {
       "official": [
-        "earth",
-        "mineral",
-        "toast",
         "dark_chocolate",
-        "cocoa",
+        "nuts",
+        "leather",
+        "earth",
+        "espresso",
+        "pepper",
         "coffee",
-        "cherry",
-        "caramel",
-        "leather"
+        "sweet",
+        "cedar"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "dark_chocolate",
+          "nuts",
+          "leather",
+          "earth",
+          "espresso",
+          "pepper",
+          "coffee",
+          "sweet",
+          "cedar"
+        ],
+        "text": "Alec Bradley Project 40 Maduro(2020, J. Fuego 공장) — 밸류 라인 Project 40(CA 93)의 마두로판. 산안드레스 래퍼 + 브라질 하바노 바인더 + 니카 필러. 공식: 미디엄-풀, 커피·흙. CA 05.50 90: '브라우니 같은 다크초콜릿·호두, 가죽·코코넛·흙, 블랙 리코리스 피니시'; 06.52: 시리얼·생아몬드·우드; 06.60 89: 짭짤·어시·미네랄·시더. 리테일: 다크초콜릿·에스프레소·블랙페퍼·단맛.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23099/name/alec-bradley-project-40-maduro-05-50-robusto",
+          "https://www.alecbradley.com/cigars/project-40-maduro",
+          "https://blindmanspuff.com/?p=47713"
+        ]
+      },
       {
         "source": "official:alecbradley",
         "vitola": "",
@@ -13808,24 +13999,33 @@
         "text": "Since the stated main goal of the Alec Bradley Project 40 Maduro cigar is to increase the smoker's happiness, we're here to get you into the right frame of mind from the very start. Brand owner Alan Rubin has been perfecting the art of creating great stogies for decades, but in launching this Mexican San Andres-wrapped beauty as part of his new Experimental Series alongside the original Project 40, he's seeking to maximize the smoking experience of his fans old and new. How else to explain the amount of flavor and quality found in the Nicaraguan filler and Brazilian Habano binder barely contained beneath the surface of a cigar that should be selling for at least twice the price? See, you're probably feeling giddy already."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "05.50 (5×50)",
+      "06.52 (6×52)",
+      "06.60 (6×60)",
+      "07.70 (7×70)"
+    ],
     "specs": {
-      "binder": "Brazilian Habano",
-      "strength": "Medium to Full",
+      "binder": "Brazil Habano",
+      "strength": "medium-full",
       "vitolas": [
         "Bradley Project 40 Maduro 05.50 5x50",
         "X 52 06.60 6x60"
       ],
-      "wrapper": "Mexican San Andrean",
-      "filler": "Nicaraguan"
+      "wrapper": "Mexican San Andrés Maduro",
+      "filler": "Nicaragua (Oliva 농장 숙성 필러)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 90
+    }
   },
   "alec-bradley-safe-keepings": {
     "id": "alec-bradley-safe-keepings",
@@ -14240,18 +14440,65 @@
     "brand": "AJ Fernandez",
     "name": "Bellas Artes Maduro",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "pepper",
+        "cocoa",
+        "vanilla",
+        "spice",
+        "cinnamon",
+        "citrus",
+        "cream"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "pepper",
+          "cocoa",
+          "vanilla",
+          "spice",
+          "cinnamon",
+          "citrus",
+          "cream"
+        ],
+        "text": "Bellas Artes Maduro(2018) — 아바나 국립미술관에서 영감받은 Bellas Artes(로히타 하이브리드 래퍼)의 마두로 버전. 브라질 마타피나 래퍼 + 산안드레스 바인더 + 에스텔리 필러. 풀바디. CA Robusto 90: '우드·블랙페퍼에 초콜릿·바닐라 단맛'; Lancero 87. Cigar Journal 2019 Top25. halfwheel: 태국/쓰촨 요리 같은 자극적 스파이스. 리테일: 시나몬·오렌지제스트·페퍼·크림.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/bellas-artes-maduro-robusto/280897/",
+          "https://www.cigaraficionado.com/ratings/20878/name/bellas-artes-maduro-robusto",
+          "https://www.cigarjournal.com/?p=32813"
+        ]
+      }
+    ],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×52)",
+      "Short Churchill (6×48 박스프레스)",
+      "Toro (6×54)",
+      "Gordo (6½×58)",
+      "Lancero (7×40)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "specs": {
+      "wrapper": "Brazil Mata Fina",
+      "binder": "Mexican San Andrés",
+      "filler": "Nicaragua (Estelí, AJ 농장)",
+      "country": "Nicaragua",
+      "strength": "full"
+    },
+    "ratings": {
+      "ca": 90
+    }
   },
   "aj-fernandez-dias-de-gloria": {
     "id": "aj-fernandez-dias-de-gloria",
@@ -14632,23 +14879,67 @@
     "brand": "AJ Fernandez",
     "name": "New World Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "spice",
+        "cedar",
+        "vanilla",
+        "sweet",
+        "oak",
+        "tobacco"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "vitolas": [],
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "spice",
+          "cedar",
+          "vanilla",
+          "sweet",
+          "oak",
+          "tobacco"
+        ],
+        "text": "AJ Fernandez New World Connecticut(2015) — 오리지널 New World(니카 오스쿠로)의 순한 버전. 미국산 커네티컷 셰이드 래퍼 + 산안드레스 바인더 + 브라질·니카 필러. 마일드-미디엄. 리테일: 크림·따뜻한 스파이스·시더·스위트 토바코. CA Corona Gorda 89, Churchill 88('시더리·허브, 바닐라'), Toro 85('시리얼·바닐라 단맛 → 오키'). Cigar Journal 92(2021 #5), Cigar Snob 91.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/new-world-connecticut-toro/87336",
+          "https://oxfordcigarcompany.com/new-world-connecticut-by-aj-fernandez",
+          "https://www.cigaraficionado.com/ratings/22973/name/new-world-connecticut-churchill"
+        ]
+      }
+    ],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Corona Gorda (5½×46)",
+      "Toro (6×52)",
+      "Belicoso (6×54)",
+      "Churchill (7×50)",
+      "Gordo"
+    ],
     "specs": {
       "vitolas": [
         "Brazil Vitolas Robusto 5x50"
-      ]
+      ],
+      "wrapper": "USA Connecticut Shade",
+      "binder": "Mexican San Andrés",
+      "filler": "Brazil, Nicaragua",
+      "country": "Nicaragua",
+      "strength": "mild-medium"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 89
+    }
   },
   "aj-fernandez-new-world-decenio": {
     "id": "aj-fernandez-new-world-decenio",
@@ -28578,20 +28869,49 @@
     "name": "Quattro Nicaragua",
     "notes": {
       "official": [
+        "caramel",
+        "woody",
+        "almond",
+        "cocoa",
         "white_pepper",
-        "pepper",
         "nuts",
         "spice",
         "earth",
         "espresso",
-        "tobacco",
-        "sweet"
+        "oak",
+        "toast",
+        "mineral"
       ],
       "review": [
         "dried_fruit"
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "caramel",
+          "woody",
+          "almond",
+          "cocoa",
+          "white_pepper",
+          "nuts",
+          "spice",
+          "earth",
+          "espresso",
+          "oak",
+          "toast",
+          "mineral"
+        ],
+        "text": "Aging Room Quattro Nicaragua(Rafael Nodal × AJ Fernandez, 2018) — 니카 퓨로, 수마트라 시드 래퍼, 박스프레스. Maestro CA 96 **2019 Cigar of the Year**: '카라멜·우드·토스트 아몬드의 복합적 층, 리치한 초콜릿 피니시'; Vibrato: 오키·토스티에 코코아·미네랄·카라멜; Espressivo 92; Concerto 93(2021 Top25, 스타아니스 피니시), Concerto Impromptu 2025 #14. 리테일: 화이트페퍼·너트·스파이스·흙·에스프레소. 오리지널 Quattro(도미니카·인도네시아 수마트라 래퍼)와 별개 블렌드.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/aging-room-quattro-nicaragua-maestro-2019",
+          "https://www.cigaraficionado.com/ratings/21073/name/aging-room-quattro-nicaragua-maestro-figurado",
+          "https://www.cigarworld.com/cigars/aging-room/quattro-nicaragua/"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -28635,19 +28955,24 @@
         "text": "Cigar Aficionado 2019 #1 Cigar of the Year was the Aging Room Quattro Nicaragua Maestro ! Aging Room Quattro Nicaragua cigars are a collaboration between Boutique Blends and master blender AJ Fernandez. Boutique Blends' Quattro line is their most successful project to date. With the addition of Quattro Nicaragua, it's quickly lining up to be one of the finest offerings in the Aging Room stable. This superlative Nicaraguan puro is manufactured in Nicaragua at AJ's factory, Tabacalera Fernandez."
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-17",
+    "verified": true,
+    "vitolas": [
+      "Maestro (6×52 박스프레스 토르페도)",
+      "Espressivo (5×50)",
+      "Vibrato (6×54 Toro)",
+      "Concerto (7×50 Churchill)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "full",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (Estelí)",
+      "strength": "medium-full",
       "country": "Nicaragua",
-      "wrapper": "Nicaraguan Sumatra",
+      "wrapper": "Nicaragua (Sumatra seed)",
       "vitolas": [
         "Espressivo 5x50",
         "Concerto 7x50",
@@ -28656,6 +28981,9 @@
         "Figurado 6 1/2x52",
         "Grande 6x60"
       ]
+    },
+    "ratings": {
+      "ca": 96
     }
   },
   "aging-room-quattro-nicaragua-concerto": {
@@ -32203,12 +32531,46 @@
     "brand": "West Tampa Tobacco Co.",
     "name": "Circle of Life",
     "notes": {
-      "official": [],
+      "official": [
+        "vanilla",
+        "spice",
+        "cedar",
+        "nuts",
+        "coffee",
+        "cocoa",
+        "dried_fruit",
+        "leather",
+        "earth",
+        "sweet"
+      ],
       "review": [
         "sweet"
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "vanilla",
+          "spice",
+          "cedar",
+          "nuts",
+          "coffee",
+          "cocoa",
+          "dried_fruit",
+          "leather",
+          "earth",
+          "sweet"
+        ],
+        "text": "West Tampa Tobacco Co. Circle of Life(2025.1) — 릭 로드리게스가 스승 Ernesto Perez-Carrillo와 공동 블렌드, Casa Carrillo(도미니카) 제조. 에콰도르 하바노 오스쿠로 래퍼 + 에콰도르 수마트라 바인더 + 니카 3지역·도미니카 코로호 99 필러. 리테일 노트: 바닐라·베이킹 스파이스·시더·캐슈·로스티드 커피 / 시더·다크프루트·가죽에 스파이스·은은한 단맛 / 마두로풍 커피빈·비터스위트 코코아·다크 소일. CA Gigante 89, Cigar Insider Robusto 88·Toro 86.",
+        "confidence": "high",
+        "urls": [
+          "https://klarocigars.com/products/west-tampa-tobacco-company-circle-of-life",
+          "https://www.bestcigarprices.com/cigar-directory/west-tampa-tobacco-company-circle-of-life-cigars/west-tampa-tobacco-company-circle-of-life-robusto-252556/",
+          "https://www.cigaraficionado.com/ratings/25964/name/west-tampa-circle-of-life-gigante-grande"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -32218,12 +32580,26 @@
         "text": " At InterTabac, Rick Rodriguez from West Tampa Tobacco introduced his new cigar, Circle of Life. Circle of Life is a story of everyone’s life. The cigar is a medium-strength cigar with a dark wrapper that has been aged for 18 months. An ideal cigar for after dinner. Now available in Robusto (5&#215;52), Toro (6&#215;54), and Gigante (6&#215;60) formats, priced between €18 and €20. Produced at Casa Carrillo in Santiago, Dominican Republic, the cigar is intended to represent the tradition, present, and future of West Tampa. Another new release is the Devil Crab cigar. The cigar is available as a Figurado (4.5&#215;60) and is manufactured by Garmendia Cigar Company in Estelí. West Tampa produces this cigar as a tribute to Tampa&#8217;s great cigar history and as a token of appreciation to all those who made this development in Tampa possible. The cigar, which can be enjoyed at any time of day, combines sweetness and delicate spiciness with up to an hour of smoking pleasure. From January 2026, the Figurado will be available at a price of €18 and, in addition to the 20-piece box, also in a 50-piece box. "
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-06",
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×52)",
+      "Toro (6×54)",
+      "Gigante (6×60)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano Oscuro",
+      "binder": "Ecuador Sumatra",
+      "filler": "Nicaragua (Jalapa·Condega·Estelí), Dominican Corojo 99",
+      "country": "Dominican Republic",
+      "strength": "medium-full"
+    },
+    "ratings": {
+      "ca": 89
     }
   },
   "west-tampa-tobacco-co-devil-crab": {
@@ -34391,15 +34767,71 @@
     "brand": "AJ Fernandez",
     "name": "San Lotano Requiem Habano",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "coffee",
+        "nuts",
+        "cherry",
+        "earth",
+        "leather",
+        "vanilla",
+        "caramel",
+        "pepper",
+        "spice",
+        "dark_chocolate",
+        "espresso"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "coffee",
+          "nuts",
+          "cherry",
+          "earth",
+          "leather",
+          "vanilla",
+          "caramel",
+          "pepper",
+          "spice",
+          "dark_chocolate",
+          "espresso"
+        ],
+        "text": "San Lotano Requiem Habano — AJ의 첫 브랜드 San Lotano(할아버지 블렌드 복원)의 풀바디판. 브라질산 하바노 래퍼(AJ와 1개 제조사만 사용) + 니카 바인더 + 니카·온두라스 필러. CA Robusto 92, Churchill 91: '우디 중심, 커피빈·너트, 블랙체리 피니시'; Gran Toro 89. 리테일: 흙·가죽·너트, 바닐라·카라멜·페퍼 / 다크초콜릿·에스프레소·가죽·스파이스·말린 과일. 쿠반스러운 프로필. Hilands 기준 단종.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23738/name/san-lotano-requiem-habano-churchill-churchill",
+          "https://cigarking.com/aj-fernandez-san-lotano-requiem-habano-1",
+          "https://www.hilandscigars.com/shop/discontinued/a-j-fernandez-san-lotano-requiem-habano-discontinued/"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Brazil Habano (희귀, 쿠바 시드)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua, Honduras (일부 자료: + Dominican Republic)",
+      "country": "Nicaragua",
+      "strength": "full"
+    },
+    "vitolas": [
+      "Robusto (5×54)",
+      "Toro (6×54)",
+      "Torpedo (6½×54)",
+      "Churchill (7×54)",
+      "Gran Toro (6×60)"
+    ],
+    "ratings": {
+      "ca": 92
     }
   },
   "aj-fernandez-san-lotano-requiem-maduro": {
@@ -34872,7 +35304,17 @@
     "brand": "All Saints",
     "name": "Dedicacion",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "earth",
+        "espresso",
+        "cinnamon",
+        "spice",
+        "cocoa",
+        "sweet",
+        "pepper",
+        "dried_fruit"
+      ],
       "review": [
         "leather",
         "spice",
@@ -34894,6 +35336,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "earth",
+          "espresso",
+          "cinnamon",
+          "spice",
+          "cocoa",
+          "sweet",
+          "pepper",
+          "dried_fruit"
+        ],
+        "text": "All Saints Dedicación(2020) — 전 CAO 영업부사장 Micky Pegg 브랜드, Rocky Patel TAVICUSA 제조. 첫 정규 라인, 산안드레스 래퍼 + 니카 듀얼 바인더·필러. 2021 Habano 래퍼 버전(에콰도르 하바노, 미디엄+) 추가. 리뷰 노트: 시더·흙·에스프레소·시나몬·스파이시 / 초콜릿·우드·건초 / 흙·레몬필·시더·시나몬·꽃, 블랙페퍼·건포도 단맛. Stogie Press Berkey 93, Habano Mitre 89.",
+        "confidence": "high",
+        "urls": [
+          "https://stogiepress.com/cigar-review-all-saints-cigars-dedicacion-berkey-rated-93/",
+          "https://cigar-coop.com/2021/07/cigar-news-all-saints-dedicacion-to-offer-habano-wrapper-option.html",
+          "https://www.famous-smoke.com/brand-all-saints-dedicacion-habano"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -34921,21 +35385,29 @@
         "title": "All Saints Dedicación Habano Berkey"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
       "country": "Nicaragua",
-      "wrapper": "Ecuador (Habano Oscuro)",
-      "binder": "Nicaragua",
+      "wrapper": "Mexican San Andrés Maduro (Habano 버전: Ecuador Habano Oscuro)",
+      "binder": "Nicaragua (dual)",
       "filler": "Nicaragua",
       "length": "5 1/2 Inches",
       "ring": "50",
-      "strength_felt": "medium"
-    }
+      "strength_felt": "medium",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Berkey (5½×50)",
+      "Mitre (5×54)",
+      "Commandant (6½×52)",
+      "Huge (6×60)",
+      "Coach (7×48)"
+    ]
   },
   "all-saints-dedicacion-habano": {
     "id": "all-saints-dedicacion-habano",
@@ -71365,20 +71837,52 @@
     "brand": "Rocky Patel",
     "name": "Black Label",
     "notes": {
-      "official": [],
+      "official": [
+        "sweet",
+        "dried_fruit",
+        "cocoa",
+        "earth",
+        "pepper"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-12-18",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "sweet",
+          "dried_fruit",
+          "cocoa",
+          "earth",
+          "pepper"
+        ],
+        "text": "Rocky Patel Black Label — 온두라스 제조 번들 밸류 라인(20개 $65), 풀바디. 어둡고 오일리한 마두로 래퍼 + 니카 바인더·필러. 리테일: 달콤한 프로필에 과일 노트. 블렌드 상세 비공개.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/rocky-patel-black-label",
+          "https://www.holts.com/cigars/bundle-heaven/rocky-patel-black-label-1.html"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "wrapper": "Maduro (비공개)",
-      "country": "Honduras"
-    }
+      "wrapper": "Maduro (dark, oily; 산지 비공개)",
+      "country": "Honduras",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "full"
+    },
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro",
+      "Torpedo"
+    ]
   },
   "rocky-patel-black-swan": {
     "id": "rocky-patel-black-swan",
@@ -87614,7 +88118,19 @@
     "brand": "Bolívar",
     "name": "Royal Coronas",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "coffee",
+        "cocoa",
+        "spice",
+        "pepper",
+        "nuts",
+        "almond",
+        "dried_fruit",
+        "cinnamon",
+        "citrus"
+      ],
       "review": [
         "cedar",
         "cocoa",
@@ -87633,6 +88149,30 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "coffee",
+          "cocoa",
+          "spice",
+          "pepper",
+          "nuts",
+          "almond",
+          "dried_fruit",
+          "cinnamon",
+          "citrus"
+        ],
+        "text": "Bolívar Royal Coronas — 4⅞×50 로부스토, 볼리바르 대표작이자 쿠반 로부스토 중 가장 강한 축. 1994 창간호 CA 93: '파워풀·스파이시, 가죽·시나몬·넛맥·초콜릿, 너티 피니시'; 2013 Top25 #21: '가죽·흙에 점점 강해지는 초콜릿·스파이시 리코리스'; 92: '토스티·페퍼리, 가죽·자두, 아몬드 피니시' / '커피빈·스파이시·흙·아몬드' / '넛맥·히코리·오크·시트러스·트로피컬 프루트, 카푸치노 피니시'(튜보); 2024: 오렌지필·스위트티 → 흙·헤이즐넛·카라멜.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16985/name/bolivar-royal-corona",
+          "https://www.cigaraficionado.com/ratings/1027/name/bolivar-royal-corona-robusto",
+          "https://www.cigaraficionado.com/ratings/23466/name/bolivar-royal-corona-tubo"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -87687,8 +88227,8 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-11-19",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87697,18 +88237,26 @@
     "specs": {
       "length_in": "4.9",
       "ring_gauge": "50",
-      "strength": "medium to full",
+      "strength": "full",
       "factory_vitola": "Robustos",
       "strength_felt": "medium-full",
-      "country": "Cuba"
+      "country": "Cuba",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "4⅞″ × 50 (Robusto)"
+    ],
     "aliases": [
       "Bolivar",
       "Bolivar Royal Coronas",
       "Royal Corona",
       "볼리바르 로열 코로나"
-    ]
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "bolivar-libertador-lcdh": {
     "id": "bolivar-libertador-lcdh",
@@ -89114,7 +89662,17 @@
     "brand": "Quai d'Orsay",
     "name": "No.54",
     "notes": {
-      "official": [],
+      "official": [
+        "floral",
+        "coffee",
+        "earth",
+        "caramel",
+        "oak",
+        "dried_fruit",
+        "nuts",
+        "brown_sugar",
+        "mineral"
+      ],
       "review": [
         "cedar",
         "vanilla",
@@ -89126,6 +89684,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "floral",
+          "coffee",
+          "earth",
+          "caramel",
+          "oak",
+          "dried_fruit",
+          "nuts",
+          "brown_sugar",
+          "mineral"
+        ],
+        "text": "Quai d'Orsay No.54(2017 리뉴얼, 프랑스 시장용 브랜드 1973~) — 5⅜×54 쇼트 로부스토, 리뉴얼 후 예전 밝은 래퍼 대신 어둡고 오일리한 래퍼. CA 92(2020): '꽃향으로 시작 → 커피·흙·카라멜 단맛 층, 꽃향이 오크·과일 피니시까지'; 89(2025): '피넛·연필심·코코넛·흑설탕, 솔티드 카라멜 피니시'; 86(2022): 멘톨·허브 기운 있던 박스. 미디엄.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22037/name/quai-d-orsay-no-54-odd",
+          "https://www.cigaraficionado.com/ratings/26215/name/quai-d-orsay-no-54-miscellaneous",
+          "https://www.cigaraficionado.com/article/a-night-for-cubas-quai-dorsay-19258"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89156,8 +89736,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89166,11 +89746,20 @@
     "specs": {
       "length_in": "5.3",
       "ring_gauge": "54",
-      "strength": "Light",
+      "strength": "medium",
       "factory_vitola": "Edmundo Grueso",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "5⅜″ × 54 (Edmundo Grueso / 쇼트 로부스토)"
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "quai-d-orsay-no-52": {
     "id": "quai-d-orsay-no-52",
@@ -118697,10 +119286,38 @@
     "brand": "Alfonso",
     "name": "Gran Selección",
     "notes": {
-      "official": [],
+      "official": [
+        "tobacco",
+        "cocoa",
+        "oak",
+        "white_pepper",
+        "floral",
+        "dark_chocolate",
+        "woody"
+      ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "tobacco",
+          "cocoa",
+          "oak",
+          "white_pepper",
+          "floral",
+          "dark_chocolate",
+          "woody"
+        ],
+        "text": "Alfonso Gran Selección(2023, Selected Tobacco/Nelson Alfonso, Tabacos de Costa Rica) — halfwheel 2022 #1 Alfonso Extra Añejo의 '더 어두운' 속편. 에콰도르 하바노 래퍼 + 페루 바인더 + 도미니카·니카 필러, 스패니시 시더·프렌치 오크 방에서 총 5년 숙성, 사이즈당 연 200박스 한정. 노트: 내추럴 토바코·초콜릿·숙성 우드·화이트페퍼, 꽃향 저류; 다크초콜릿·오크. 개당 $42~50.",
+        "confidence": "high",
+        "urls": [
+          "https://cigar-coop.com/2023/05/cigar-news-selected-tobacco-to-launch-alfonso-gran-seleccion-at-pca-2023.html",
+          "https://oxfordcigarcompany.com/alfonso-gran-seleccion",
+          "https://luxurycigarclub.com/products/alfonso-gran-seleccion"
+        ]
+      },
       {
         "source": "review:cigaraficionado",
         "vitola": "Exclusivos 6 x 54",
@@ -118716,19 +119333,20 @@
     ],
     "verified": true,
     "vitolas": [
-      "Estelares 5 1/2 x 54",
-      "Exclusivos 6 x 54",
-      "Enormes 6 1/2 x 60",
-      "Preciosos 7 1/2 x 40",
-      "Grandiosos 8 x 50"
+      "Estelares (5½×54)",
+      "Exclusivos (6×54 Torpedo)",
+      "Enormes (6½×60)",
+      "Preciosos (7½×40 Lancero)",
+      "Grandiosos (8×50)"
     ],
     "specs": {
-      "wrapper": "Ecuadorian Habano",
-      "binder": "Peruvian",
-      "filler": "Dominican, Nicaraguan",
-      "strength": "medium to full"
+      "wrapper": "Ecuador Habano (2년 숙성)",
+      "binder": "Peru (3년 숙성)",
+      "filler": "Dominican Republic (volado·seco), Nicaragua (ligero)",
+      "strength": "medium-full",
+      "country": "Costa Rica"
     },
-    "updated": "2026-10-14",
+    "updated": "2026-12-29",
     "aliases": [
       "Alfonso Gran Seleccion",
       "Gran Seleccion Exclusivos",
@@ -122703,9 +123321,11 @@
     "name": "Perique Maduro",
     "notes": {
       "official": [
-        "pepper",
+        "oak",
+        "spice",
         "sweet",
-        "spice"
+        "earth",
+        "cocoa"
       ],
       "review": [
         "woody",
@@ -122718,6 +123338,22 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "oak",
+          "spice",
+          "sweet",
+          "earth",
+          "cocoa"
+        ],
+        "text": "1881 Perique(필리핀 Tabacalera Incorporada) — 루이지애나 세인트제임스 패리시 페리크 잎(위스키 오크 캐스크 발효)을 섞은 희귀 블렌드, 15년 빈티지 필러. Corona·Robusto·Toro·Torpedo·Torpedito. Maduro는 래퍼 변형. 상세 노트는 공식 자료 없음 — 페리크 특유의 스파이시·과일·오크 뉘앙스 예상(미검증).",
+        "confidence": "low",
+        "urls": [
+          "https://tabacalera.com.ph/collections/1881-perique"
+        ]
+      },
       {
         "source": "official:tabacalera",
         "vitola": "Robusto",
@@ -122749,7 +123385,7 @@
         "urls": []
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
       "Torpedito",
       "Corona",
@@ -122759,12 +123395,12 @@
     ],
     "specs": {
       "wrapper": "Maduro",
-      "binder": "Philippines",
-      "filler": "Philippines (Isabela, aged) + Louisiana Perique",
+      "binder": "비공개",
+      "filler": "15년 빈티지 필러 + Louisiana St. James Parish Perique (오크 위스키 캐스크 발효)",
       "country": "Philippines",
-      "strength": "Full"
+      "strength": "medium"
     },
-    "updated": "2026-12-05",
+    "updated": "2026-12-29",
     "aliases": [
       "Tabacalera 1881 Perique Maduro",
       "1881 Perique",
