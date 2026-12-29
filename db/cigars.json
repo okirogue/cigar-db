@@ -33049,7 +33049,16 @@
     "brand": "Viva La Vida",
     "name": "Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "white_pepper",
+        "bread",
+        "butter",
+        "honey",
+        "cream",
+        "cedar",
+        "nuts",
+        "sweet"
+      ],
       "review": [
         "cream",
         "sweet",
@@ -33064,6 +33073,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "white_pepper",
+          "bread",
+          "butter",
+          "honey",
+          "cream",
+          "cedar",
+          "nuts",
+          "sweet"
+        ],
+        "text": "Viva La Vida Connecticut(2025.4) — 뉴욕 시가 라운지 출신 Fakih 형제의 Artesano del Tobacco(AJ Fernandez 제조) 최초의 커네티컷, 풀바디 원조 Viva La Vida(94점, 2020 Top25)의 순한 버전. 할리퀸 밴드. CA Robusto 89(2025), 2026 재평가; Cigar Dojo **2025 #20**; Stogie Press 96: 화이트페퍼로 시작; Klaro: '비스킷 반죽·버터·꿀, 크리미한 레트로헤일 — 생각보다 센 트릭스터'.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26166/name/viva-la-vida-connecticut-robusto",
+          "https://www.cigaraficionado.com/article/a-milder-viva-la-vida",
+          "https://klarocigars.com/blogs/expert-reviews/artesano-del-tobacco-viva-la-vida-connecticut-review"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -33090,12 +33120,26 @@
         "text": "Viva La Vida by Artesano Del Tobacco has taken off since its debut, and the rave reviews never seem to stop coming. It’s no surprise, therefore, that AJ Fernandez and his team went forward with yet another incredible addition to the Viva La Vida family: Viva La Vida Connecticut. Rolled by the skilled hands at the world-renowned Tabacalera AJ Fernandez Cigars, S.A. in Nicaragua, Viva La Vida Connecticut uses a hearty filler and binder blend of all-Nicaraguan tobacco from the Fernandez family farms. The wrapper is a golden-brown Connecticut seed leaf grown under cloudy shade in the volcanic soils of Ecuador, making this one just a bit lighter, but still flavorful enough to already have the cigar world going nuts. White and black boxes stash the precision-built stogies, each one wearing an elaborate pair of bands embossed with intricate artwork. Construction-wise, there is little to be desired. In typical AJ fashion, each stick offers maximum performance, which means billowing clouds of dense smoke from every puff. Creamy cedar and raw tobacco open things up, and are soon joined by notes of cinnamon, toast, and cayenne . A spicy core of heavily spiced earthy flavor holds the package together, and the finish is toasty and peppery. Not your typical Connecticut cigar, Viva La Vida Connecticut finishes as a flavorful medium-bodied cigar. Appropriate for smokers of all experience levels, Viva La Vida Connecticut offers a satisfying medium-bodied smoking experience that combines complexity with balance in such an amazing manner. It pairs well with your favorite scotch or medium-bodied beer, but also beautifully accompanies a hot cup of coffee. Fans of the original Viva La Vida should be sure to try this one for a change of pace, though we assure you, it’s by no means just another boring Connecticut stick. “Viva La Vida” means “Live The Life,” and we urge you to do so, especially when it comes to premium cigars. That being said, live your best cigar life with Viva La Vida Connecticut, and experience a Connecticut cigar that takes flavor to entirely new levels."
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-17",
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×54)",
+      "Toro",
+      "Churchill (7×54, 2026)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut-seed (숙성)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (Tabacalera AJ Fernandez)",
+      "strength": "mild-medium"
+    },
+    "ratings": {
+      "ca": 89
     }
   },
   "west-tampa-tobacco-co-chef-rick": {
@@ -39865,7 +39909,17 @@
     "brand": "Buena Vista",
     "name": "Edicion Limitada",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "cocoa",
+        "citrus",
+        "white_pepper",
+        "earth",
+        "nuts",
+        "caramel",
+        "cream",
+        "pepper"
+      ],
       "review": [
         "earth",
         "sweet",
@@ -39879,6 +39933,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "cocoa",
+          "citrus",
+          "white_pepper",
+          "earth",
+          "nuts",
+          "caramel",
+          "cream",
+          "pepper"
+        ],
+        "text": "Buena Vista Edición Limitada — 쿠반 롤러를 고용하고 '피나르 델 리오를 재현한 땅'에서 100% 쿠반 시드로 기른 에콰도르 담배를 쓰는 쿠반 스타일 밸류 라인(쿠바 전통 헌정). Bespoke Unit(Lobo): 페퍼리 시작 → 코코아 파우더·시더·오렌지필, 레트로헤일 화이트페퍼·머시룸 흙내; Mike's: 시더·페퍼·너티·카라멜·크리미. Cigar Inspector: 미디엄 쿠반 스타일 애호가용, 쿠반과 비교는 무리. $11~15.",
+        "confidence": "medium",
+        "urls": [
+          "https://halfwheel.com/buena-vista-edicion-limitada",
+          "https://bespokeunit.com/articles/cigars/buena-vista-edicion-limitada/",
+          "https://mikescigars.com/cigars/brands/buenavistareserva2008"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -39898,19 +39974,29 @@
         "title": "Buena Vista Edición Limitada Prominentes"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "country": "Mexico",
-      "wrapper": "Ecuador",
+      "country": "Mexico (Buena Vista Tobacco Factory; 일부 자료 Ecuador 제조)",
+      "wrapper": "Ecuador (쿠반 시드 하바노)",
       "binder": "Ecuador",
-      "filler": "Ecuador",
-      "ring": "49"
-    }
+      "filler": "Ecuador (100% 쿠반 시드)",
+      "ring": "49",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Robustos (5⅜×54)",
+      "Doble Robusto (5⅝×52)",
+      "Corona Larga (5⅞×50)",
+      "Piramide (6⅞×52)",
+      "Sublimes (6½×54)",
+      "Prominentes (7×49)",
+      "Lobo (5½×55 박스프레스)"
+    ]
   },
   "buena-vista-edicion-limitada-burberry": {
     "id": "buena-vista-edicion-limitada-burberry",
@@ -63833,16 +63919,56 @@
     "brand": "Last of My Kind",
     "name": "Edicion Limitada 8th Cut",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "cocoa",
+        "earth",
+        "spice",
+        "pepper",
+        "bread",
+        "sweet"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "cocoa",
+          "earth",
+          "spice",
+          "pepper",
+          "bread",
+          "sweet"
+        ],
+        "text": "Last of My Kind(Raymond Pages, Tabacalera Pages) — CigarPage 계열 유통의 풀바디 니카 블렌드, 에콰도르 하바노 래퍼. 'Edición Limitada 8th Cut'은 로스차일드 사이즈 40개입 버전. Field Supply: '벨벳 JDAM — 가죽 주축에 층층이 복합', Man O' War Ruination·New World Dorado·Plasencia Alma Fuerte와 비교; 유저: 코코아·가죽·흙·스파이스 / 통밀빵·블랙페퍼. CA 평가 없음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.fieldsupply.com/last-of-my-kind.html",
+          "https://www.neptunecigar.com/cigar/last-of-my-kind",
+          "https://www.cigarpage.com/cigars/last-of-my-kind.html"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
-    }
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (Tabacalera Pages)",
+      "strength": "full"
+    },
+    "vitolas": [
+      "Rothschild (8th Cut, 박스 40)",
+      "Corona"
+    ]
   },
   "les-deplorables-habano": {
     "id": "les-deplorables-habano",
@@ -74417,7 +74543,15 @@
     "brand": "Rojas",
     "name": "Breakfast Tacos",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "cocoa",
+        "earth",
+        "pepper",
+        "spice",
+        "cedar",
+        "cream"
+      ],
       "review": [
         "bread",
         "caramel",
@@ -74436,6 +74570,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "cocoa",
+          "earth",
+          "pepper",
+          "spice",
+          "cedar",
+          "cream"
+        ],
+        "text": "Rojas Breakfast Tacos(2023 TPE) — 쿠바 출신 Noel Rojas(텍사스 리처드슨)의 Street Tacos 라인 확장, 4½×50 페팃 살로몬 테이퍼드 풋. Street Tacos와 다른 블렌드, 래퍼 3종(마두로=산안드레스, 수마트라, 커네티컷). Klaro(마두로): '점화 직후 볶은 커피·코코아 닙 밭을 지나는 3~5분'; Sumatra: 페퍼·스파이스·코코아·시더·커피; Connecticut: 크리미·스무스, 마일드. 5팩 $26 가성비. CA 평가 없음.",
+        "confidence": "medium",
+        "urls": [
+          "https://klarocigars.com/blogs/expert-reviews/rojas-cigars-breakfast-tacos-maduro-review",
+          "https://atlanticcigar.com/rojas-breakfast-tacos-maduro-petit-salomon-4-1-2x50",
+          "https://www.cigarpage.com/juan_lopez-rojas.html?mode=list"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -74480,24 +74634,24 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-11-13",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "country": "Nicaragua",
-      "wrapper": "Mexico (San Andrés)",
+      "country": "Nicaragua (Rojas Cigar Factory)",
+      "wrapper": "Mexican San Andrés (Maduro) / Ecuador Sumatra / Ecuador Connecticut (3종)",
       "binder": "Nicaragua",
       "filler": "Nicaragua",
       "length": "4 1/2 Inches",
       "ring": "50 (46 until 2023)",
       "strength_felt": "medium to full",
-      "strength": "medium to full"
+      "strength": "medium-full"
     },
     "vitolas": [
-      "Petit Salomon 4.5x50"
+      "Petit Salomon (4½×50; 2023년까지 ×46)"
     ],
     "aliases": [
       "Breakfast Tacos Maduro",
@@ -74511,20 +74665,34 @@
     "name": "Havana Nights Maduro",
     "notes": {
       "official": [
-        "cream",
-        "coffee",
-        "vanilla",
         "cocoa",
-        "pepper",
-        "cinnamon",
-        "caramel",
         "leather",
-        "nuts",
-        "dark_chocolate"
+        "earth",
+        "coffee",
+        "pepper",
+        "sweet"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "leather",
+          "earth",
+          "coffee",
+          "pepper",
+          "sweet"
+        ],
+        "text": "Rojas Havana Nights Maduro — 콘데가·할라파·소모토 니카 롱필러 + 니카 하바노 바인더, 래퍼 3종(Connecticut 마일드-미디엄 / Habano 미디엄 / Habano Maduro 미디엄-풀) + 한정 바버폴. CigarPage 표기는 에콰도르 하바노 마두로 래퍼(산안드레스 표기와 불일치). CigarPass 유저: 얼룩진 밀크~다크초콜릿색 래퍼, 부분 클로즈드 풋, 견고한 구성. 공식 테이스팅 노트·CA 평가 없음 — 추정 노트.",
+        "confidence": "low",
+        "urls": [
+          "https://www.cigarpage.com/aladino-hellas-java-cusano-dapper-vasa-rojas.html",
+          "https://cigarpass.com/community/goto/post?id=1454362"
+        ]
+      },
       {
         "source": "official:cigarfederation",
         "vitola": "Toro 6x50",
@@ -74547,23 +74715,24 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-11-28",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [
-      "Robusto 5x50",
-      "Toro 6x50",
-      "Lancero 7x38"
+      "Robusto (5×50)",
+      "Toro (6×50)",
+      "Lancero (7×38)",
+      "Corona Gorda"
     ],
     "specs": {
-      "wrapper": "Mexico (San Andrés Maduro)",
-      "binder": "Nicaragua",
-      "filler": "Nicaragua",
+      "wrapper": "Ecuador Habano Maduro (CigarPage) / Mexican San Andrés (DB 기존)",
+      "binder": "Nicaragua Habano",
+      "filler": "Nicaragua (Condega, Jalapa, Somoto)",
       "country": "Nicaragua",
-      "strength": "Medium-Full"
+      "strength": "medium-full"
     },
     "aliases": [
       "Havana Nights",
@@ -76766,7 +76935,18 @@
     "brand": "San Cristobal",
     "name": "Elegancia",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "oak",
+        "coffee",
+        "pepper",
+        "earth",
+        "almond",
+        "cedar",
+        "butter",
+        "tobacco",
+        "sweet"
+      ],
       "review": [
         "musty",
         "grass",
@@ -76783,6 +76963,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "oak",
+          "coffee",
+          "pepper",
+          "earth",
+          "almond",
+          "cedar",
+          "butter",
+          "tobacco",
+          "sweet"
+        ],
+        "text": "San Cristobal Elegancia — Ashton(Levin 가문)×Garcia(My Father) 협업 San Cristobal의 커네티컷 버전, 2007년 Ashton의 첫 니카라과 브랜드. CA Pyramid 91: '세 겹 캡, 세이버리 토바코에 중반부터 스위트 커피'; Churchill 89(2012)/86(2017); 2021·2026 평가. 리테일: 오크·페퍼·흙·커피·크림 / 토스티드 아몬드·버터 크림·시더. $7.65~10.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/15302/name/san-cristobal-elegancia-pyramid-figurado",
+          "https://cigarsinternational.com/p/san-cristobal-elegancia-cigars/1412031/",
+          "https://www.cigaraficionado.com/ratings/15487/name/san-cristobal-elegancia-churchill-churchill"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -76803,11 +77006,29 @@
         "text": "In general, San Cristobal is an under-the-radar brand from a modern master of cigars, and the stellar medium-strength San Cristobal Elegancia is an easy way for every aficionado old and new to discover what he's all about. The inimitable Jose Garcia, or 'Don Pepin' as he's known to his legions of fans, has been creating some of the world's best smokes for decades. His original San Cristobal creation was an in-house frontmark for an old-school brick and mortar, but we make it easy to get your hands on these marvelous sticks, loaded as they are with choice Nicaraguan longleaf tobaccos beneath a silky, sultry Ecuadorian Connecticut wrapper. In addition to complexity, consistency, character, and good taste, another quality usually associated with Don Pepin Garcia cigars is potent strength. However, the man can produce a mean milder cigar that still carries his inspired brilliance and the San Cristobal Elegancia is proof indeed. After inhaling the musty, grassy aroma of the shade wrapper before the solidly-packed barrel is lit, the nose is primed for retrohaling rich, thick smoke which will first coat the palate with nutmeg, toasted almonds, and a touch of that Pepin-trademark black pepper. A buttery, spicy, nutty flavor almost like a rye cinnamon roll heralds the start of the second third, while the finale is marked by the arrival of robust coffee tempered with sugar and cream to wash it all down. If you count yourself among the innumerable fanatics who savor everything Garcia have ever created, from the classic Don Pepin Garcia Blues and Blacks, to a multitude of Tatuaje and My Father frontmarks, just to name a few, then the San Cristobal Elegancia is right up your alley. Maybe sitting back with a smooth Scotch and an even smoother cigar is what you crave. Well, then San Cristobal Elegancia is still the answer. In fact, it's the solution to just about every smoking conundrum you can imagine."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (Garcia 가문 농장)",
+      "country": "Nicaragua (My Father Cigars, Ashton 유통)",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Corona",
+      "Robusto",
+      "Toro",
+      "Pyramid (6⅛×52)",
+      "Churchill (7×50)",
+      "Grandioso (6×60)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "san-cristobal-revelation": {
@@ -77820,7 +78041,16 @@
     "brand": "Tatuaje",
     "name": "10th Anniversary",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "pepper",
+        "earth",
+        "mineral",
+        "cream",
+        "woody",
+        "spice",
+        "leather"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -77830,6 +78060,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "pepper",
+          "earth",
+          "mineral",
+          "cream",
+          "woody",
+          "spice",
+          "leather"
+        ],
+        "text": "Tatuaje 10th Anniversary(2013) — Pete Johnson 타투아헤 10주년, 에콰도르 하바노 래퍼 + 니카 퓨로 바디(My Father 공장). Bon Chasseur CA 90(2017)/Cigar Insider 89, Tuxtla 버전 91; Belle Encre 90: '블랙커피·블랙페퍼, 흙·소금 저류' / 2021: 메탈릭 → 강렬한 흙·우드; Especiales 91. Holt's: 페퍼리하고 짙은 크리미 연기, 강한 편이라 식후 권장. $10대.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/19304/name/tatuaje-10th-anniversary-bon-chasseur-odd",
+          "https://www.cigaraficionado.com/ratings/16723/name/tatuaje-10th-anniversary-belle-encre",
+          "https://www.holts.com/clubhouse/node/1526"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -77843,11 +78094,27 @@
         "text": "Released in 2013, the Tatuaje 10th Anniversary was made to celebrate a decade of Tatuaje cigars as well as 10 years of Pete Johnson's relationship with Don Pepin Garcia. This Nicaraguan puro is made in the renowned My Father factory under the watchful eye of Garcia and features some of the best aged tobaccos that Nicaragua produces. The Tatuaje 10th Anniversary is a medium-to-full-bodied gem that is perfect for this sort of celebration. (See all Tatuaje cigars ) With an exquisite brown and gold band, the Tatuaje 10th Anniversary has a striking deep brown and oily wrapper leaf. The signature Pepin spice hits you before you even set the foot aflame. What comes next is slightly unexpected. Instead of that blast of pepper that makes you realize you are enjoying something out of the My Father factory, you get a creamy coffee note with just an undertone of spice. The more puffs you take, the more you realize what an amazing and complex cigar this is as pepper mixes with sweetness in seemingly alternating breaths. The Tatuaje 10th Anniversary Cigar is a worthy smoke for any celebration such as a wedding, birthday, or just that fact that you woke up this morning. Featuring amazing construction, and outstanding flavor, this cigar is sure to earn a top spot in your humidor. The medium-to-full body makes this a better cigar for the evening, but it also goes great with a nice cup of afternoon coffee. We would also recommend the Tatuaje Miami Reserva as well as the Tatuaje Fausto for a stronger more peppery smoke."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano (Belle Encre 초기 표기 Nicaragua)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua (My Father Cigars) / Especiales는 USA",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Bon Chasseur (5⅜×52)",
+      "Belle Encre (5⅜×48 Perfecto)",
+      "Especiales (7½×38)",
+      "Capa Especial 버전(2024~)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "tatuaje-15th-anniversary": {
@@ -123513,7 +123780,15 @@
     "brand": "Ave Maria",
     "name": "Lionheart",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "earth",
+        "leather",
+        "coffee",
+        "pepper",
+        "cocoa",
+        "woody"
+      ],
       "review": [
         "toast",
         "nuts",
@@ -123527,6 +123802,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "earth",
+          "leather",
+          "coffee",
+          "pepper",
+          "cocoa",
+          "woody"
+        ],
+        "text": "Ave Maria Lionheart(2019) — CI 전속 Ave Maria 라인의 풀바디 확장, AJ Fernandez 제조, 대형 링게이지 위주. 선그로운(에콰도르 하바노 마두로) 래퍼 + 니카 바인더 + 브라질·멕시코·니카 필러. Neptune: '크리미한 프로필에 흙·가죽·커피'. Blind Man's Puff 'Very Good'. CA 평가 없음. $7.75~8.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigarsinternational.com/product/ave-maria-lionheart/AVT-PM.html?tab=review-tab",
+          "https://www.neptunecigar.com/cigars/ave-maria-lionheart",
+          "https://blindmanspuff.com/?p=41562"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -123549,21 +123844,23 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "Marshal 6x48",
-      "Earl 5.5x54",
-      "Bishop 5.7x56",
-      "Chancellor 5.9x60"
+      "Corona Gorda",
+      "Robusto (5½×54)",
+      "Belicoso",
+      "Gordo",
+      "Earl",
+      "Bishop"
     ],
     "specs": {
-      "wrapper": "Sun Grown Habano",
+      "wrapper": "Sun Grown (Ecuador Habano Maduro)",
       "binder": "Nicaragua",
-      "filler": "Brazil, Mexico, Nicaragua",
-      "strength": "mild to medium",
-      "country": "Nicaragua"
+      "filler": "Brazil, Mexico, Nicaragua (Neptune: Honduras·Nicaragua)",
+      "strength": "full",
+      "country": "Nicaragua (AJ Fernandez)"
     },
-    "updated": "2026-11-12",
+    "updated": "2026-12-29",
     "aliases": [
       "Lion Heart",
       "라이언하트"
@@ -123822,7 +124119,15 @@
     "brand": "Mark Twain",
     "name": "The Press",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "oak",
+        "leather",
+        "nuts",
+        "spice",
+        "toast",
+        "sweet"
+      ],
       "review": [
         "bread",
         "earth",
@@ -123834,6 +124139,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "oak",
+          "leather",
+          "nuts",
+          "spice",
+          "toast",
+          "sweet"
+        ],
+        "text": "Mark Twain The Press — CI 하우스 브랜드(마크 트웨인의 싸구려 시가 사랑에서 착안), 박스프레스 밸류 시가($4~9). 에콰도르 수마트라 래퍼 + 온두라스 바인더 + 온두라스·니카 필러. CI: '토스티-스무스, 흙·오크·가죽, 커피와 점심 휴식용'; Neptune: 얼시 오크·가죽·너트·베이킹 스파이스, 스파이시-스위트 피니시. CA 평가 없음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigarsinternational.com/product/mark-twain-the-press/MT3-PM.html",
+          "https://www.neptunecigar.com/cigar/mark-twain-the-press"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -123854,11 +124178,11 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "No. 1 Robusto Extra 5.5x60",
-      "No. 2 Toro Gordo 6x60",
-      "No. 3 Double Corona 7x56"
+      "No.1 (5½×60)",
+      "No.2 (6×60)",
+      "No.3 (7×56)"
     ],
     "specs": {
       "wrapper": "Ecuador Sumatra",
@@ -123867,7 +124191,7 @@
       "strength": "medium",
       "country": "Dominican Republic"
     },
-    "updated": "2026-11-12",
+    "updated": "2026-12-29",
     "aliases": [
       "Twain The Press",
       "더 프레스"
@@ -124077,7 +124401,15 @@
     "brand": "Nica Libre",
     "name": "Ash & Clay",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "leather",
+        "bread",
+        "cocoa",
+        "spice",
+        "woody",
+        "pepper"
+      ],
       "review": [
         "earth",
         "leather",
@@ -124089,6 +124421,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "leather",
+          "bread",
+          "cocoa",
+          "spice",
+          "woody",
+          "pepper"
+        ],
+        "text": "Nica Libre Ash & Clay — CI 하우스 브랜드 Nica Libre의 오메테페 화산섬 테마 블렌드(화산재·점토 토양). 오메테페 잎을 바인더와 주 필러로, 콘데가·에스텔리·할라파 필러 보강, 에콰도르 하바노 래퍼, 박스프레스. CI: '흙·가죽·빵·코코아 터치에 스모키한 저류'; Cigarbid: 빵·가죽·베이킹 스파이스·스모키 우디. CA 평가 없음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigarsinternational.com/product/nica-libre-ash-and-clay/NLY-PM.html?tab=review-tab",
+          "https://www.cigarbid.com/a/nica-libre-ash-clay-toro/5790210/"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -124109,20 +124460,20 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "Robusto 5x52",
-      "Toro 6x52",
-      "Double Toro 6x60"
+      "Robusto",
+      "Toro (6×52)",
+      "Double Toro"
     ],
     "specs": {
-      "wrapper": "Ecuadorian Habano",
+      "wrapper": "Ecuador Habano",
       "binder": "Nicaragua (Ometepe)",
-      "filler": "Nicaragua (Condega, Ometepe, Jalapa, Estelí)",
-      "strength": "medium to full",
+      "filler": "Nicaragua (Ometepe 주축 + Condega, Estelí, Jalapa)",
+      "strength": "medium-full",
       "country": "Nicaragua"
     },
-    "updated": "2026-11-12",
+    "updated": "2026-12-29",
     "aliases": [
       "Ash and Clay",
       "애쉬 앤 클레이"
@@ -125087,7 +125438,14 @@
     "brand": "Rojas",
     "name": "Havana Nights Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "nuts",
+        "cedar",
+        "hay",
+        "leather",
+        "sweet"
+      ],
       "review": [
         "cedar",
         "hay",
@@ -125097,6 +125455,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "nuts",
+          "cedar",
+          "hay",
+          "leather",
+          "sweet"
+        ],
+        "text": "Rojas Havana Nights Connecticut — Havana Nights 3종 중 마일드-미디엄 버전, 에콰도르 커네티컷 래퍼 + 니카 하바노 바인더 + 콘데가·할라파·소모토 필러. 공식 테이스팅 노트·CA 평가 없음 — 로하스 커네티컷 계열(Quiet Morning·Street Tacos Carnitas: 건초·커피·은은한 단맛, 크리미) 기준 추정.",
+        "confidence": "low",
+        "urls": [
+          "https://www.cigarpage.com/aladino-hellas-java-cusano-dapper-vasa-rojas.html",
+          "https://halfwheel.com/rojas-quiet-morning-corona-gorda/473429/"
+        ]
+      },
       {
         "source": "review:leafenthusiast",
         "vitola": "Toro 6x50",
@@ -125126,20 +125502,21 @@
         "urls": []
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [
-      "Robusto 5x50",
-      "Toro 6x50",
-      "Lancero 7x38"
+      "Robusto (5×50)",
+      "Toro (6×50)",
+      "Lancero (7×38)",
+      "Corona Gorda"
     ],
     "specs": {
-      "wrapper": "Ecuador (Connecticut Shade)",
-      "binder": "Nicaragua (Habano)",
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua Habano",
       "filler": "Nicaragua (Condega, Jalapa, Somoto)",
       "country": "Nicaragua",
-      "strength": "Mild-Medium"
+      "strength": "mild-medium"
     },
-    "updated": "2026-11-28",
+    "updated": "2026-12-29",
     "aliases": [
       "Havana Nights CT",
       "Havana Nights Connecticut Shade",
