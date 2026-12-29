@@ -2556,12 +2556,41 @@
     "name": "Decade",
     "notes": {
       "official": [
+        "woody",
+        "leather",
+        "spice",
+        "cocoa",
+        "nuts",
+        "cherry",
         "cream",
-        "nuts"
+        "sweet",
+        "espresso"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "leather",
+          "spice",
+          "cocoa",
+          "nuts",
+          "cherry",
+          "cream",
+          "sweet",
+          "espresso"
+        ],
+        "text": "Rocky Patel Decade(2008, 10주년, Plasencia El Paraíso 공장) — 어두운 에콰도르 수마트라 래퍼, 니카 바인더·필러, 박스프레스. CA Torpedo 95(2008 Top25 #15): '리치하고 크리미, 블랙체리·너티 피니시, 밸런스·우아함'; Robusto 92: '우디·가죽에 스파이시·츄이, 달콤한 리큐어 피니시' / 코코아 파우더·너티; Lonsdale: 초콜릿 몰트 밀크셰이크·에스프레소·가죽·블랙페퍼. 최근 Torpedo(2026) 흙·오크·블랙페퍼·초콜릿·가죽.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/12372/name/rocky-patel-decade-torpedo",
+          "https://www.cigaraficionado.com/ratings/12373/name/rocky-patel-decade-robusto",
+          "https://www.cigaraficionado.com/ratings/27208/name/rocky-patel-decade-lonsdale-lonsdale"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -2578,25 +2607,35 @@
         "text": "Released to celebrate Rocky's first ten years in the cigar business, the Rocky Patel Decade cigar line might also be the pinnacle of his achievements. By now everyone is familiar with the story of how Rocky left his lucrative gig as an entertainment lawyer to pursue his passion for fine, hand-crafted smokes. Working tirelessly to craft cigars he knew would appeal to post-Cigar Boom smokers, his efforts culminated in a number of 90+ rated cigars including fan-favorites The Edge Corojo and Maduro plus the phenomenal 1990 and 1992 Vintage lines. Seeing his ten years of hard word finally paying off, Patel took the opportunity to create a secret blend of filler and binder tobaccos and layered them beneath a rare Ecuadorian Sumatra wrapper. And so the Decade was born."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (6½×52)",
+      "Torpedo (6½×52)",
+      "Lonsdale",
+      "Corona",
+      "Emperor (6×60)"
+    ],
     "specs": {
       "vitolas": [
         "Robusto 5x50",
         "Emperor 6x60"
       ],
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "medium to full",
-      "wrapper": "Ecuador Sumatra",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "medium-full",
+      "wrapper": "Ecuador Sumatra (dark)",
       "country": "Honduras"
     },
-    "updated": "2026-12-18",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 95
+    }
   },
   "rocky-patel-disciple": {
     "id": "rocky-patel-disciple",
@@ -2695,7 +2734,17 @@
     "brand": "Rocky Patel",
     "name": "Emerald",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "leather",
+        "woody",
+        "pepper",
+        "spice",
+        "cocoa",
+        "espresso",
+        "earth",
+        "sweet"
+      ],
       "review": [
         "nuts",
         "cedar",
@@ -2715,6 +2764,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "leather",
+          "woody",
+          "pepper",
+          "spice",
+          "cocoa",
+          "espresso",
+          "earth",
+          "sweet"
+        ],
+        "text": "Rocky Patel Emerald(2024 말 출시, Tabacalera Villa Cuba) — RP 최초의 '미디엄 라이트' 박스프레스. 에콰도르 하바노 래퍼, 멕시코+니카 더블 바인더, 니카 필러 + 온두라스 하마스트란 1장. CA Robusto 93→95(2025 Top25 #6), Toro: 초콜릿·에스프레소의 흙내음, 우드, 진저 당밀 쿠키 피니시; CI 90: 히코리 코어에 블랙페퍼·흙·가죽·커피. 리테일: 베이킹 스파이스, 그라운드 커피·가죽·히코리·블랙페퍼.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/rocky-patel-emerald-robusto-2025",
+          "https://www.cigaraficionado.com/ratings/25978/name/rocky-patel-emerald-toro",
+          "https://www.rockypatel.com/cigar/emerald/"
+        ]
+      },
       {
         "source": "official:rockypatel",
         "vitola": "",
@@ -2759,25 +2830,33 @@
         "text": "Rocky Patel is nothing short of an industry icon, and his massive Nicaraguan factory produces more cigars than just about anyone. When one of his many, many new yearly blends rises to the top and stands head and shoulders above the rest, you’d better pay attention. This is precisely the case with Rocky Patel Emerald . Rolled in Rocky’s main factory in Nicaragua, this incredible blend features fillers from Honduras and Nicaragua, double binders from Mexico and Nicaragua, and a dark, leathery Ecuadorian wrapper leaf. Blended to be “on the lighter side of medium,” according to Rocky, this box-pressed masterpiece has taken the cigar world by storm, quickly becoming one of Rocky Patel’s most sought-after blends and earning a stellar 95 rating in Cigar Aficionado, along with a top 10 spot on the magazine’s Top 25 Cigars of 2025 . A white marbled cedar chest with glistening green trim houses the expertly rolled cigars, and each one is most certainly dressed to impress. White and green double bands and a green foil wrapper scream “luxury,” and the seamless roll and dark and oily tobacco simply add to the dazzling appearance. Masterful construction offers an easy draw with rolling clouds of thick blue smoke, with each puff invoking more and more flavor. An opening of rich, earthy raw tobacco mingled with black pepper starts things off. Soon, a delicious array of cocoa, coffee grounds, and hickory builds the complex and incredibly balanced flavor profile. The finish is rich and smooth, and overall, Emerald finishes smack dab in the middle of the spectrum, a medium-bodied stick to the core. Made for experienced connoisseurs, Rocky Patel Emerald includes all the textbook aspects of an ultra-premium cigar. Medium-bodied , complex, and easy to smoke, this luxurious blend pairs beautifully with your favorite bourbon or scotch but also makes a fine companion to a glass of sweet port wine. Fans of Rocky’s other outstanding classics such as Rocky Patel Decade or Rocky Patel Sun Grown should find this one to be quite attractive, even though it may be a bit lighter. For an incredibly opulent cigar experience that won’t break the bank, Rocky Patel Emerald is a “gem” that’s hard to beat. Get your hands on some and see for yourself what has the entire cigar world going nuts."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5½×50)",
+      "Toro (6½×52)",
+      "Sixty (6×60)"
+    ],
     "specs": {
-      "wrapper": "Ecuadorian Habano",
-      "filler": "Honduran, Nicaraguan",
-      "strength": "Medium",
-      "binder": "Mexican, Nicaraguan",
+      "wrapper": "Ecuador Habano",
+      "filler": "Honduras (Jamastrán 1장), Nicaragua",
+      "strength": "medium",
+      "binder": "Mexico, Nicaragua (dual binder)",
       "vitolas": [
         "Robusto 5.5x50",
         "Toro 6.5x52",
         "Sixty 6x60"
-      ]
+      ],
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 95
+    }
   },
   "rocky-patel-fifteenth-anniversary": {
     "id": "rocky-patel-fifteenth-anniversary",
@@ -3520,13 +3599,13 @@
     "name": "Sun Grown",
     "notes": {
       "official": [
-        "earth",
+        "leather",
         "spice",
         "cedar",
-        "woody",
-        "tobacco",
-        "white_pepper",
-        "sweet"
+        "sweet",
+        "nuts",
+        "pepper",
+        "toast"
       ],
       "review": [
         "leather",
@@ -3542,6 +3621,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "spice",
+          "cedar",
+          "sweet",
+          "nuts",
+          "pepper",
+          "toast"
+        ],
+        "text": "Rocky Patel Sun Grown(2004) — 온두라스 제조, 에콰도르 수마트라 선그로운 래퍼, 니카 바인더, 니카·도미니카 필러. CA Petit Corona 90: '어둡고 오일리, 가죽·스파이스·시더, 미디엄-풀, 밸런스 좋음'; Toro 85~88; Juniors 2024 91. 리테일: 선그로운 래퍼의 스파이시한 단맛, 토스트 피넛 너티함. Sun Grown Maduro는 별도 항목(니카 제조, 브로드리프).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/12244/name/rocky-patel-sun-grown-petit-corona",
+          "https://www.cigaraficionado.com/ratings/26621/name/rocky-patel-sun-grown-juniors-petit-corona",
+          "https://www.cigarsinternational.com/product/rocky-patel-sun-grown/RZA-PM.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -3598,8 +3697,14 @@
         "text": "Rocky Patel Sun Grown was one of Rocky's first big hits and it still remains a classic and popular cigar to this day. Made in sunny Honduras, this fantastic smoke contains a complex multi-country blend of filler tobaccos from Nicaragua, and the Dominican Republic. This mixture, aged for more than 7 years, is bound with a stout Nicaraguan leaf and topped off with a rich Ecuadorian sun grown wrapper. The wrapper itself has 5 years of aging on it, making this very complex and memorable cigar a must-have in any serious humidor. The Rocky Patel Sun Grown Series has earned multiple 90+ ratings from Cigar Aficionado , praised for its rich, balanced flavors and exceptional craftsmanship. Starting off with a rich, earthy base note, Sun Grown transforms throughout the experience into a medley of woody and tobacco flavors. There are notes of savory spice and white pepper and a subtle, sweet finish . This cigar was once considered full-bodied, but compared to the monsters of today it's a very enjoyable medium-bodied smoke. Rocky Patel Sun Grown remains one of the top sellers from Rocky Patel. It's a great entry into the world of fine, complex smokes for any beginner looking to graduate to a more sophisticated type of stick. This cigar pairs well with bourbon and makes a wonderful after-dinner treat. Comparable cigars include Rocky Patel 15th Anniversary and Pinar Del Rio. Taste the early success of Rocky Patel with a Sun Grown. You won't be disappointed."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Petit Corona (4½×44)",
+      "Robusto (5½×50)",
+      "Toro (6½×52)",
+      "Juniors (4×38)",
+      "Sixty (6×60)"
+    ],
     "specs": {
       "vitolas": [
         "Juniors 4x38",
@@ -3609,17 +3714,21 @@
         "Sixty 6x60",
         "Toro Tubo 6x50"
       ],
-      "binder": "Nicaraguan",
-      "filler": "Dominican, Nicaraguan",
-      "strength": "medium to full",
-      "wrapper": "Ecuadorian Sumatra (sun grown)"
+      "binder": "Nicaragua",
+      "filler": "Nicaragua, Dominican Republic",
+      "strength": "medium-full",
+      "wrapper": "Ecuador Sumatra Sun Grown (5년 숙성)",
+      "country": "Honduras"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 90
+    }
   },
   "rocky-patel-tavicusa": {
     "id": "rocky-patel-tavicusa",
@@ -12771,19 +12880,38 @@
     "notes": {
       "official": [
         "nuts",
-        "espresso",
-        "coffee",
-        "toast",
         "spice",
-        "earth",
-        "cream",
+        "cinnamon",
+        "leather",
+        "coffee",
         "dried_fruit",
-        "pepper",
-        "white_pepper"
+        "floral",
+        "woody"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "spice",
+          "cinnamon",
+          "leather",
+          "coffee",
+          "dried_fruit",
+          "floral",
+          "woody"
+        ],
+        "text": "Alec & Bradley Kintsugi(2020, 라이세스 쿠바나스 공장) — 트로헤스 온두라스 하바노 래퍼, 온두라스·니카 더블 바인더·필러. 공식: 미디엄, 시나몬 등 베이킹 스파이스. CA Robusto 90: 캐슈·베이킹 스파이스·가죽, 진저스냅 피니시; Corona Gorda 92(2021 Top25 #25): 너티·꽃향, 아니스·말린 과일·시나몬·헤이즐넛·에스프레소; Gordo 89: 카라멜·그레이엄·건포도. 리테일: 흙·가죽·시나몬·다크로스트 커피.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22671/name/alec-bradley-kintsugi-robusto",
+          "https://www.cigaraficionado.com/ratings/22670/name/alec-bradley-kintsugi-corona-gorda",
+          "https://alecbradley.com/cigars/kintsugi"
+        ]
+      },
       {
         "source": "official:alecbradley",
         "vitola": "",
@@ -12815,25 +12943,34 @@
         "text": "Kintsugi is the third cigar to bear the Alec & Bradley name, this time hailing from Danli, Honduras and hitting the market with full momentum. For those who don't know, Alec & Bradley is a side project of Alec Bradley Cigars and is the brand of owner Alan Rubin's two sons. Their first two releases were nothing short of amazing, the last one even being blended by the famed Ernesto Perez-Carrillo, so it is somewhat of an understatement to say that Kintsugi had some big shoes to fill. That it did, with a delicious blend of filler tobacco from Honduras and Nicaragua, matching Honduran and Nicaraguan binder leaves, and a golden Honduran Habano wrapper leaf. This concoction ended up being so delicious that it easily earned a rock-solid 92 rating in Cigar Aficionado and a spot on the 2021 Top 25 Cigars of the Year."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "Corona Gorda (5⅝×46)",
+      "Toro (6×52)",
+      "Gordo (6×60)"
+    ],
     "specs": {
-      "wrapper": "Honduran (Trojes)",
-      "binder": "Honduran, Nicaraguan",
-      "strength": "Medium",
+      "wrapper": "Honduras Habano (Trojes)",
+      "binder": "Honduras, Nicaragua (double binder)",
+      "strength": "medium-full",
       "vitolas": [
         "Alec Bradley Kintsugi Robusto 5x50",
         "X 46 Toro 6x52",
         "Gordo 6x60"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduras, Nicaragua",
+      "country": "Honduras"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "aliases": []
+    "aliases": [],
+    "ratings": {
+      "ca": 92
+    }
   },
   "alec-bradley-kintsugi-wabi-sabi": {
     "id": "alec-bradley-kintsugi-wabi-sabi",
@@ -32501,7 +32638,16 @@
     "brand": "H. Upmann",
     "name": "Magnum 54",
     "notes": {
-      "official": [],
+      "official": [
+        "toast",
+        "coffee",
+        "nuts",
+        "cedar",
+        "pepper",
+        "bread",
+        "tobacco",
+        "hay"
+      ],
       "review": [
         "nuts",
         "pepper",
@@ -32513,6 +32659,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "toast",
+          "coffee",
+          "nuts",
+          "cedar",
+          "pepper",
+          "bread",
+          "tobacco",
+          "hay"
+        ],
+        "text": "H. Upmann Magnum 54(2016 출시, 2017 유통) — 4¾×54 쇼트 로부스토, 10·25개 박스 및 튜보. CA 88~94(2023 94, 미디엄-풀; 2024 88 미디엄). CubanCigarWebsite 사용자 노트: 토바코·토스트·커피·쇼트브레드·너트·트왕·페퍼·시더·건초. 업만 특유의 부드럽고 토스티한 미디엄.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24335/name/h-upmann-magnum-54-robusto",
+          "https://www.cigaraficionado.com/ratings/26286/name/h-upmann-magnum-54-robusto",
+          "https://cubancigarwebsite.com/es-es/cigar/h-upmann/magnum-54"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -32539,9 +32706,11 @@
         ]
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-06",
+    "verified": true,
+    "vitolas": [
+      "4¾″ × 54 (Magnum 54)"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -32550,9 +32719,16 @@
     "specs": {
       "length_in": "4.7",
       "ring_gauge": "54",
-      "strength": "Light to Medium",
+      "strength": "medium",
       "factory_vitola": "Magnum 54",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "ratings": {
+      "ca": 94
     }
   },
   "punch": {
@@ -32560,7 +32736,17 @@
     "brand": "Punch",
     "name": "Punch Punch",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "almond",
+        "sweet",
+        "coffee",
+        "floral",
+        "leather",
+        "cedar",
+        "toast",
+        "cocoa"
+      ],
       "review": [
         "leather",
         "cedar",
@@ -32572,6 +32758,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "almond",
+          "sweet",
+          "coffee",
+          "floral",
+          "leather",
+          "cedar",
+          "toast",
+          "cocoa"
+        ],
+        "text": "Punch Punch — 5⅝×46 코로나 고르다, 라 코로나 공장. 펀치 브랜드 대표 사이즈. CA 여러 해 87~93: 93(2013) '달콤한 아몬드 페이스트·라이트 커피·꽃향의 밸런스'; 91 '꽃·코코아 → 토스트 아몬드·마지팬 단맛'; '버터스카치·아몬드 페이스트·호두·리치 토바코'; 90(2026) '가죽·우드·과일·헤이즐넛, 콘머핀 피니시'; '토스트·너트 → 가죽·커피, 미디엄-풀'. Punch 48(5½×48) CA 93.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/16278/name/punch-punch-toro",
+          "https://www.cigaraficionado.com/ratings/17571/name/punch-punch-toro",
+          "https://www.cigaraficionado.com/ratings/26632/name/punch-punch-toro"
+        ]
+      },
       {
         "source": "review:journal",
         "vitola": "",
@@ -32598,9 +32806,12 @@
         ]
       }
     ],
-    "verified": false,
-    "vitolas": [],
-    "updated": "2026-10-06",
+    "verified": true,
+    "vitolas": [
+      "Punch Punch — 5⅝″ × 46 (Corona Gorda)",
+      "Punch 48 — 5½″ × 48"
+    ],
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -32609,9 +32820,16 @@
     "specs": {
       "length_in": "5.6",
       "ring_gauge": "46",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Coronas Gordas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "ratings": {
+      "ca": 93
     }
   },
   "punch-triunfos": {
@@ -33406,7 +33624,14 @@
     "brand": "Aganorsa Leaf",
     "name": "New Cuba Corojo",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "earth",
+        "pepper",
+        "sweet",
+        "coffee",
+        "nuts"
+      ],
       "review": [
         "cinnamon",
         "spice",
@@ -33421,6 +33646,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "earth",
+          "pepper",
+          "sweet",
+          "coffee",
+          "nuts"
+        ],
+        "text": "Aganorsa Leaf(구 Casa Fernandez) New Cuba Corojo — 25개 번들 밸류 라인($1.65/개 수준), 쿠반 샌드위치(롱+쇼트 필러) 스타일. 니카 코로호 래퍼·바인더·필러 전부 아가노르사 농장. 래퍼는 Corojo/Ecuador Connecticut 둘. 아가노르사 특유의 시더·흙·페퍼·단맛을 저가로.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.casasfumando.com/aganorsa-leaf-new-cuba-corojo-toro/",
+          "https://www.famous-smoke.com/cigaradvisor/cigar-advisor-guide-aganorsa-cigars"
+        ]
+      },
       {
         "source": "review:manual",
         "vitola": "",
@@ -33444,24 +33687,24 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-10-30",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "wrapper": "Nicaraguan Corojo",
-      "binder": "Nicaragua",
-      "filler": "Nicaragua",
+      "wrapper": "Nicaragua Corojo (Aganorsa)",
+      "binder": "Nicaragua (Aganorsa)",
+      "filler": "Nicaragua (Aganorsa, 쿠반 샌드위치 믹스필러)",
       "strength": "medium",
       "country": "Nicaragua"
     },
     "vitolas": [
-      "Robusto 5x50",
-      "Toro 6x50",
-      "Churchill 7x48",
-      "Titan 6x60"
+      "Robusto",
+      "Toro (6×50)",
+      "Churchill",
+      "Titan"
     ]
   },
   "aganorsa-leaf-new-cuba-maduro": {
@@ -34300,7 +34543,16 @@
     "brand": "Aladino",
     "name": "Cameroon",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "pepper",
+        "spice",
+        "caramel",
+        "citrus",
+        "earth",
+        "sweet",
+        "cream"
+      ],
       "review": [
         "tobacco",
         "caramel",
@@ -34317,6 +34569,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "pepper",
+          "spice",
+          "caramel",
+          "citrus",
+          "earth",
+          "sweet",
+          "cream"
+        ],
+        "text": "JRE Tobacco(Julio Eiroa) Aladino Cameroon(2020) — 온두라스 하마스트란에서 키운 카메룬 시드 래퍼(아프리카산 아님) + 자체 농장 어센틱 코로호 바인더·필러, 온두라스 퓨로. 미디엄. 리테일: 시더·가벼운 레드페퍼·베이커 스파이스·카라멜·시트러스 / 흙·스파이스·시더·페퍼, 쿠반스러운 프로필 / 스파이스에 단맛·크리미. CA Robusto 91(2026), Blind Man's Puff 92.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/aladino-cameroon-gordo-2/414078/",
+          "https://www.cigar.com/p/aladino-cameroon-cigars/2045014/",
+          "https://www.cigaraficionado.com/ratings/26545/name/aladino-cameroon-robusto-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -34341,22 +34614,34 @@
         ]
       }
     ],
-    "verified": false,
-    "updated": "2026-10-14",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "wrapper": "Honduran-grown Cameroon",
-      "binder": "Honduran Corojo",
-      "filler": "Honduran Corojo",
+      "wrapper": "Honduras-grown Cameroon seed (Jamastrán, 2년 숙성)",
+      "binder": "Honduras Corojo (JRE farm)",
+      "filler": "Honduras Corojo (JRE farm)",
       "strength": "medium",
       "vitolas": [
         "Lonsdale 6x43",
         "Robusto 5x50",
         "Super Toro 6x52"
-      ]
+      ],
+      "country": "Honduras"
+    },
+    "vitolas": [
+      "Robusto (5×50)",
+      "Lonsdale (6×43)",
+      "Super Toro (6×52)",
+      "Queens Perfecto (5¼×46)",
+      "Gordo (6½×60)",
+      "Elegante (7×38)"
+    ],
+    "ratings": {
+      "ca": 91
     }
   },
   "aladino-connecticut": {
@@ -45152,14 +45437,43 @@
     "name": "Julius Caeser",
     "notes": {
       "official": [
-        "cocoa",
         "coffee",
+        "cocoa",
+        "honey",
+        "spice",
+        "pepper",
+        "woody",
         "caramel",
-        "woody"
+        "leather",
+        "citrus",
+        "tea"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "cocoa",
+          "honey",
+          "spice",
+          "pepper",
+          "woody",
+          "caramel",
+          "leather",
+          "citrus",
+          "tea"
+        ],
+        "text": "Diamond Crown Julius Caeser(2010, J.C. Newman 창업자 기념, Fuente 제조) — 에콰도르 하바나 시드 래퍼 + 도미니카. 미디엄-풀. CA Pyramid 93(2011 Top25 #25): '풍부한 커피, 달콤하고 스파이시한 우드, 세이보리 피니시' / '코코아·카라멜 단맛에 커피빈·우드 코어'; Robusto: 스파이시·페퍼 코어에 달콤한 코코아·꿀·블랙티; Toro: 시나몬·캔디드 오렌지필; Hail Caeser 91: 가죽·오크·화이트페퍼·아몬드·미네랄; Troublemaker: 가죽·커피·흙, 버터크림 피니시.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/15445/name/diamond-crown-julius-caeser-pyramid-figurado",
+          "https://www.cigaraficionado.com/ratings/17372/name/diamond-crown-julius-caeser-robusto-robusto",
+          "https://www.cigaraficionado.com/ratings/25582/name/diamond-crown-julius-caeser-hail-caeser-grande"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -45172,19 +45486,30 @@
         "text": "Cocoa , Coffee , Caramel , Wood Available. Learn about Diamond Crown Julius Caeser Cigars. Check out reviews and get details on Julius Caesar"
       }
     ],
-    "verified": false,
-    "updated": "2026-12-18",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Corona (5½×43)",
+      "Robusto (5×50)",
+      "Toro (6×52)",
+      "Pyramid (6½×52)",
+      "Churchill (7¼×52)",
+      "Hail Caeser (6×60)",
+      "Troublemaker (Perfecto)"
+    ],
     "specs": {
-      "binder": "Dominican",
-      "filler": "Dominican",
-      "strength": "medium to full",
-      "wrapper": "Ecuador Habano",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "strength": "medium-full",
+      "wrapper": "Ecuador Havana-seed (Sun Grown)",
       "country": "Dominican Republic"
+    },
+    "ratings": {
+      "ca": 93
     }
   },
   "diamond-crown-maduro": {
@@ -45193,10 +45518,12 @@
     "name": "Maduro",
     "notes": {
       "official": [
+        "cocoa",
         "sweet",
-        "bread",
-        "clove",
-        "hay"
+        "toast",
+        "cedar",
+        "leather",
+        "woody"
       ],
       "review": [
         "spice",
@@ -45207,6 +45534,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "sweet",
+          "toast",
+          "cedar",
+          "leather",
+          "woody"
+        ],
+        "text": "Diamond Crown Maduro(J.C. Newman, Tabacalera A. Fuente 제조) — 1995 Classic의 커네티컷 브로드리프 버전, 도미니카 바인더·필러. 미디엄. 리테일: 달콤하고 토스티, 초콜릿 노트 / 단맛·시더·가죽. CA Robusto No.5 88, CigarsLover No.4 87(우디).",
+        "confidence": "high",
+        "urls": [
+          "https://www.jcnewman.com/review-diamond-crown-maduro/",
+          "https://cigar-coop.com/2020/02/cigar-review-diamond-crown-maduro-no-4-by-j-c-newman-cigar-company.html",
+          "https://www.cigaraficionado.com/ratings/12769/name/diamond-crown-maduro-robusto-no-5"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -45231,19 +45577,27 @@
         "text": "The Diamond Crown Maduro cigar is, in considering the name as prosaically as possible, a rare gem that stands as a king among medium ultra-premium smokes. Fortunately, the cigar can make its own claim to the throne as its rightful heir, the offspring of two cigar-making royalties. Handmade by Tabacalera A. Fuente to celebrate the 100th anniversary of the J.C. Newman Cigar Company using Dominican tobaccos enrobed in an exclusive Connecticut fermented wrapper, this cigar is simply damn good. With a hefty 54 ring gauge across the entire line (with one larger exception), the Diamond Crown Maduro series is built to deliver a rich, leaf-packed smoking experience. When first unwrapped from its protective cellophane, the cigar’s color and aroma might remind you of a light Corojo wrapper. However, this impression comes from its double-fermented Connecticut wrapper, carefully crafted to enhance flavor without sacrificing smoothness. Once lit, any expectations of spice or harshness disappear, replaced by mouthfuls of creamy smoke with notes of mace and buttered toast. As the Diamond Crown Maduro, develops, the flavor shifts elegantly—almond undertones emerge, accompanied by hints of exotic spices. Stay the course, and the final stretch rewards you with a luxurious finish of cream and nutmeg. Pair it with a gin and tonic, and you’ll find yourself transported to a palace balcony, indulging in life’s finer pleasures. Though once considered pricey, the Diamond Crown now holds its own among other premium cigars like the Ashton Classic and Zino Platinum Scepter. So go ahead—try on the Crown. Savor the majesty."
       }
     ],
-    "verified": false,
-    "updated": "2026-12-18",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "No.3 Toro (6½×54)",
+      "No.4 Robusto Extra (5½×54)",
+      "No.5 Robusto (5×50)",
+      "Torpedo (6½×52)"
+    ],
     "specs": {
-      "binder": "Dominican",
-      "filler": "Dominican",
-      "strength": "mild to medium",
-      "wrapper": "Connecticut Broadleaf Maduro",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic (최대 5년 숙성)",
+      "strength": "medium",
+      "wrapper": "Connecticut Broadleaf Maduro (USA, 2회 발효)",
       "country": "Dominican Republic"
+    },
+    "ratings": {
+      "ca": 88
     }
   },
   "diamond-crown-maximus": {
@@ -79285,7 +79639,18 @@
     "brand": "Cohiba",
     "name": "Siglo I",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "leather",
+        "citrus",
+        "floral",
+        "white_pepper",
+        "bread",
+        "honey",
+        "grass",
+        "hay",
+        "coffee"
+      ],
       "review": [
         "honey",
         "coffee",
@@ -79297,6 +79662,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "leather",
+          "citrus",
+          "floral",
+          "white_pepper",
+          "bread",
+          "honey",
+          "grass",
+          "hay",
+          "coffee"
+        ],
+        "text": "Cohiba Siglo I — 4×40 페를라, 시글로(Línea 1492) 라인 중 가장 작음. CA 91~93: '사프란·브리오슈·가죽·화이트페퍼 → 꽃·시더 피니시'(91, 2022) / '시더·가죽·오렌지필·꽃 피니시'(2010) / '짭짤하고 페퍼리' / 93(2024). CubanCigarWebsite 사용자 노트: 꿀·커피·풀·건초·바닐라·시트러스.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23767/name/cohiba-siglo-i",
+          "https://www.cigaraficionado.com/ratings/25490/name/cohiba-siglo-i",
+          "https://www.cubancigarwebsite.com/cigar/cohiba/siglo-i"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -79326,8 +79714,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -79336,18 +79724,35 @@
     "specs": {
       "length_in": "4.0",
       "ring_gauge": "40",
-      "strength": "Medium",
+      "strength": "medium",
       "factory_vitola": "Perlas",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba (El Laguito, 3차 발효)",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "4″ × 40 (Perla / Petit Corona)"
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "cohiba-siglo-ii": {
     "id": "cohiba-siglo-ii",
     "brand": "Cohiba",
     "name": "Siglo II",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "honey",
+        "cream",
+        "grass",
+        "nuts",
+        "floral",
+        "white_pepper"
+      ],
       "review": [
         "grass",
         "honey",
@@ -79359,6 +79764,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "honey",
+          "cream",
+          "grass",
+          "nuts",
+          "floral",
+          "white_pepper"
+        ],
+        "text": "Cohiba Siglo II — 5⅛×42 마레바. CA 2025 89(마일드-미디엄). 시글로 라인 특유의 꿀·시더·크림·풀·너트, 시글로 I보다 한 단계 부드러움.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26100/name/cohiba-siglo-ii-petit-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -79389,8 +79812,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -79399,11 +79822,20 @@
     "specs": {
       "length_in": "5.1",
       "ring_gauge": "42",
-      "strength": "Medium",
+      "strength": "mild-medium",
       "factory_vitola": "Marevas",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba (El Laguito)",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "5⅛″ × 42 (Mareva / Petit Corona)"
+    ],
+    "ratings": {
+      "ca": 89
+    }
   },
   "cohiba-siglo-iii": {
     "id": "cohiba-siglo-iii",
@@ -79647,7 +80079,15 @@
     "brand": "Cohiba",
     "name": "Medio Siglo",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "honey",
+        "cream",
+        "nuts",
+        "leather",
+        "spice",
+        "grass"
+      ],
       "review": [
         "butter",
         "coffee",
@@ -79664,6 +80104,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "honey",
+          "cream",
+          "nuts",
+          "leather",
+          "spice",
+          "grass"
+        ],
+        "text": "Cohiba Medio Siglo(2016) — 4×52 쇼트 로부스토(Siglo VI의 반 길이). CA 89~93: 93(2022) '골든 브라운, 플랫 헤드 트리플 캡' / 91(2017) / 90(2026, 미디엄-풀). 시글로 계열의 꿀·시더·크림·너트 프로필을 짧고 굵게.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24158/name/cohiba-medio-siglo-odd",
+          "https://www.cigaraficionado.com/ratings/26749/name/cohiba-medio-siglo-miscellaneous"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -79699,8 +80158,8 @@
         "title": "Cohiba Medio Siglo (Preproduction)"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -79709,15 +80168,21 @@
     "specs": {
       "length_in": "4.0",
       "ring_gauge": "52",
-      "strength": "Medium",
+      "strength": "medium",
       "factory_vitola": "Medio Siglo",
       "strength_felt": "medium-full",
       "country": "Cuba",
-      "wrapper": "Cuba",
+      "wrapper": "Cuba (Vuelta Abajo)",
       "binder": "Cuba",
-      "filler": "Cuba",
+      "filler": "Cuba (El Laguito)",
       "length": "4 Inches",
       "ring": "52"
+    },
+    "vitolas": [
+      "4″ × 52 (Medio Siglo)"
+    ],
+    "ratings": {
+      "ca": 93
     }
   },
   "cohiba-genios": {
@@ -86225,7 +86690,15 @@
     "brand": "H. Upmann",
     "name": "Magnum 50",
     "notes": {
-      "official": [],
+      "official": [
+        "honey",
+        "caramel",
+        "almond",
+        "tea",
+        "toast",
+        "cedar",
+        "spice"
+      ],
       "review": [
         "cream",
         "woody",
@@ -86237,6 +86710,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "honey",
+          "caramel",
+          "almond",
+          "tea",
+          "toast",
+          "cedar",
+          "spice"
+        ],
+        "text": "H. Upmann Magnum 50(2008) — 6⅛×50. CA 2020: '초콜릿색 래퍼, 풍부한 드로, 꿀·진저스냅 쿠키·카라멜에 블랙티·아몬드가 점점 강해짐 — 복합적이고 맛있음'. 2026 재평가 있음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/22399/name/h-upmann-magnum-50-toro",
+          "https://www.cigaraficionado.com/ratings/27037/name/h-upmann-magnum-50-toro"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -86267,7 +86759,7 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
+    "verified": true,
     "updated": "2026-12-29",
     "seed": {
       "cuban": true,
@@ -86277,9 +86769,13 @@
     "specs": {
       "length_in": "6.3",
       "ring_gauge": "50",
-      "strength": "Light to Medium",
+      "strength": "medium",
       "factory_vitola": "Magnum 50",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [
       "6⅛″ × 50 (Magnum 50 / Double Robusto)"
@@ -86288,7 +86784,10 @@
       "Hoyo de Monterrey Magnum 50",
       "Upmann Magnum 50",
       "업만 매그넘 50"
-    ]
+    ],
+    "ratings": {
+      "ca": 93
+    }
   },
   "h-upmann-magnum-52": {
     "id": "h-upmann-magnum-52",
@@ -89602,12 +90101,40 @@
     "brand": "Cuaba",
     "name": "Exclusivos",
     "notes": {
-      "official": [],
+      "official": [
+        "woody",
+        "cedar",
+        "cocoa",
+        "honey",
+        "cream",
+        "toast",
+        "earth"
+      ],
       "review": [
         "nuts"
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "woody",
+          "cedar",
+          "cocoa",
+          "honey",
+          "cream",
+          "toast",
+          "earth"
+        ],
+        "text": "Cuaba Exclusivos — 1996 브랜드 출범 4종 중 하나, 5¾×46 엑스키시토(양끝 테이퍼 피구라도). 쿠아바 중 가장 크고 가장 마일드. CA 89(미디엄). 리뷰: '부드러운 우디, 허브·은은한 꿀, 토스트 토바코, 우디·달콤한 피니시' / 시더·코코아·라이트 크림 / CigarsLover 85: 코코아, 식물성 향, 단순하고 소박함.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/9658/name/cuaba-exclusivos-figurado",
+          "https://cigars-review.org/Cuaba-Exclusivos.htm",
+          "https://www.cigarslover.com/cuaba-exclusivos/"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -89618,8 +90145,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89628,8 +90155,18 @@
     "specs": {
       "length_in": "5.7",
       "ring_gauge": "46",
-      "strength": "Medium to Full",
-      "factory_vitola": "Exquisitos"
+      "strength": "mild-medium",
+      "factory_vitola": "Exquisitos",
+      "wrapper": "Cuba (Vuelta Abajo)",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
+    },
+    "vitolas": [
+      "5¾″ × 46 (Exquisito, 더블 피구라도)"
+    ],
+    "ratings": {
+      "ca": 89
     }
   },
   "cuaba-tradicionales": {
@@ -99727,12 +100264,35 @@
       "official": [
         "cedar",
         "leather",
-        "pepper",
-        "spice"
+        "sweet",
+        "earth",
+        "nuts",
+        "spice",
+        "cocoa"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "leather",
+          "sweet",
+          "earth",
+          "nuts",
+          "spice",
+          "cocoa"
+        ],
+        "text": "Cohiba C8 2025(General Cigar, 2025.11) — 2021 초판(7¼×54, 에콰도르 수마트라 래퍼)의 두 번째 릴리즈, 새 블렌드. 2018 니카 할라파 래퍼 + 2021 커네티컷 브로드리프 바인더 + 브라질 마타피나·에스텔리·할라파 필러. General Cigar Dominicana 최상급 롤러 2팀만 제작. 공식: '힘이 아니라 포즈(poise), 깊이·균형·조용한 강함'. 개당 $250. 2021 초판 노트: 흙·너트·우드·카라멜·단맛·가벼운 스파이스·페퍼.",
+        "confidence": "medium",
+        "urls": [
+          "https://stogiepress.com/cigar-news-cohiba-announces-second-iteration-of-c8-a-rare-expression-at-250-cigar/",
+          "https://halfwheel.com/general-cigar-co-creates-cohiba-c8-for-u-s-duty-free-market/401990",
+          "https://www.cigarworld.com/news/cohiba-reaches-new-heights-with-c8/amp.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -99745,15 +100305,18 @@
         "text": "Cedar , Leather , Black Pepper , Spice Drink. The Cohiba C8 is a rare, ultra-premium limited edition cigar crafted to embody the pinnacle of modern luxury"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Churchill (7×50), 16개입"
+    ],
     "specs": {
-      "wrapper": "Nicaraguan Jalapa",
-      "binder": "Connecticut Broadleaf",
-      "filler": "Brazilian Mata Fina , Nicaraguan Esteli , Nicaraguan Jalapa",
-      "strength": "medium"
+      "wrapper": "Nicaragua Jalapa (2018 수확)",
+      "binder": "Connecticut Broadleaf (2021)",
+      "filler": "Brazil Mata Fina (2022), Nicaragua Estelí (2021), Nicaragua Jalapa (2022)",
+      "strength": "medium-full",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": []
   },
   "cohiba-us-c8": {
@@ -99762,14 +100325,36 @@
     "name": "C8",
     "notes": {
       "official": [
-        "leather",
-        "sweet",
         "earth",
-        "cedar"
+        "nuts",
+        "woody",
+        "caramel",
+        "sweet",
+        "spice",
+        "pepper"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "nuts",
+          "woody",
+          "caramel",
+          "sweet",
+          "spice",
+          "pepper"
+        ],
+        "text": "Cohiba C8(2021 초판) — 미국 면세점 위주 초한정. 에콰도르 수마트라 래퍼 + 래퍼급 브로드리프 바인더 + 지난 30년 빈티지 필러. 노트: 흙·너트·우드·카라멜·자연 단맛·가벼운 스파이스·페퍼.",
+        "confidence": "high",
+        "urls": [
+          "https://halfwheel.com/general-cigar-co-creates-cohiba-c8-for-u-s-duty-free-market/401990",
+          "https://www.cigarworld.com/news/cohiba-reaches-new-heights-with-c8/amp.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -99782,14 +100367,18 @@
         "text": "Leather , Sweetness , Earth , Cedar Drink. A new luxury Cohiba Cigar for Duty Free & Holiday. A modern and premium alternative seeking the international traveler.\r\n\r\nOur path begins with choosing only the best seeds, soil, leaves and skilled artisans for the making. Next, we hand-select eight tobacco varietals from six of the premier growing regions around the world. These are blended by master cigar makers in a time-honored tradition. There are no shortcuts in creating a masterpiece. Our tobacco is aged in tercios of Royal Palm Bark, and finished in fragrant Spanish Sherry casks. We test for excellence at every step to ensure flawless construction.\r\n\r\nCohiba C8 continues to raise the bar in luxury"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Double Corona (7¼×54)"
+    ],
     "specs": {
-      "wrapper": "Ecuadorian Sumatra",
-      "binder": "Connecticut Broadleaf",
-      "strength": "medium"
+      "wrapper": "Ecuador Sumatra",
+      "binder": "Connecticut Broadleaf (래퍼급)",
+      "strength": "medium-full",
+      "filler": "빈티지 블렌드 (비공개)",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": []
   },
   "cohiba-us-comador": {
@@ -100381,14 +100970,33 @@
     "name": "Spectre 2025",
     "notes": {
       "official": [
-        "cedar",
         "cocoa",
+        "spice",
+        "pepper",
+        "cedar",
         "cream",
-        "spice"
+        "earth"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "spice",
+          "pepper",
+          "cedar",
+          "cream",
+          "earth"
+        ],
+        "text": "Cohiba Spectre 2025 — 7년 숙성 하바나 시드 커네티컷 래퍼, 산안드레스 바인더, 도미니카 마오 크리오요 '98 포함 필러. 개당 $150. 래퍼 향: 코코아 파우더·베이킹 스파이스·블랙페퍼.",
+        "confidence": "medium",
+        "urls": [
+          "https://cigardojo.com/?p=76861"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -100401,14 +101009,18 @@
         "text": "Cedar , Chocolate , Cream , Spice Drink. Like its predecessors, Cohiba Spectre 2025 is built to stand out"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Toro (6×52)"
+    ],
     "specs": {
-      "wrapper": "highlights this cigar, surrounding an exclusive",
-      "binder": "San Andres",
-      "strength": "medium to full"
+      "wrapper": "Havana-seed Connecticut (2017, 7년 숙성)",
+      "binder": "Mexican San Andrés",
+      "strength": "medium-full",
+      "filler": "Dominican Republic Criollo '98 (Mao), Mexican San Andrés, HVA",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": []
   },
   "cohiba-us-weller-cohiba-2021": {
@@ -113292,13 +113904,32 @@
     "name": "Classic",
     "notes": {
       "official": [
-        "cedar",
+        "nuts",
         "spice",
-        "coffee"
+        "earth",
+        "cedar",
+        "sweet"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "spice",
+          "earth",
+          "cedar",
+          "sweet"
+        ],
+        "text": "J.C. Newman Quorum Classic — 오리지널 쿼럼. 공식: 미디엄, 수마트라 선그로운 래퍼 + 니카 바인더·필러. 리테일: 숙성 니카 필러의 스파이스에 선그로운 래퍼의 너티하고 부드러운 미디엄 맛.",
+        "confidence": "high",
+        "urls": [
+          "https://www.jcnewman.com/cigar/quorum/",
+          "https://www.totalwine.com/theme/quorum-cigar"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -113310,16 +113941,16 @@
         "text": "Cedar , Spice , Coffee Available. Learn about Quorum Classic Cigars. Check out reviews and get details on Classic"
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [],
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
       "strength": "medium",
-      "wrapper": "Sumatra Sungrown (Ecuador)",
+      "wrapper": "Ecuador Sumatra Sun Grown",
       "country": "Nicaragua"
     },
-    "updated": "2026-12-18",
+    "updated": "2026-12-29",
     "aliases": []
   },
   "quorum-maduro": {
@@ -113364,11 +113995,35 @@
       "official": [
         "cream",
         "cedar",
-        "vanilla"
+        "vanilla",
+        "nuts",
+        "white_pepper",
+        "butter",
+        "coffee"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "cedar",
+          "vanilla",
+          "nuts",
+          "white_pepper",
+          "butter",
+          "coffee"
+        ],
+        "text": "J.C. Newman Quorum Shade — 번들 밸류 라인(20개 번들), 니카 제조. 공식: 마일드, 에콰도르 커네티컷 셰이드 래퍼 + 수마트라 선그로운 바인더 + 니카 필러. 리테일 노트: 시더·바닐라·크리미 피니시 / 크림·코코아·너트 / 시더·커피·너트·화이트페퍼·버터 피니시 / 크림·화이트페퍼·버터 토스트.",
+        "confidence": "high",
+        "urls": [
+          "https://www.jcnewman.com/cigar/quorum/",
+          "https://cigarworld.com/cigars/quorum/shade",
+          "https://www.holts.com/cigars/bundle-heaven/quorum-shade.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -113380,16 +114035,16 @@
         "text": "Cream , Cedar , Vanilla Available. Learn about Quorum Shade Cigars. Check out reviews and get details on Shade"
       }
     ],
-    "verified": false,
+    "verified": true,
     "vitolas": [],
     "specs": {
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "mild to medium",
+      "binder": "Sumatra Sun Grown",
+      "filler": "Nicaragua",
+      "strength": "mild-medium",
       "wrapper": "Ecuador Connecticut Shade",
       "country": "Nicaragua"
     },
-    "updated": "2026-12-18",
+    "updated": "2026-12-29",
     "aliases": []
   },
   "rebellion-5-oclock-somewhere": {
@@ -116394,14 +117049,35 @@
     "name": "The Griffins",
     "notes": {
       "official": [
+        "nuts",
+        "woody",
         "cream",
-        "citrus",
         "vanilla",
-        "woody"
+        "citrus",
+        "cedar"
       ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "woody",
+          "cream",
+          "vanilla",
+          "citrus",
+          "cedar"
+        ],
+        "text": "The Griffin's Classic — Davidoff 그룹 제조·유통, 도미니카. 에콰도르 커네티컷 셰이드 래퍼 + 도미니카 바인더·필러(시바오 밸리). 마일드-미디엄. 리테일: 너티·우디·크리미, 버터리 래퍼 / 바닐라·시트러스·발사우드·크림. 입문·골프용 부담 없는 다비도프 계열. CA Robusto Tubo 88. Nicaragua 버전은 시더·너트·크림·커피에 스파이스.",
+        "confidence": "high",
+        "urls": [
+          "https://www.neptunecigar.com/cigars/the-griffins-robusto-tubo",
+          "https://www.cigarcentury.com/en/cigars/the-griffins-classic-no-300",
+          "https://www.cigarsinternational.com/product/the-griffins/GRA-PM-1009.html"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -116414,15 +117090,26 @@
         "text": "Creamy , Citrus , Vanilla , Wood Available. Learn about The Griffin's The Griffin's Cigars. Check out reviews and get details on The Griffin's"
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Robusto (5×50)",
+      "No.300 Lonsdale (6¼×43)",
+      "No.500 Corona (5×43)",
+      "Toro",
+      "Perfecto"
+    ],
     "specs": {
-      "binder": ", with a papery Connecticut shade",
-      "filler": "and",
-      "strength": "mild to medium"
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic (Cibao Valley)",
+      "strength": "mild-medium",
+      "wrapper": "Ecuador Connecticut Shade",
+      "country": "Dominican Republic"
     },
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-29",
+    "aliases": [],
+    "ratings": {
+      "ca": 88
+    }
   },
   "trader-jacks-midnight": {
     "id": "trader-jacks-midnight",
@@ -117736,12 +118423,15 @@
     "notes": {
       "official": [
         "cedar",
-        "vanilla",
+        "leather",
         "caramel",
-        "cream",
-        "almond",
-        "white_pepper",
-        "honey"
+        "dried_fruit",
+        "pepper",
+        "nuts",
+        "vanilla",
+        "cherry",
+        "coffee",
+        "cream"
       ],
       "review": [
         "vanilla",
@@ -117754,6 +118444,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "leather",
+          "caramel",
+          "dried_fruit",
+          "pepper",
+          "nuts",
+          "vanilla",
+          "cherry",
+          "coffee",
+          "cream"
+        ],
+        "text": "Atabey — Selected Tobacco(Nelson Alfonso, 쿠반 Behike 브랜딩 담당자) 코스타리카 Tabacos de Costa Rica 제조 초프리미엄($20~36). 블렌드 비공개, 페루 리게로 포함, 에콰도르 셰이드 또는 하바노 래퍼. 마스터 블렌더 노트: 달콤한 시더·다크 프루트·카라멜·가죽·마라스키노 체리·그레이엄·카페콘레체·바닐라. 리테일: 시더·가죽·카라멜, 자두·페퍼·솔티드 너트. CA Dioses 89: 크리미, 바닐라·아몬드·시더, 오렌지필·넛맥·시나몬, 카페오레 피니시. Cigar Authority Spiritus 100점.",
+        "confidence": "medium",
+        "urls": [
+          "https://cigarcountry.com/brand/atabey-cigars/",
+          "https://www.cigaraficionado.com/ratings/27200/name/atabey-dioses",
+          "https://www.cigarking.com/atabey-1"
+        ]
+      },
       {
         "source": "official:united-cigars/cigarcountry",
         "vitola": "",
@@ -117809,27 +118522,23 @@
     ],
     "verified": true,
     "vitolas": [
-      "Hechizos 4x40",
-      "Idolos 4x55",
-      "Divinos 4 2/5x50",
-      "Brujos 5x52",
-      "Sabios 5 1/4x52",
-      "Delirios 5 3/4x55",
-      "Duendes 6 1/8x54 (Torpedo; Tubos 2024)",
-      "Ritos 6 1/8x55",
-      "Misticos 6 3/4x56",
-      "Benditos 7 1/4x58",
-      "Spiritus 7 1/2x40 (Lancero)",
-      "Dioses 8x50 (10-Year Extra Aged LE 2023도 있음)"
+      "Brujos (4⅞×52)",
+      "Divinos (4½×50)",
+      "Delirios (5¾×55)",
+      "Duendes (6×54)",
+      "Misticos (6¾×56)",
+      "Ritos (6⅛×55)",
+      "Spiritus (7½×40)",
+      "Dioses (8×50)"
     ],
     "specs": {
-      "wrapper": "Ecuador Connecticut Shade (aged)",
-      "binder": "Dominican Republic",
-      "filler": "Peru, Nicaragua (undisclosed)",
+      "wrapper": "Ecuador Connecticut Shade / Ecuador Habano (사이즈별)",
+      "binder": "비공개 (Dioses: Dominican Republic)",
+      "filler": "비공개 — Peru ligero 포함 (Dioses: Nicaragua, Peru)",
       "country": "Costa Rica",
-      "strength": "mild-medium"
+      "strength": "medium"
     },
-    "updated": "2026-12-21",
+    "updated": "2026-12-29",
     "aliases": [
       "Atabey Duendes",
       "Atabey Ritos",
@@ -117849,10 +118558,7 @@
       "cuban": false
     },
     "ratings": {
-      "ca": {
-        "score": 89,
-        "url": "https://www.cigaraficionado.com/ratings/27200/name/atabey-dioses"
-      }
+      "ca": 89
     }
   },
   "angelenos": {
@@ -122744,9 +123450,11 @@
     "name": "Natural",
     "notes": {
       "official": [
-        "earth",
-        "woody",
-        "spice"
+        "pepper",
+        "spice",
+        "cedar",
+        "coffee",
+        "cream"
       ],
       "review": [
         "floral",
@@ -122756,6 +123464,24 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "pepper",
+          "spice",
+          "cedar",
+          "coffee",
+          "cream"
+        ],
+        "text": "Cuban Rounds Natural — 코이바 밴드를 닮은 니카라과 번들 밸류(20개 $40~50). 니카 콜로라도/하바노 래퍼 + 니카 쇼트필러(쿠바 시드 숙성). 리테일: 스파이시·페퍼리 / 페퍼·스파이스·커피·시더, 미디엄-풀 / 시더·스파이스·크림, 미디엄. Maduro·Connecticut 버전도 있음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigarsinternational.com/p/cuban-rounds-natural-cigars/1498632/",
+          "https://www.cigars.com/item/cuban-rounds/torpedo-natural/CUBRTO.html",
+          "https://www.gothamcigars.com/cuban-rounds-natural-robusto"
+        ]
+      },
       {
         "source": "shop:famous-smoke",
         "vitola": "",
@@ -122786,27 +123512,26 @@
         ]
       }
     ],
-    "verified": false,
+    "verified": true,
     "seed": {
       "cuban": false,
       "suggested": true
     },
     "specs": {
-      "wrapper": "Nicaragua Habano",
+      "wrapper": "Nicaragua Habano (Colorado)",
       "binder": "Nicaragua",
-      "filler": "Nicaragua (short filler, Cuban-seed)",
+      "filler": "Nicaragua (쿠바 시드, 쇼트필러 믹스)",
       "country": "Nicaragua",
       "strength": "medium"
     },
     "vitolas": [
-      "Petite Corona 4x40",
-      "Robusto 5x50",
-      "Toro 6x50",
-      "Churchill 7x48",
-      "Torpedo 6x52",
-      "Toro Gordo 6x60"
+      "Robusto (5×50)",
+      "Toro (6×50)",
+      "Torpedo (6×52)",
+      "Churchill (7×48)",
+      "Petite Corona"
     ],
-    "updated": "2026-12-15",
+    "updated": "2026-12-29",
     "aliases": [
       "Cuban Rounds Petite Corona",
       "CUBAN ROUNDS"
