@@ -9630,10 +9630,44 @@
     "brand": "My Father",
     "name": "Blue",
     "notes": {
-      "official": [],
+      "official": [
+        "almond",
+        "cocoa",
+        "vanilla",
+        "earth",
+        "woody",
+        "coffee",
+        "cinnamon",
+        "clove",
+        "nuts",
+        "bread"
+      ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "almond",
+          "cocoa",
+          "vanilla",
+          "earth",
+          "woody",
+          "coffee",
+          "cinnamon",
+          "clove",
+          "nuts",
+          "bread"
+        ],
+        "text": "My Father Blue(2025) — 가르시아 가문의 첫 온두라스 제조 My Father. 커네티컷 브로드리프 래퍼 + 온두라스 바인더·필러, 박스프레스, 미디엄. CA Robusto 91(2025): '토스티드 아몬드·코코아 파우더·스위트 허브·바닐라, 다소 드라이한 피니시'; Toro 90: 흙·헤이즐넛, 스위트 우드·호두 → 커피빈 피니시; Petit Robusto: 탱기 우디, 클로브·시나몬·사사프라스, 펌퍼니켈; Toro Gordo 91(2026): 초콜릿·진저·코코넛·우드 / 88(2025). (My Father Connecticut과 별개 라인)",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/26397/name/my-father-blue-robusto",
+          "https://www.cigaraficionado.com/ratings/26324/name/my-father-blue-toro-toro",
+          "https://www.cigaraficionado.com/ratings/26741/name/my-father-blue-toro-gordo-grande"
+        ]
+      },
       {
         "source": "official:myfather",
         "vitola": "",
@@ -9641,26 +9675,36 @@
         "text": "Petit Robusto 4 1/2 X 50 Price - 86.00 Robusto 5 1/4 X 52 Price - 94.00 Toro 6 X 54 Price - 91.75 Toro Gordo 6 X 60 Price - 91.75 Wrapper – CT Broadleaf Rosado | Binder – Honduras | Filler – Honduras | Handcrafted in Honduras Designed for people whose palate craves something special."
       }
     ],
-    "verified": false,
-    "vitolas": [],
+    "verified": true,
+    "vitolas": [
+      "Petit Robusto",
+      "Robusto (5¼×52)",
+      "Toro (6×54)",
+      "Toro Gordo (6×60)"
+    ],
     "specs": {
-      "wrapper": "CT Broadleaf Rosado",
+      "wrapper": "USA Connecticut Broadleaf",
       "binder": "Honduras",
-      "strength": "Medium to full-bodied",
+      "strength": "medium",
       "vitolas": [
         "Toro 6x54",
         "Toro Gordo 6x60",
         "Petit Robusto 41/2x50"
-      ]
+      ],
+      "filler": "Honduras",
+      "country": "Honduras (Garcia 가문 온두라스 공장)"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-29",
     "aliases": [
       "Blue Honduras",
       "my father blue"
     ],
     "legacy_ids": [
       "my-father-blue-honduras"
-    ]
+    ],
+    "ratings": {
+      "ca": 91
+    }
   },
   "my-father-connecticut": {
     "id": "my-father-connecticut",
@@ -25890,10 +25934,16 @@
     "name": "The Judge",
     "notes": {
       "official": [
-        "cedar",
+        "cocoa",
+        "caramel",
         "nuts",
-        "earth",
-        "leather"
+        "pepper",
+        "toast",
+        "dark_chocolate",
+        "woody",
+        "leather",
+        "cherry",
+        "spice"
       ],
       "review": [
         "white_pepper",
@@ -25914,6 +25964,29 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "caramel",
+          "nuts",
+          "pepper",
+          "toast",
+          "dark_chocolate",
+          "woody",
+          "leather",
+          "cherry",
+          "spice"
+        ],
+        "text": "My Father The Judge(2016) — 오리지널 My Father보다 풀바디로 만든 짧고 두꺼운 소프트 박스프레스. Grand Robusto CA 98 **2024 Cigar of the Year**; 93 **2017 Top25**·**2021 Top25 #17**: '초콜릿 바 같은 외형과 맛 — 초콜릿·카라멜·피넛에 레드페퍼 플레이크'; 2023: 코코아·카라멜·너트, 레드페퍼, 토스티 피니시; 2024 94: '달콤·풍부, 토스트·우드, 큰 너티 피니시'; 2017: 초콜릿·진저스냅·아몬드. Toro Fino 89(스모키·피티·솔티), Corona Gorda 87(가죽·블랙체리, 풀바디).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/top25cigar/my-father-the-judge-grand-robusto-2024",
+          "https://www.cigaraficionado.com/ratings/23414/name/my-father-the-judge-grand-robusto",
+          "https://www.cigaraficionado.com/ratings/24275/name/my-father-the-judge-grand-robusto-grande"
+        ]
+      },
       {
         "source": "review:dojo",
         "vitola": "6″ × 56 Toro",
@@ -25968,25 +26041,29 @@
         "text": "The My Father The Judge cigar received a 98-point rating and was named the #1 Cigar of 2024 by Cigar Aficionado . Smoking a premium cigar may sometimes feel like a guilty pleasure, but there’s nothing criminal about enjoying one of the new My Father The Judge cigars whenever you like. The heart and soul of their empire, the Garcia family’s My Father brand—which also includes the Bijou 1922 and Connecticut—is consistently ranked among the best of the best in the court of public opinion. Building on the core My Father recipe, which is comprised of an array of high-quality, multi-faceted tobaccos from their three Nicaraguan farms, the Garcias have expanded the line without diminishing its stature. Through the judicious application of a sultry Ecuadorian Sumatra wrapper covering dual Corojo and Criollo binders, the strength is elevated without losing any of the cigar’s signature complexity or character. Imposing without being overwhelming, each box-pressed My Father The Judge vitola commands the aficionado’s senses the moment it is in hand. Solid yet with just the right amount of softness, the cigar’s body sits heavy beneath the ornate double bands, flawless and aromatic with cedar. A perfect draw greets the smoker and encourages them to approach with a steady flame before the smoke erupts into an eloquent profile of toasted walnut, leather, coffee, and nutmeg . Merciful hints of sweet cream and bright citrus keep the palate balanced during the second third of the cigar, before a final judgment of espresso, black pepper, and meaty char is delivered in the slow-burning conclusion. Grab a few singles or even a box of 23 of these exceptional smokes, and judge for yourself if they live up to the reputation established by the rest of the My Father line. We think you will find that the My Father The Judge is worthy of the highest respect—a true defender of excellent taste and complete smoking satisfaction."
       }
     ],
-    "verified": false,
+    "verified": true,
     "ratings": {
       "dojo": {
         "score": 86,
         "url": "https://cigardojo.com/2018/03/my-father-the-judge-toro/"
-      }
+      },
+      "ca": 98
     },
     "vitolas": [
-      "6″ × 56 Toro"
+      "Grand Robusto (5×60)",
+      "Toro Fino (6×52)",
+      "Corona Gorda (5⅝×46)"
     ],
     "specs": {
       "vitola": "6″ × 56 Toro",
-      "wrapper": "Ecuadorian Sumatra Oscuro",
-      "filler": "Nicaraguan (García Farms)",
+      "wrapper": "Ecuador Sumatra (dark)",
+      "filler": "Nicaragua (가르시아 가문 3개 농장)",
       "factory": "My Father Cigars S.A. (Nicaragua) Production: Regular Production",
-      "binder": "Nicaraguan",
-      "strength": "full"
+      "binder": "Nicaragua Corojo + Criollo (더블 바인더)",
+      "strength": "medium-full",
+      "country": "Nicaragua (My Father Cigars S.A.)"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
@@ -41007,7 +41084,14 @@
     "name": "Amazon Basin",
     "notes": {
       "official": [
-        "earth"
+        "earth",
+        "dried_fruit",
+        "pepper",
+        "citrus",
+        "floral",
+        "woody",
+        "vanilla",
+        "sweet"
       ],
       "review": [
         "earth",
@@ -41017,6 +41101,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "dried_fruit",
+          "pepper",
+          "citrus",
+          "floral",
+          "woody",
+          "vanilla",
+          "sweet"
+        ],
+        "text": "CAO Amazon Basin(2014, 한정 재발매) — 아마존 열대우림에서 3년에 한 번 수확해 카누로 운반하는 브라질 브라간사 담배가 필러의 40%. 담배 줄기로 감은 독특한 밴드. CA 86(2017): '흙내에 레몬필·유칼립투스, 퍼퓸 피니시'; halfwheel: 건포도 단맛, 레트로헤일에 블랙페퍼; CigarsLover 90: '강렬하고 충만'; Robert Graham: 밝은 단맛·꽃향 → 우디·오크 바닐라. 2023·2026 Extra Añejo(2년 숙성) 재출시.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/19575/name/cao-amazon-basin-toro",
+          "https://halfwheel.com/cao-amazon-basin/88658/",
+          "https://www.cigaraficionado.com/article/cao-amazon-basin-extra-anejo-returns-for-second-run"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -41037,18 +41142,26 @@
         "text": "The CAO Amazon Basin is one of the most sought-after limited releases from CAO—a cigar as rare and exotic as the rainforest from which it was born. Debuting in 2014 as a limited-edition cigar, its popularity has led to several subsequent releases. Now, CAO is thrilled to present this special blend in a 6” x 52 Toro edition for 2025 and 2026 . At the heart of this blend lies the rare Bragança tobacco, cultivated deep within a remote region of the Amazon Rainforest . Grown on pristine tropical soil and harvested only once every three years, this leaf is organically grown and truly unique in flavor. The tobacco plants are spaced further apart than normal—about a full yard according to General Cigar Co.—and once harvested, the leaves are rolled into tubes called carottes for six months of aging. Legend has it that the tobacco is then transported out of the rainforest via canoes—a logistical challenge as wild and untamed as the jungle itself. To complement the Bragança’s earthy richness, CAO masterfully layers in tobaccos from five different countries, finishing the cigar with a dark, oily Ecuadorian Sumatra wrapper. The result is a bold, earthy, and complex smoke brimming with natural sweetness, deep spice, and rustic character—unlike anything else in the world of premium cigars. The packaging is as distinctive as the cigar itself, featuring coiled tobacco in place of a traditional paper band, and rustic-inspired boxes. Limited in production and extraordinary in taste, CAO Amazon Basin is a must-have for enthusiasts seeking a one-of-a-kind smoking experience. Untamed, rare, and exotic, this cigar won’t stay in stock long—secure yours before it disappears back into the jungle."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Toro (6×52)",
+      "Daggers (소형, 2025~)",
+      "Extra Añejo (2년 숙성 한정)"
+    ],
     "specs": {
-      "wrapper": "Ecuadorian Sumatra",
-      "binder": "Nicaraguan",
-      "filler": "Brazilian Braganca , Colombian , Dominican",
-      "strength": "medium to full"
+      "wrapper": "Ecuador Sumatra (고프라이밍 리게로)",
+      "binder": "Nicaragua",
+      "filler": "Brazil Bragança (약 40%), Colombia, Dominican Republic (+Nicaragua)",
+      "strength": "medium-full",
+      "country": "Nicaragua (STG Estelí)"
+    },
+    "ratings": {
+      "ca": 86
     }
   },
   "cao-america": {
@@ -41057,14 +41170,39 @@
     "name": "America",
     "notes": {
       "official": [
-        "cream",
-        "oak"
+        "cedar",
+        "dark_chocolate",
+        "sweet",
+        "woody",
+        "coffee",
+        "leather",
+        "floral"
       ],
       "review": [
         "spice"
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "dark_chocolate",
+          "sweet",
+          "woody",
+          "coffee",
+          "leather",
+          "floral"
+        ],
+        "text": "CAO America(2007) — 미국산 커네티컷 브로드리프와 셰이드 두 장을 핀스트라이프(바버폴)로 감은 애국 테마 시가. 브라질 바인더 + 도미니카·이탈리아·니카·미국 필러. CA Potomac 92(공식 홍보)/2011: '로스트 미트·스위트 시더·초콜릿'; Monument 90(2022)/88. Holt's: 셰이드 래퍼가 얇아 바버폴치고 맛 변화는 완만. $7~10.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/15196/name/c-a-o-america-potomac-robusto",
+          "https://www.cigaraficionado.com/ratings/23713/name/cao-america-monument",
+          "https://halfwheel.com/cao-america-250th-anniversary/474427/"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -41083,17 +41221,27 @@
         "text": "A tribute to the good ole red, white, and blue, CAO America is a unique dual-wrapped cigar which smokes like a dream. Just as America is called a melting pot, so is CAO America. An extremely unique blend of filler tobacco from Nicaragua and the Dominican Republic is paired with tobaccos from Italy as well as America. A spicy Brazilian binder holds it all together. Just as one-of-a-kind as the filler blend is the wrapper. A dual wrapper of Connecticut shade as well as Connecticut broadleaf maduro are utilized to create a barber pole effect. While most list this cigar as a medium-to-full-bodied cigar, the few that we have smoked have resided closer to the medium end of that range. (Shop other CAO Cigars ) CAO America has a beautiful band with an American flag design and a secondary blue and gold band around the foot accented with stars and the eagle seal of America. As striking as this presentation is, what really sticks out is the striped effect the two distinct wrapper leaves give. Mostly visible is the dark and toothy Connecticut broadleaf maduro with a small stripe of the pale and smooth Connecticut shade poking through. CAO America is one of those cigars that builds in strength as you smoke it. On first light we were surprised at the mild but flavorful smoke, but were wondering about how this was listed as medium-full everywhere. The more we puffed, the more we understood. Each draw builds on the last until it hits a crescendo of medium-full-bodied smoke. Burn was perfect, the draw was only slightly tight, but that is to be expected of a cigar with a double wrapper and a thick binder such as this one. It never once distracted from the wonderful taste, and in fact cooled the smoke down to an incredibly tasty level. CAO America is a cigar that will make you want to stand up and salute. A unique looking cigar, with a special blend and a fantastic full flavor. Perfect cigar for an all-American BBQ or a great steak dinner. Other great cigars to try on CAO's hop around the world are their Italia and Brazilia lines. Shop other CAO Cigars:"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Potomac (5×56 Robusto)",
+      "Monument (6¼×54 Pirámide)",
+      "Landmark (6×60)",
+      "Constitution"
+    ],
     "specs": {
-      "wrapper": "Connecticut",
-      "filler": "Dominican , Italian , Nicaraguan , American",
-      "strength": "medium"
+      "wrapper": "USA Connecticut Broadleaf + Connecticut Shade (바버폴)",
+      "filler": "Dominican Republic, Italy, Nicaragua, USA",
+      "strength": "medium",
+      "binder": "Brazil",
+      "country": "Honduras → Nicaragua (STG Estelí)"
+    },
+    "ratings": {
+      "ca": 92
     }
   },
   "cao-arcana-thunder-smoke": {
@@ -41219,9 +41367,13 @@
     "notes": {
       "official": [
         "earth",
+        "leather",
         "nuts",
+        "toast",
         "floral",
-        "bread"
+        "coffee",
+        "sweet",
+        "cocoa"
       ],
       "review": [
         "earth",
@@ -41231,6 +41383,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "leather",
+          "nuts",
+          "toast",
+          "floral",
+          "coffee",
+          "sweet",
+          "cocoa"
+        ],
+        "text": "CAO Brazilia(2001) — 브라질 바이아 마타피나 래퍼 + 니카 바인더·필러, CAO 대표 라인. CA Samba 91(2002): '복합적 — 흙·꽃향에 토스티·너티, 풀바디, 긴 토스티 피니시'; Gol! 88: 가죽·호두, 점점 강해짐; Box Press 90, Corcovado 90. 리테일: 다크 커피·가죽·무스코바도 설탕 단맛. 마타피나 특유의 자연 단맛과 흙내.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/5347/name/c-a-o-brazilia-samba-figurado",
+          "https://www.cigaraficionado.com/ratings/7699/name/c-a-o-brazilia-gol-robusto",
+          "https://CigarsInternational.com/mmao/cao-brazilia-gol/2011262/"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -41254,18 +41427,30 @@
         "text": "The CAO Brazilia cigar was not the first cigar from the Ozengers, a family that got its start in the tobacco business making pipes and humidors. But it was the one that vaulted the CAO company into a major player in the years after the Cigar Boom, a position they hold to this day. For the Brazilia, CAO partnered with the Toraño family to create something special; a cigar with a dark and spicy Arapiraca wrapper from Brazil to encircle the filler and binder from Nicaragua. This blend has been rated as high as 91 by Cigar Aficionado . Even the band on the cigar is a tribute to its origins, with the Brazilian flag and the 'Handmade designation written in Portuguese: 'Feito á mão'. As if to signify its unusual character, the smooth and finely veined Arapiraca leaf exudes a unique, earthy and phenolic, almost medicinal, aroma. The cigar is soft without being spongy, but the draw after sniping the large cap is nice and firm. A testament to talented torcedors. Not content to be ordinary, the CAO Brazilia starts with a bang as soon as it is lit, offering up coffee and black pepper . This settles after the first inch, but some additional spiciness is added for the second half, including hints of clove as the flavor develops. The CAO Brazilia is certainly a full-flavored cigar , but the strength is not so potent that inexperienced smokers should stay away, as long as they remember to eat well first. A strong cup of coffee or an icy rum and Coke pair marvelously with this cigar. You can find more of the Brazilian magic in the Le Vieja Habana Brazilian Maduro."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Gol! (5×56)",
+      "Samba (6¼×54 Torpedo)",
+      "Lambada",
+      "Corcovado (4¼×60)",
+      "Amazon (6×60)",
+      "Box Press (5½×55)",
+      "Piranha (4⅜×38)"
+    ],
     "specs": {
-      "wrapper": "Brazilian Arapiraca",
-      "binder": "Nicaraguan",
-      "filler": "Nicaraguan",
-      "strength": "medium to full"
+      "wrapper": "Brazil Mata Fina (Bahia)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "medium-full",
+      "country": "Honduras (현 Nicaragua)"
+    },
+    "ratings": {
+      "ca": 91
     }
   },
   "cao-cameroon": {
@@ -42124,9 +42309,13 @@
     "name": "Maduro",
     "notes": {
       "official": [
-        "bread",
+        "espresso",
+        "honey",
+        "pepper",
+        "mineral",
         "cocoa",
-        "pepper"
+        "sweet",
+        "earth"
       ],
       "review": [
         "cocoa",
@@ -42138,6 +42327,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "espresso",
+          "honey",
+          "pepper",
+          "mineral",
+          "cocoa",
+          "sweet",
+          "earth"
+        ],
+        "text": "CAO L'Anniversaire Maduro(1998, 창립 30주년) — 최초의 박스프레스 시가 중 하나, 3중 발효 커네티컷 브로드리프 래퍼. CA 90(1999 Aristocrat): '에스프레소·꿀에 스틸 같은 저류, 페퍼리하고 풍부'; Cigar Insider 1998 Top10 #8. 마두로 중 처음으로 90+ 받은 축에 속함. 현 CAO Maduro 로 판매, 니카 제조.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/7072/name/c-a-o-l-anniversaire-1968-1998-maduro-aristocrat-a",
+          "https://cigarsinternational.com/p/cao-lanniversaire-maduro-cigars/1410671/",
+          "https://mikescigars.com/brands/cao-maduro?country=53"
+        ]
+      },
       {
         "source": "official:stg",
         "vitola": "",
@@ -42162,16 +42371,31 @@
         "text": "CAO Maduro is one of the finest cigar offerings from tobacco giant CAO in Nicaragua. Born in the 90s and still going strong, CAO Maduro continues to reunite cigar freaks everywhere with the classic, elegant maduro taste from the cigars of old. This gorgeous black beauty has a hearty blend of Dominican and Nicaraguan fillers, an Ecuadorian binder, and a beautiful triple-fermented Connecticut broadleaf maduro wrapper. (Shop other CAO Cigars ) When it comes to an old-school maduro flavor profile, CAO Maduro is tough to beat. Beginning with rich chocolate and coffee notes, CAO Maduro progresses with nuances of white pepper, earth, and raw tobacco. The finish is long and spicy, and the cigar gains strength as it's smoked. If you haven't tried CAO Maduro, yet, love maduro cigars, you're missing out. Very few specialty blends from the 90s have survived to see today's market, yet CAO Maduro keeps impressing connoisseurs everywhere, old and new. It pairs well with coffee as a morning smoke or port wine as a relaxing cigar before bed. Similar cigars include Punch Maduro and Hoyo de Monterrey Maduro. CAO Maduro captures the true essence of what a maduro cigar should be. Shop other CAO Cigars:"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
     },
-    "vitolas": [],
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro",
+      "Belicoso",
+      "Aristocrat (8¾×48)"
+    ],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium to full"
+      "filler": "Nicaragua (+Dominican)",
+      "strength": "medium-full",
+      "wrapper": "USA Connecticut Broadleaf (3중 발효)",
+      "binder": "Ecuador",
+      "country": "Nicaragua (구 Costa Rica)"
+    },
+    "aliases": [
+      "cao maduro l'anniversaire",
+      "l'anniversaire maduro"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "cao-margaritaville": {
@@ -60946,15 +61170,66 @@
     "brand": "La Aurora",
     "name": "Connecticut 1987",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "leather",
+        "cocoa",
+        "nuts",
+        "floral",
+        "almond",
+        "citrus",
+        "mineral",
+        "earth",
+        "toast"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "leather",
+          "cocoa",
+          "nuts",
+          "floral",
+          "almond",
+          "citrus",
+          "mineral",
+          "earth",
+          "toast"
+        ],
+        "text": "La Aurora 1987 Connecticut(2016, Time Capsule/Original Blend 시리즈) — 라 아우로라가 1987년 처음 커네티컷 셰이드 래퍼를 쓴 것을 기념. 공식 노트: '시더우드·가죽이 주 아로마, 커네티컷 래퍼가 코코아 노트를 주고 끝은 매우 너티'. CA Robusto 88(2023): '꽃향에 아몬드·미네랄·시트러스, 흙 피니시'; Churchill 90(2026): '멜바 토스트·오렌지 크림시클·시더'; 86(2020). $6~9 가성비 도미니칸 커네티컷.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24282/name/la-aurora-1987-connecticut-robusto-robusto",
+          "https://www.cigarsinternational.com/product/la-aurora-1987-connecticut/LAR-PM.html?tab=review-tab",
+          "https://cigarworld.com/cigars/review/outstanding-connecticut"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Ecuador (공식) / Dominican Corojo·Cameroon (리테일 표기 혼재)",
+      "filler": "Dominican Republic (Cibao), Nicaragua, Peru",
+      "country": "Dominican Republic",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (5¾×54)",
+      "Churchill (7×47)",
+      "Gran Toro (6×58)"
+    ],
+    "ratings": {
+      "ca": 90
     }
   },
   "la-aurora-corojo-1962": {
@@ -67204,19 +67479,53 @@
     "brand": "Oliva",
     "name": "Black Swan",
     "notes": {
-      "official": [],
+      "official": [
+        "pepper",
+        "sweet",
+        "spice",
+        "cream",
+        "cedar",
+        "cocoa",
+        "earth"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "pepper",
+          "sweet",
+          "spice",
+          "cream",
+          "cedar",
+          "cocoa",
+          "earth"
+        ],
+        "text": "Oliva Black Swan — 어둡고 오일리한 커네티컷 브로드리프 래퍼 수급이 제한적이라 시즌 한정 출시. 에콰도르 바인더 + 니카 필러, 풀 스트렝스. 유저 노트(Neptune): 페퍼·단맛·스파이시·크리미·시더. CA 공식 평가 기록 없음.",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/oliva-black-swan"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "aliases": [
       "Olivia Black Swan"
-    ]
+    ],
+    "specs": {
+      "wrapper": "USA Connecticut Broadleaf (dark, oily)",
+      "binder": "Ecuador",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
+    }
   },
   "oliva-serie-g-maduro": {
     "id": "oliva-serie-g-maduro",
@@ -68051,7 +68360,16 @@
     "brand": "Oscar Valladares",
     "name": "Super Fly Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "cream",
+        "nuts",
+        "sweet",
+        "spice",
+        "tobacco",
+        "citrus",
+        "leather"
+      ],
       "review": [
         "sweet",
         "tea",
@@ -68072,6 +68390,27 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "cream",
+          "nuts",
+          "sweet",
+          "spice",
+          "tobacco",
+          "citrus",
+          "leather"
+        ],
+        "text": "Oscar Valladares Super Fly Connecticut(2019 IPCPR, 70년대 테마) — 원조 Super Fly(산안드레스)의 부드럽고 크리미한 버전. 온두라스산 커네티컷 시드 래퍼 + 온두라스 바인더 + 온두라스·니카·도미니카 필러. 공식: '크리미 시더·토스티드 너트·은은한 단맛·힌트 스파이스'. CA Corona 86(2022); halfwheel 90(아로마는 달콤한 과일, 실제 맛은 다름); Cigar Dojo는 '균형을 못 찾은 프로필'로 혹평. 참고 원조 Super Fly: Super Toro 90, Super Corona 91.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/23474/name/oscar-valladares-super-fly-connecticut-corona-corona",
+          "https://cigar-coop.com/2021/01/cigar-review-oscar-valladares-super-fly-connecticut-super-corona.html",
+          "https://halfwheel.com/oscar-valladares-super-fly-connecticut-corona/454214/"
+        ]
+      },
       {
         "source": "review:halfwheel",
         "vitola": "",
@@ -68098,19 +68437,28 @@
         "title": "Oscar Valladares Super Fly Connecticut Corona"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-24",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "specs": {
-      "country": "Honduras",
-      "wrapper": "Honduras (Connecticut-seed)",
+      "country": "Honduras (Oscar Valladares Tobacco & Co.)",
+      "wrapper": "Honduras Connecticut-seed",
       "binder": "Honduras",
-      "filler": "Dominican Republic, Honduras & Nicaragua",
+      "filler": "Honduras, Nicaragua, Dominican Republic",
       "length": "5 1/4 Inches",
-      "ring": "45"
+      "ring": "45",
+      "strength": "medium"
+    },
+    "vitolas": [
+      "Super Corona (5¼×45)",
+      "Super Toro (6×54)",
+      "Super Gordo"
+    ],
+    "ratings": {
+      "ca": 86
     }
   },
   "oscar-valladares-super-fly-maduro": {
@@ -68518,16 +68866,58 @@
     "brand": "Padilla",
     "name": "La Terraza Connecticut",
     "notes": {
-      "official": [],
+      "official": [
+        "cream",
+        "cedar",
+        "leather",
+        "spice",
+        "coffee",
+        "nuts",
+        "pepper"
+      ],
       "review": []
     },
-    "note_sources": [],
-    "verified": false,
-    "updated": "2026-10-06",
+    "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "cedar",
+          "leather",
+          "spice",
+          "coffee",
+          "nuts",
+          "pepper"
+        ],
+        "text": "Padilla La Terraza Connecticut — 헤밍웨이가 배를 대던 쿠바 어촌 La Terraza 헌정, Ernesto Padilla의 밸류 라인(개당 $3~4). 골든 커네티컷 셰이드 래퍼 + 니카 바인더·필러. Neptune: '풍부하고 크리미, 시더 힌트'; CigarPage: 가죽·스파이스·크림; Holt's: 시더·커피빈·페퍼·베이킹 스파이스, 멜로우·너티. CA 평가 없음(별개 Padilla Connecticut Churchill 90, Double Toro 89).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/padilla-la-terraza-connecticut",
+          "https://www.holts.com/clearance/padilla-la-terraza-connecticut.html",
+          "https://www.cigarpage.com/la_aroma_de_cuba-padilla.html?mode=list"
+        ]
+      }
+    ],
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
-    }
+    },
+    "specs": {
+      "wrapper": "Connecticut Shade (USA 표기; 리테일 혼재)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua / Honduras (리테일 표기 혼재)",
+      "strength": "mild-medium"
+    },
+    "vitolas": [
+      "Robusto (5×50)",
+      "Toro (6×50)",
+      "Toro Gordo (6×60)",
+      "Churchill (7×50)"
+    ]
   },
   "padilla-la-terraza-maduro": {
     "id": "padilla-la-terraza-maduro",
@@ -68550,10 +68940,38 @@
     "brand": "Padilla",
     "name": "Reserva",
     "notes": {
-      "official": [],
+      "official": [
+        "cedar",
+        "woody",
+        "honey",
+        "citrus",
+        "sweet",
+        "leather",
+        "spice"
+      ],
       "review": []
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "woody",
+          "honey",
+          "citrus",
+          "sweet",
+          "leather",
+          "spice"
+        ],
+        "text": "Padilla Reserva(2012, Oliva 제조) — Ernesto Padilla가 할인 유통으로 가치 훼손된 라인들을 정리한 뒤 낸 재정비 블렌드. 에콰도르 하바노 래퍼 + 니카 3대 산지 필러. Toro CA 93 **2014 Top25 #12**: '풍부하고 균형 잡힘, 우드·시더 구조에 캔디드 오렌지필·허니가 입에 달라붙음'; Short Robusto: 육감적 질감, 히코리·BBQ 소스의 새콤달콤함. 자매 Reserva Maduro(산안드레스) 88: 로스트 너트·카카오.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/17764/name/padilla-reserva-toro",
+          "https://www.cigaraficionado.com/ratings/17356/name/padilla-reserva-toro-toro",
+          "https://www.cigaraficionado.com/ratings/18540/name/padilla-reserva-short-robusto-odd"
+        ]
+      },
       {
         "source": "shop:cigarplace",
         "vitola": "",
@@ -68561,11 +68979,26 @@
         "text": "The Padilla Reserva Habano cigar is hereby serving notice that Ernesto Padilla is back. Back big. Now that you think about it, you really haven't noticed many Padillas around lately, have you? Strange at it may sound for brand with a plethora of 90-plus ratings, this was by design. Ernesto wanted to get back to his roots as a boutique cigar maker so he discontinued a number of his too-big-to-fail frontmarks, hid away in what was probably a really cool and inspirational man-cave, and came out bearing the Padilla Reserva line. The Habano version is graced with an sleek Ecuadorian wrapper laid over a triple threat of Nicaraguan fillers from Esteli, Jalapa, and Condega. Picking right up where he left off, Padilla has another winner in the Reserva Habano cigar. With a complexity that rivals some of his previous smokes and a medium to full body, this cigar should please any connoisseur. While they're still in stock, you might want to compare to some of Ernesto's older cigars like the spectacular Padilla Signature 1932."
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua (Estelí, Condega, Jalapa)",
+      "country": "Nicaragua (Oliva 제조)",
+      "strength": "medium-full"
+    },
+    "vitolas": [
+      "Toro (5¾×50)",
+      "Short Robusto (4×60)",
+      "Double Toro (6×60)"
+    ],
+    "ratings": {
+      "ca": 93
     }
   },
   "padilla-reserva-oscuro": {
@@ -85286,7 +85719,14 @@
     "brand": "Partagás",
     "name": "Aristocrats",
     "notes": {
-      "official": [],
+      "official": [
+        "cocoa",
+        "cream",
+        "earth",
+        "spice",
+        "woody",
+        "tobacco"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -85299,6 +85739,25 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "cocoa",
+          "cream",
+          "earth",
+          "spice",
+          "woody",
+          "tobacco"
+        ],
+        "text": "Partagás Aristocrats — 혁명 전부터 생산된 5⅛×40 페팃 세트로스(Habanos 포트폴리오의 두 페팃 세트로스 중 하나, 다른 하나는 RyJ Coronitas en Cedros). 저렴한 데일리 파르타가스. Cigar Inspector: 래퍼는 거칠고 담배량 편차가 있으나 '초반 강렬 → 코코아, 1/3 이후 크리미', 가성비 5/5. CigarCentury 유저 84.7. CA 공식 평가 없음(별개 Partagas Short 91~92, Capitols 91).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.cigarslover.com/partagas-aristocrats/",
+          "https://www.cigarinspector.com/?p=10",
+          "https://www.cigarcentury.com/en/cigars/partagas-aristocrats"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -85316,8 +85775,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -85326,12 +85785,19 @@
     "specs": {
       "length_in": "5.1",
       "ring_gauge": "40",
-      "strength": "Full",
-      "factory_vitola": "Petit Cetros"
+      "strength": "medium-full",
+      "factory_vitola": "Petit Cetros",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
       "Partagas Aristocrats"
+    ],
+    "vitolas": [
+      "Petit Cetros (5⅛×40, 129mm)"
     ]
   },
   "partagas-coronas-junior": {
@@ -85988,7 +86454,21 @@
     "brand": "Partagás",
     "name": "Serie D No.4",
     "notes": {
-      "official": [],
+      "official": [
+        "leather",
+        "earth",
+        "woody",
+        "nuts",
+        "honey",
+        "bread",
+        "spice",
+        "pepper",
+        "citrus",
+        "vanilla",
+        "mineral",
+        "floral",
+        "coffee"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -86000,6 +86480,32 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "leather",
+          "earth",
+          "woody",
+          "nuts",
+          "honey",
+          "bread",
+          "spice",
+          "pepper",
+          "citrus",
+          "vanilla",
+          "mineral",
+          "floral",
+          "coffee"
+        ],
+        "text": "Partagás Serie D No.4 — 세계에서 가장 많이 팔리는 쿠반 로부스토, 쿠반 중 풀바디 쪽. 1930년대 알파벳 시리즈 중 유일하게 살아남은 사이즈. CA 94(2023): '스파이시·탱기, 호스래디시 → 따뜻하고 너티, 가죽·우드, 구운 사과 피니시'; 93 **2021 Top25 #4**: '가죽·미네랄·우드, 오렌지·바닐라 단맛, 헤이즐넛 피니시'; 2025 92: 우디 → 가죽·흙·호두 → 허니·그레이엄; 2024: 꽃향 → 가죽·흙, 허니 티·로스트 너트; 2026 90: 꽃·오크·가죽·흙·카페오레; 2005 Reserva 92(Top25 #5).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/24136/name/partagas-serie-d-no-4",
+          "https://www.cigaraficionado.com/top25cigar/partaga-s-serie-d-no-4-2021",
+          "https://www.cigaraficionado.com/ratings/25996/name/partagas-serie-d-no-4-robusto"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -86030,8 +86536,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86040,15 +86546,24 @@
     "specs": {
       "length_in": "4.9",
       "ring_gauge": "50",
-      "strength": "Full",
+      "strength": "medium-full",
       "factory_vitola": "Robustos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Robusto (4⅞×50)"
+    ],
     "aliases": [
       "Partagas",
       "Partagas Serie D No.4"
-    ]
+    ],
+    "ratings": {
+      "ca": 94
+    }
   },
   "partagas-serie-d-no-5": {
     "id": "partagas-serie-d-no-5",
@@ -86605,7 +87120,15 @@
     "brand": "Partagás",
     "name": "Salomones (LCDH)",
     "notes": {
-      "official": [],
+      "official": [
+        "nuts",
+        "dried_fruit",
+        "earth",
+        "spice",
+        "tobacco",
+        "floral",
+        "woody"
+      ],
       "review": [
         "spice",
         "pepper",
@@ -86618,6 +87141,26 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "nuts",
+          "dried_fruit",
+          "earth",
+          "spice",
+          "tobacco",
+          "floral",
+          "woody"
+        ],
+        "text": "Partagás Salomones(2008~, LCDH 전용) — 7¼×57 더블 퍼펙토, 2000년 155주년 휴미더에도 포함됐던 비톨라. CA 90(2016): '멜로우·균형, 넛맥·리코리스 터치, 프레시 토바코 피니시'; 89(2020): '강하고 허브로 시작 → 너티·프루티, 흙, 탱기한 타닉 피니시'; 2021 평가. EGM 91. 2시간 이상 소요.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18988/name/partagas-salomon-figurado",
+          "https://www.cigaraficionado.com/ratings/22227/name/partagas-salomon-figurado",
+          "https://www.cigarinspector.com/ci/vintage-partagas-salomones/"
+        ]
+      },
       {
         "source": "inferred:line",
         "vitola": "",
@@ -86635,8 +87178,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-17",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86645,13 +87188,23 @@
     "specs": {
       "length_in": "7.2",
       "ring_gauge": "57",
-      "strength": "Full",
-      "factory_vitola": "Salomón"
+      "strength": "medium-full",
+      "factory_vitola": "Salomón",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
       "Partagas Salomones (LCDH)"
-    ]
+    ],
+    "vitolas": [
+      "Salomón (7¼×57 Double Perfecto, 박스 10)"
+    ],
+    "ratings": {
+      "ca": 90
+    }
   },
   "partagas-aliados-lcdh": {
     "id": "partagas-aliados-lcdh",
@@ -89277,7 +89830,17 @@
     "brand": "Punch",
     "name": "Coronations",
     "notes": {
-      "official": [],
+      "official": [
+        "coffee",
+        "oak",
+        "nuts",
+        "honey",
+        "floral",
+        "leather",
+        "earth",
+        "bread",
+        "sweet"
+      ],
       "review": [
         "nuts",
         "cedar",
@@ -89292,6 +89855,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "oak",
+          "nuts",
+          "honey",
+          "floral",
+          "leather",
+          "earth",
+          "bread",
+          "sweet"
+        ],
+        "text": "Punch Coronations(튜보) — 5⅛×43 알루미늄 튜브 쿠반 펀치. CA 92(2019): '꽃향 첫 모금 → 다크로스트 커피빈·소금·오크, 너티 베이스, 허니 피니시'; 89(2017): 너티, 그레이엄 단맛, 꽃향 저류; 2012: 솔티·얼시 → 가죽·커피. 자매: Petit Coronation 93(초콜릿·가죽·히비스커스), Royal Coronation 91(가죽·건과일).",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/21429/name/punch-coronation-tubo-petit-corona",
+          "https://www.cigaraficionado.com/ratings/19895/name/cigars",
+          "https://www.cigaraficionado.com/ratings/15878/name/punch-coronation-petit-corona"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -89322,8 +89907,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -89332,11 +89917,24 @@
     "specs": {
       "length_in": "5.1",
       "ring_gauge": "42",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Marevas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": []
+    "vitolas": [
+      "Coronation Tubo (5⅛×43 Petit Corona)"
+    ],
+    "aliases": [
+      "coronations a/t",
+      "punch coronation tubo"
+    ],
+    "ratings": {
+      "ca": 92
+    }
   },
   "punch-double-coronas": {
     "id": "punch-double-coronas",
@@ -90055,7 +90653,17 @@
     "brand": "Trinidad",
     "name": "Vigía",
     "notes": {
-      "official": [],
+      "official": [
+        "earth",
+        "oak",
+        "nuts",
+        "toast",
+        "coffee",
+        "cocoa",
+        "vanilla",
+        "butter",
+        "almond"
+      ],
       "review": [
         "butter",
         "coffee",
@@ -90067,6 +90675,28 @@
       ]
     },
     "note_sources": [
+      {
+        "source": "official",
+        "vitola": "",
+        "tags": [
+          "earth",
+          "oak",
+          "nuts",
+          "toast",
+          "coffee",
+          "cocoa",
+          "vanilla",
+          "butter",
+          "almond"
+        ],
+        "text": "Trinidad Vigía(2014) — 길고 가는 Fundadores의 정반대인 짧고 두꺼운 4⅜×54, 트리니다드 특유의 피그테일 캡. 이름은 트리니다드 시의 사탕수수밭 감시탑에서. CA 94(2015 Top25): '풍부한 연기, 흙내 트러플·오크, 따뜻한 너티 피니시'; 2015: 토스트·소금에 커피빈·카카오·바닐라; Tubo(2018): 버터리 우드·아몬드, 아가베·아니스; 90(2022). 2024 Cigar Insider 평가 있음.",
+        "confidence": "high",
+        "urls": [
+          "https://www.cigaraficionado.com/ratings/18788/name/trinidad-vigia",
+          "https://www.cigaraficionado.com/ratings/18033/name/trinidad-vigia-miscellaneous",
+          "https://www.cigaraficionado.com/ratings/20120/name/trinidad-vigia-tubo-odd"
+        ]
+      },
       {
         "source": "review:manual",
         "tags": [
@@ -90096,8 +90726,8 @@
         "confidence": "low"
       }
     ],
-    "verified": false,
-    "updated": "2026-10-31",
+    "verified": true,
+    "updated": "2026-12-29",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -90106,15 +90736,24 @@
     "specs": {
       "length_in": "4.3",
       "ring_gauge": "54",
-      "strength": "Medium",
+      "strength": "medium-full",
       "factory_vitola": "Torres",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "vitolas": [],
+    "vitolas": [
+      "Vigía (4⅜×54 Torres, 피그테일 캡)"
+    ],
     "aliases": [
       "Vigia",
       "Trinidad Vigia"
-    ]
+    ],
+    "ratings": {
+      "ca": 94
+    }
   },
   "trinidad-esmeralda": {
     "id": "trinidad-esmeralda",
