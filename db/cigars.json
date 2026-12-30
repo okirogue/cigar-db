@@ -3433,7 +3433,7 @@
         "Sixty 6x60"
       ],
       "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -4015,9 +4015,9 @@
       "vitolas": [
         "Toro 6x52"
       ],
-      "wrapper": "Honduran Corojo , Costa Rican",
+      "wrapper": "Honduran Corojo, Costa Rican",
       "binder": "Honduran",
-      "filler": "Nicaraguan , Panamanian",
+      "filler": "Nicaraguan, Panamanian",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -4117,7 +4117,7 @@
         "Howitzer 7x70"
       ],
       "binder": "Mexican San Andres",
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-06",
     "seed": {
@@ -4329,7 +4329,7 @@
         "Howitzer 7x70"
       ],
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-17",
@@ -4383,7 +4383,7 @@
         "Torpedo 6x52"
       ],
       "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-17",
@@ -9851,7 +9851,7 @@
         "No.11 - Petit Robusto 41/2x52",
         "No.13 - Toro Gordo 6x56"
       ],
-      "filler": "Connecticut Broadleaf , Nicaraguan"
+      "filler": "Connecticut Broadleaf, Nicaraguan"
     },
     "updated": "2026-10-06",
     "seed": {
@@ -11915,7 +11915,7 @@
         "Gordo 6x60",
         "X 52 Churchill 7x50"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -11983,7 +11983,7 @@
         "Gordo 6x60",
         "X 52 Churchill 7x50"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -12234,7 +12234,7 @@
         "XL 4x66",
         "XL 4x80"
       ],
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -12279,7 +12279,7 @@
         "XL 4x66",
         "XL 4x80"
       ],
-      "filler": "Dominican , Honduran , Nicaraguan"
+      "filler": "Dominican, Honduran, Nicaraguan"
     },
     "updated": "2026-10-06",
     "aliases": []
@@ -12347,7 +12347,7 @@
         "Gordo 6x60",
         "X 52 Churchill 7x50"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -12414,7 +12414,7 @@
         "Gordo 6x60",
         "X 41 DBL Churchill 7x58"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -12466,7 +12466,7 @@
         "Toro 6x52",
         "Gordo 6x60"
       ],
-      "filler": "Dominican , Mexican",
+      "filler": "Dominican, Mexican",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -12596,7 +12596,7 @@
       "vitolas": [
         "Bradley Filthy Hooligan TORO 6x50"
       ],
-      "filler": "Honduran , Panamanian"
+      "filler": "Honduran, Panamanian"
     },
     "updated": "2026-10-06",
     "aliases": []
@@ -13400,7 +13400,7 @@
         "Gordo 6x60",
         "X 65 770 7x70"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -13467,7 +13467,7 @@
         "Toro 6x52",
         "Gordo 6x60"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -13547,7 +13547,7 @@
         "Fixx 5x58",
         "Culture 6x54"
       ],
-      "filler": "Colombian , Mexican , Nicaraguan"
+      "filler": "Colombian, Mexican, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -13916,7 +13916,7 @@
         "Double Toro 6x62",
         "X 52 Churchill 7x48"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -13985,7 +13985,7 @@
         "X 52 Churchill 7x50",
         "X 52 Double T 6x60"
       ],
-      "filler": "Honduran , Nicaraguan"
+      "filler": "Honduran, Nicaraguan"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -14227,7 +14227,7 @@
         "Toro 6x52",
         "Gordo 6x60"
       ],
-      "filler": "Esteli Criollo , Nicaraguan Condega , Nicaraguan Jalapa"
+      "filler": "Esteli Criollo, Nicaraguan Condega, Nicaraguan Jalapa"
     },
     "updated": "2026-10-06",
     "aliases": []
@@ -14459,7 +14459,7 @@
         "Texas. A massive 7x70",
         "Bradley Texas Lancero Lancero 7x70"
       ],
-      "filler": "Honduran , Nicaraguan , Costa Rican"
+      "filler": "Honduran, Nicaraguan, Costa Rican"
     },
     "updated": "2026-10-17",
     "seed": {
@@ -20979,7 +20979,7 @@
       "wrapper": "Brazilian Mata Fina",
       "binder": "Brazilian Arapiraca",
       "factory": "STG Estelí (Nicaragua)",
-      "filler": "Brazilian , Honduran , Mexican , Nicaraguan",
+      "filler": "Brazilian, Honduran, Mexican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-17",
@@ -21038,7 +21038,7 @@
     "specs": {
       "wrapper": "Honduran Jamastran",
       "binder": "Cameroon",
-      "filler": "Brazilian , Colombian",
+      "filler": "Brazilian, Colombian",
       "strength": "mild-medium"
     }
   },
@@ -21110,7 +21110,7 @@
       "wrapper": "Brazilian Mata Fina",
       "binder": "Honduran",
       "factory": "STG Estelí (Nicaragua)",
-      "filler": "Colombian , Dominican , Nicaraguan",
+      "filler": "Colombian, Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-17",
@@ -21313,7 +21313,7 @@
       "wrapper": "Jamastran (Honduras)",
       "binder": "Jamastran (Honduras)",
       "factory": "STG Estelí (Nicaragua)",
-      "filler": "Nicaraguan Condega , Nicaraguan Esteli , Nicaraguan Jalapa",
+      "filler": "Nicaraguan Condega, Nicaraguan Esteli, Nicaraguan Jalapa",
       "strength": "medium-full"
     },
     "updated": "2026-10-17",
@@ -21414,7 +21414,7 @@
       "wrapper": "Connecticut Broadleaf",
       "binder": "Dominican",
       "factory": "General Cigar Dominicana (Dominican Republic)",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-17",
@@ -30268,14 +30268,16 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-17",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
     "specs": {
       "filler": "Nicaraguan Esteli Habano",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Nicaraguan Estelí Habano",
+      "binder": "Nicaraguan Estelí Habano"
     }
   },
   "drew-estate-20-acre-farm": {
@@ -31419,7 +31421,7 @@
       "cuban": false
     },
     "specs": {
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -34192,7 +34194,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Ecuadorian Sumatra",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -35696,8 +35698,8 @@
     },
     "vitolas": [],
     "specs": {
-      "binder": "Honduran , Indonesian",
-      "filler": "Honduran , Nicaraguan",
+      "binder": "Honduran, Indonesian",
+      "filler": "Honduran, Nicaraguan",
       "strength": "full"
     }
   },
@@ -35746,7 +35748,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
@@ -35754,7 +35756,8 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "San Andrés Maduro"
     }
   },
   "all-saints-dedicacion": {
@@ -41462,7 +41465,7 @@
     "specs": {
       "wrapper": "Honduran Olancho San Agustin",
       "binder": "Mexican San Andrean",
-      "filler": "South African , Zimbabwean , Cameroon",
+      "filler": "South African, Zimbabwean, Cameroon",
       "strength": "medium"
     }
   },
@@ -41518,7 +41521,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut Shade",
       "binder": "Nicaraguan",
-      "filler": "Honduran , Mexican , Nicaraguan",
+      "filler": "Honduran, Mexican, Nicaraguan",
       "strength": "medium"
     }
   },
@@ -42461,7 +42464,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Cameroon",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     }
   },
@@ -42632,15 +42635,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan , Peruvian",
-      "strength": "medium-full"
+      "filler": "Dominican, Honduran, Nicaraguan, Peruvian",
+      "strength": "medium-full",
+      "wrapper": "Connecticut Broadleaf",
+      "binder": "Brazilian"
     }
   },
   "cao-osa-sol": {
@@ -42699,7 +42704,7 @@
     },
     "vitolas": [],
     "specs": {
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "mild-medium"
     }
   },
@@ -42896,7 +42901,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "mild-medium"
     }
   },
@@ -42943,7 +42948,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -42951,8 +42956,9 @@
     "vitolas": [],
     "specs": {
       "binder": "San Andres",
-      "filler": "Esteli , Viso Jalapa , Ligero Esteli , Jalapa",
-      "strength": "medium-full"
+      "filler": "Esteli, Viso Jalapa, Ligero Esteli, Jalapa",
+      "strength": "medium-full",
+      "wrapper": "Mexican San Andrés"
     }
   },
   "casa-1910-mexigars-colorado": {
@@ -50097,14 +50103,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Criollo",
+      "filler": "Nicaraguan"
     }
   },
   "el-mago-el-cubano": {
@@ -50208,14 +50217,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Criollo",
+      "filler": "Nicaraguan"
     }
   },
   "el-mago-miami-art-deco": {
@@ -50322,14 +50334,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Cameroon",
+      "binder": "Ecuadorian",
+      "filler": "Dominican"
     }
   },
   "el-mago-pepe": {
@@ -50357,14 +50372,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Mexican San Andrés",
+      "binder": "Broadleaf",
+      "filler": "Nicaraguan"
     }
   },
   "el-mago-renegade": {
@@ -50394,14 +50412,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Mexican San Andrés Maduro",
+      "binder": "Nicaraguan Habano",
+      "filler": "Nicaraguan"
     }
   },
   "el-mago-solstice": {
@@ -50427,14 +50448,17 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
     },
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Sumatra",
+      "binder": "Habano",
+      "filler": "Nicaraguan"
     }
   },
   "el-mago-triunfante-connecticut": {
@@ -51712,7 +51736,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf Maduro",
       "binder": "Connecticut Shade",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     }
   },
@@ -53434,7 +53458,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -57469,7 +57493,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Ecuadorian Sumatra",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -64175,7 +64199,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Brazilian",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "full"
     }
   },
@@ -74083,7 +74107,7 @@
     },
     "vitolas": [],
     "specs": {
-      "binder": "Connecticut Broadleaf , Connecticut Shade",
+      "binder": "Connecticut Broadleaf, Connecticut Shade",
       "filler": "Nicaraguan",
       "strength": "medium-full"
     }
@@ -74349,7 +74373,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -74392,7 +74416,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     }
   },
@@ -76857,7 +76881,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium",
       "country": "Honduras",
       "wrapper": "Nicaraguan Habano",
@@ -97421,9 +97445,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Connecticut Shade",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "acid-cold-infusion": {
@@ -98137,7 +98163,7 @@
     "specs": {
       "wrapper": "Mexican San Andres",
       "binder": "Indonesian Sumatra",
-      "filler": "Dominican , Nicaraguan , Ecuadorian",
+      "filler": "Dominican, Nicaraguan, Ecuadorian",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -98174,7 +98200,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Mexican San Andres",
-      "filler": "Dominican , Nicaraguan , American",
+      "filler": "Dominican, Nicaraguan, American",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -98211,7 +98237,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut Shade",
       "binder": "Ecuadorian Connecticut",
-      "filler": "Dominican , Nicaraguan , Ecuadorian",
+      "filler": "Dominican, Nicaraguan, Ecuadorian",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -98245,9 +98271,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Nicaraguan",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "alec-bradley-30-years": {
@@ -98279,9 +98307,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Honduran Trojes",
+      "binder": "Jamastran & Jalapa",
+      "filler": "Nicaraguan, Honduran"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-30"
   },
   "alec-bradley-american-classic-blend": {
     "id": "alec-bradley-american-classic-blend",
@@ -98338,7 +98369,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Nicaraguan Condega , Nicaraguan Esteli , Nicaraguan Jalapa , Dominican Piloto",
+      "filler": "Nicaraguan Condega, Nicaraguan Esteli, Nicaraguan Jalapa, Dominican Piloto",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -98371,8 +98402,8 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Honduran Candela , Nicaraguan Oscuro , Nicaraguan Natural",
-      "filler": "Honduran , Panamanian",
+      "wrapper": "Honduran Candela, Nicaraguan Oscuro, Nicaraguan Natural",
+      "filler": "Honduran, Panamanian",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -98448,7 +98479,7 @@
     "specs": {
       "wrapper": "Connecticut",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , San Andres",
+      "filler": "Dominican, San Andres",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -98562,7 +98593,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut",
       "binder": "San Andres",
-      "filler": "Paraguay , Dominican",
+      "filler": "Paraguay, Dominican",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -98605,7 +98636,7 @@
     "specs": {
       "wrapper": "Mexican San Andres Negro",
       "binder": "Dominican Olor",
-      "filler": "Dominican , Pennsylvania Broadleaf",
+      "filler": "Dominican, Pennsylvania Broadleaf",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -98675,7 +98706,7 @@
     "specs": {
       "wrapper": "Pennsylvanian",
       "binder": "Broadleaf",
-      "filler": "Dominican , San Andres",
+      "filler": "Dominican, San Andres",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -100020,7 +100051,7 @@
     "specs": {
       "wrapper": "Ecuadorian Maduro",
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -100096,7 +100127,7 @@
     "specs": {
       "wrapper": "Connecticut",
       "binder": "Nicaraguan Habano",
-      "filler": "Nicaraguan , Pennsylvanian",
+      "filler": "Nicaraguan, Pennsylvanian",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -100211,7 +100242,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Ecuadorian",
-      "filler": "Dominican , Mexican , Nicaraguan",
+      "filler": "Dominican, Mexican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -100247,7 +100278,7 @@
     "vitolas": [],
     "specs": {
       "binder": "CT Havana Medio Tiempo",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -100282,9 +100313,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Connecticut Broadleaf",
+      "filler": "Dominican Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "bolivar-us-cofradia-lost-and-found-maduro": {
@@ -100314,9 +100348,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Connecticut Broadleaf Maduro",
+      "binder": "Ecuadorian Sumatra",
+      "filler": "Dominican Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "bolivar-us-cofradia-oscuro": {
@@ -100347,7 +100384,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Ecuadorian Sumatra",
-      "filler": "Dominican Habano Seco , Nicaraguan Habano Viso , Honduran Habano Seco",
+      "filler": "Dominican Habano Seco, Nicaraguan Habano Viso, Honduran Habano Seco",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -100417,10 +100454,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Brazilian Mata Fina , Colombian , Nicaraguan Condega , Nicaraguan Esteli",
-      "strength": "medium"
+      "filler": "Brazilian Mata Fina, Colombian, Nicaraguan Condega, Nicaraguan Esteli",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Brazilian Arapiraca"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "brick-house-natural": {
@@ -100486,10 +100525,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Mexican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Mexican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Honduran Jamastran",
+      "binder": "Connecticut Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "buffalo-trace-buffalo-trace": {
@@ -101438,7 +101479,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Nicaraguan",
-      "filler": "Brazilian Braganca , Colombian , Dominican",
+      "filler": "Brazilian Braganca, Colombian, Dominican",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -101473,9 +101514,9 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Connecticut Shade , USA Broadleaf",
+      "wrapper": "Connecticut Shade, USA Broadleaf",
       "binder": "USA Havana Connecticut",
-      "filler": "Pennsylvanian , USA Broadleaf",
+      "filler": "Pennsylvanian, USA Broadleaf",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -101513,7 +101554,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Brazilian , Colombian , Dominican",
+      "filler": "Brazilian, Colombian, Dominican",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -101547,7 +101588,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -101618,7 +101659,7 @@
     "specs": {
       "wrapper": "USA Broadleaf",
       "binder": "Nicaraguan",
-      "filler": "Andullo , Latakia , Honduran",
+      "filler": "Andullo, Latakia, Honduran",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -101657,10 +101698,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan",
-      "strength": "medium-full"
+      "filler": "Dominican, Honduran, Nicaraguan",
+      "strength": "medium-full",
+      "wrapper": "Connecticut Habano Grueso",
+      "binder": "Brazilian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-brazilia-select": {
@@ -101690,10 +101733,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan",
-      "strength": "full"
+      "filler": "Dominican, Honduran, Nicaraguan",
+      "strength": "full",
+      "wrapper": "Connecticut Habano Grueso",
+      "binder": "Brazilian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-60": {
@@ -101727,7 +101772,7 @@
     "specs": {
       "wrapper": "Habano",
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -101766,7 +101811,7 @@
     "specs": {
       "wrapper": "Ecuadorian Rosado",
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -101835,10 +101880,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Colombian , Nicaraguan",
-      "strength": "full"
+      "filler": "Colombian, Nicaraguan",
+      "strength": "full",
+      "wrapper": "Cameroon",
+      "binder": "Cameroon"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-cyclone": {
@@ -101907,7 +101954,7 @@
     "specs": {
       "wrapper": "Nicaraguan",
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -101939,9 +101986,11 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Connecticut Broadleaf",
-      "strength": "medium"
+      "strength": "medium",
+      "binder": "Ecuadorian Sumatra",
+      "filler": "Nicaraguan, Dominican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-esteli": {
@@ -101971,10 +102020,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Honduran, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Nicaraguan Jalapa",
+      "binder": "Honduran"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-evil-snowman": {
@@ -102007,7 +102058,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "filler": "Nicaraguan , Dominican Piloto Cubano",
+      "filler": "Nicaraguan, Dominican Piloto Cubano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -102046,10 +102097,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Honduran , Nicaraguan",
-      "strength": "full"
+      "filler": "Honduran, Nicaraguan",
+      "strength": "full",
+      "wrapper": "Ecuadorian",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-fasa-sombra": {
@@ -102081,9 +102134,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Connecticut Shade",
+      "binder": "Cameroon",
+      "filler": "Nicaraguan (Condega, Estelí, Jalapa), Dominican Piloto Cubano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-flathead-v23": {
@@ -102115,9 +102171,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Honduran",
+      "binder": "Nicaraguan",
+      "filler": "Honduran, Nicaraguan, Brazilian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-fuma-em-corda": {
@@ -102151,7 +102210,7 @@
     "specs": {
       "wrapper": "Honduran Colorado Oscuro",
       "binder": "Cameroon",
-      "filler": "Brazilian Braganca , Brazilian Fuma en Corda , Honduran , Nicaraguan",
+      "filler": "Brazilian Braganca, Brazilian Fuma en Corda, Honduran, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -102187,7 +102246,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102255,9 +102314,9 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Connecticut Broadleaf , Connecticut Shade",
+      "wrapper": "Connecticut Broadleaf, Connecticut Shade",
       "binder": "Brazilian",
-      "filler": "Dominican , Italian , Nicaraguan , American",
+      "filler": "Dominican, Italian, Nicaraguan, American",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102292,7 +102351,7 @@
     "specs": {
       "wrapper": "Nicaraguan Jalapa",
       "binder": "Honduran",
-      "filler": "Dominican Ligero , Honduran , Nicaraguan , Nicaraguan Seco",
+      "filler": "Dominican Ligero, Honduran, Nicaraguan, Nicaraguan Seco",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -102327,7 +102386,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Cameroon",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102366,7 +102425,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Honduran",
-      "filler": "Colombian , Honduran",
+      "filler": "Colombian, Honduran",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102397,10 +102456,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan Pueblo Nuevo",
-      "strength": "medium-full"
+      "filler": "Dominican, Nicaraguan Pueblo Nuevo",
+      "strength": "medium-full",
+      "wrapper": "Nicaraguan Sun Grown",
+      "binder": "Honduran"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-mortal-coil": {
@@ -102442,7 +102503,7 @@
     "specs": {
       "wrapper": "American Broadleaf",
       "binder": "American Shade",
-      "filler": "Honduran , Nicaraguan , Dominican Andullo",
+      "filler": "Honduran, Nicaraguan, Dominican Andullo",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102515,9 +102576,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian",
+      "binder": "Ecuadorian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-orellana": {
@@ -102547,7 +102610,7 @@
     "specs": {
       "wrapper": "Brazilian Cubra",
       "binder": "Nicaraguan",
-      "filler": "Brazilian Braganca , Brazilian Fuma en Corda , Honduran , Nicaraguan",
+      "filler": "Brazilian Braganca, Brazilian Fuma en Corda, Honduran, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -102584,7 +102647,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Brazilian",
-      "filler": "Dominican , Honduran , Nicaraguan , Peruvian",
+      "filler": "Dominican, Honduran, Nicaraguan, Peruvian",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102623,7 +102686,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Honduran",
-      "filler": "Colombian , Honduran",
+      "filler": "Colombian, Honduran",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102692,7 +102755,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "filler": "Colombian , Dominican , Nicaraguan",
+      "filler": "Colombian, Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -102727,10 +102790,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Mexican San Andrés"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-steel-horse": {
@@ -102766,7 +102831,7 @@
     "specs": {
       "wrapper": "Connecticut Habano Grueso",
       "binder": "Brazilian Arapiraca",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -102801,9 +102866,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Connecticut Habano",
+      "binder": "Brazilian Arapiraca",
+      "filler": "Dominican, Honduran, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-v19": {
@@ -102835,10 +102903,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "full"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "full",
+      "wrapper": "Connecticut Broadleaf",
+      "binder": "Connecticut Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cao-v21": {
@@ -102873,7 +102943,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Mexican San Andrés",
-      "filler": "Dominican Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Ligero, Nicaraguan Ligero",
       "strength": "medium-full",
       "binder": "Connecticut Broadleaf"
     },
@@ -102909,7 +102979,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -102956,7 +103026,7 @@
     "specs": {
       "wrapper": "Honduran Jamastran",
       "binder": "Nicaraguan Jalapa",
-      "filler": "Nicaraguan Condega , Nicaraguan Esteli , Nicaraguan Jalapa",
+      "filler": "Nicaraguan Condega, Nicaraguan Esteli, Nicaraguan Jalapa",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -102991,7 +103061,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "American Broadleaf",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -103028,7 +103098,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "San Andres",
-      "filler": "Ometepe , Viso Jalapa , Viso Esteli , Ligero Esteli",
+      "filler": "Ometepe, Viso Jalapa, Viso Esteli, Ligero Esteli",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103065,7 +103135,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "San Andres",
-      "filler": "Ometepe , Viso Jalapa , Viso Esteli , Ligero Esteli",
+      "filler": "Ometepe, Viso Jalapa, Viso Esteli, Ligero Esteli",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103174,7 +103244,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Brazilian",
-      "filler": "Dominican Habano , Corojo , San Andres",
+      "filler": "Dominican Habano, Corojo, San Andres",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103211,7 +103281,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut",
       "binder": "Dominican",
-      "filler": "Dominican , Dominican Habano , San Andres",
+      "filler": "Dominican, Dominican Habano, San Andres",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -103247,8 +103317,8 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Ecuadorian Habano",
-      "binder": "Dominican , Mexican",
-      "filler": "Dominican , Dominican Habano , Jalapa",
+      "binder": "Dominican, Mexican",
+      "filler": "Dominican, Dominican Habano, Jalapa",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103286,7 +103356,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "mild-medium",
       "country": "Dominican Republic",
       "wrapper": "Connecticut Shade",
@@ -103346,7 +103416,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "mild-medium",
       "country": "Dominican Republic",
       "wrapper": "Connecticut Broadleaf",
@@ -103395,7 +103465,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Colombian , Nicaraguan , Broadleaf",
+      "filler": "Colombian, Nicaraguan, Broadleaf",
       "strength": "medium-full",
       "country": "Dominican Republic",
       "wrapper": "Nicaraguan Habano 2000",
@@ -103450,7 +103520,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "mild-medium",
       "country": "Dominican Republic",
       "wrapper": "Sumatra",
@@ -103572,7 +103642,7 @@
     "specs": {
       "wrapper": "Honduran Jamastran",
       "binder": "Honduran Connecticut",
-      "filler": "Paraguay , Honduran Jamastran , Nicaraguan Jalapa",
+      "filler": "Paraguay, Honduran Jamastran, Nicaraguan Jalapa",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103609,7 +103679,7 @@
     "specs": {
       "wrapper": "Nicaraguan Jalapa",
       "binder": "Jamastran",
-      "filler": "Nicaraguan Viso Jalapa , Pennsylvanian , Dominican Piloto , Broadleaf",
+      "filler": "Nicaraguan Viso Jalapa, Pennsylvanian, Dominican Piloto, Broadleaf",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103651,7 +103721,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran Jamastran",
-      "filler": "Nicaraguan Viso Jalapa , Nicaraguan Viso Esteli , Honduran Jamastran",
+      "filler": "Nicaraguan Viso Jalapa, Nicaraguan Viso Esteli, Honduran Jamastran",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -103728,7 +103798,7 @@
     "specs": {
       "wrapper": "Mexican San Andres Negro",
       "binder": "Honduran Connecticut",
-      "filler": "Nicaraguan Condega , Pennsylvanian , Dominican Piloto , Broadleaf",
+      "filler": "Nicaraguan Condega, Pennsylvanian, Dominican Piloto, Broadleaf",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -103765,7 +103835,7 @@
     "specs": {
       "wrapper": "Honduran Jamastran",
       "binder": "Honduran Connecticut",
-      "filler": "Paraguay , Nicaraguan Viso Esteli , Nicaraguan Jalapa , Nicaraguan Ometepe",
+      "filler": "Paraguay, Nicaraguan Viso Esteli, Nicaraguan Jalapa, Nicaraguan Ometepe",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -103874,7 +103944,7 @@
     "specs": {
       "wrapper": "Connecticut Habano",
       "binder": "Ecuadorian Sumatra",
-      "filler": "Dominican , Mexican , Nicaraguan , American Broadleaf",
+      "filler": "Dominican, Mexican, Nicaraguan, American Broadleaf",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -103909,7 +103979,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Colombian , Dominican , Nicaraguan , USA Broadleaf",
+      "filler": "Colombian, Dominican, Nicaraguan, USA Broadleaf",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -104292,7 +104362,7 @@
     "specs": {
       "wrapper": "Connecticut Havana",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican Ligero , Dominican Seco , Nicaraguan Viso",
+      "filler": "Dominican Ligero, Dominican Seco, Nicaraguan Viso",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -104403,7 +104473,7 @@
     "specs": {
       "wrapper": "Connecticut Habano",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -104506,9 +104576,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Dominican Piloto Cubano",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Cameroon",
+      "binder": "Indonesian Jember"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cohiba-us-riviera": {
@@ -104602,7 +104674,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Ligero , Nicaraguan Ligero , Honduran Viso",
+      "filler": "Dominican Ligero, Nicaraguan Ligero, Honduran Viso",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -104637,7 +104709,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "USA Broadleaf",
-      "filler": "Honduran Jamastran , Honduran La Entrada , Nicaraguan Esteli , Dominican Piloto",
+      "filler": "Honduran Jamastran, Honduran La Entrada, Nicaraguan Esteli, Dominican Piloto",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -104672,7 +104744,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Viso Esteli , Ligero Esteli , Seco Piloto Cubano 2014",
+      "filler": "Viso Esteli, Ligero Esteli, Seco Piloto Cubano 2014",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -104708,7 +104780,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan Esteli , Nicaraguan Jalapa , Dominican Piloto Cubano",
+      "filler": "Nicaraguan Esteli, Nicaraguan Jalapa, Dominican Piloto Cubano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -104743,10 +104815,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium-full"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium-full",
+      "wrapper": "Nicaraguan Corojo",
+      "binder": "Nicaraguan Corojo"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cohiba-us-serie-m-2025-reserva-azul": {
@@ -104809,9 +104883,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Mexican San Andrés",
+      "binder": "Nicaraguan Estelí",
+      "filler": "Nicaraguan (Jalapa, Estelí), Dominican Piloto Cubano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "cohiba-us-serie-m": {
@@ -104998,7 +105075,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Nicaraguan Esteli , Nicaraguan Ometepe , Dominican Piloto Cubano",
+      "filler": "Nicaraguan Esteli, Nicaraguan Ometepe, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -105066,7 +105143,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Nicaraguan Jalapa",
-      "filler": "Brazilian Mata Fina , Nicaraguan Esteli , Nicaraguan Jalapa",
+      "filler": "Brazilian Mata Fina, Nicaraguan Esteli, Nicaraguan Jalapa",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -105100,7 +105177,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -105134,7 +105211,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -105169,7 +105246,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican Piloto Cubano Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Piloto Cubano Ligero, Nicaraguan Ligero",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -105879,7 +105956,7 @@
     "specs": {
       "wrapper": "Habano Rosado",
       "binder": "Jalapa",
-      "filler": "Jamastran , Esteli , Condega",
+      "filler": "Jamastran, Esteli, Condega",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -105954,7 +106031,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Esteli Habano",
-      "filler": "Jalapa Habano , Jalapa Ligero",
+      "filler": "Jalapa Habano, Jalapa Ligero",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -106029,7 +106106,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Connecticut Broadleaf",
-      "filler": "Nicaraguan Ometepe , Nicaraguan Ligero",
+      "filler": "Nicaraguan Ometepe, Nicaraguan Ligero",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -106105,7 +106182,7 @@
     "specs": {
       "wrapper": "Mexican San Andres",
       "binder": "Ecuadorian Sumatra",
-      "filler": "Esteli Habano , Viso Esteli , Ligero Esteli",
+      "filler": "Esteli Habano, Viso Esteli, Ligero Esteli",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -106176,10 +106253,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Honduran , Nicaraguan",
-      "strength": "mild"
+      "filler": "Honduran, Nicaraguan",
+      "strength": "mild",
+      "wrapper": "Connecticut Broadleaf",
+      "binder": "Honduran Jamastran"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-fools-errand-worthy-fool": {
@@ -106244,9 +106323,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Ecuadorian Habano Maduro",
+      "binder": "Nicaraguan",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-hair-of-dog": {
@@ -106351,9 +106433,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano Oscuro",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-sunday-gravy-porcellino": {
@@ -106418,10 +106502,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Esteli , Ometepe , Condega",
-      "strength": "full"
+      "filler": "Esteli, Ometepe, Condega",
+      "strength": "full",
+      "wrapper": "Nicaraguan Habano",
+      "binder": "Nicaraguan Condega"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-sunday-gravy": {
@@ -106491,9 +106577,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Habano Criollo",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-uncut-d-ct": {
@@ -106529,9 +106617,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Connecticut",
+      "binder": "Nicaraguan",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "diesel-uncut": {
@@ -106672,7 +106763,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -106783,7 +106874,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "mild",
       "country": "Dominican Republic",
       "wrapper": "Connecticut Shade",
@@ -106826,10 +106917,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Brazilian , Dominican , Mexican",
-      "strength": "medium-full"
+      "filler": "Brazilian, Dominican, Mexican",
+      "strength": "medium-full",
+      "wrapper": "Cameroon",
+      "binder": "Dominican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "don-tomas-clasico": {
@@ -106861,7 +106954,7 @@
     "specs": {
       "wrapper": "Honduran",
       "binder": "Honduran",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -106899,9 +106992,11 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Connecticut Broadleaf",
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "binder": "Connecticut Maduro",
+      "filler": "Honduran, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "don-tomas-nicaragua": {
@@ -106934,7 +107029,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Brazilian",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -107970,7 +108065,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -108092,7 +108187,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -108276,9 +108371,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Connecticut Broadleaf Maduro",
+      "binder": "Nicaraguan",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "epic-a-bronx-tale-calogero": {
@@ -108312,7 +108410,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -108347,7 +108445,7 @@
     "specs": {
       "wrapper": "Mexican San Andres Negro",
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -108384,7 +108482,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -108419,9 +108517,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Corojo",
+      "binder": "Dominican",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "epic-habano": {
@@ -108457,7 +108558,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Cameroon",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -108492,9 +108593,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Ecuadorian Connecticut",
+      "binder": "Mexican San Andrés",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "epic-maduro-fuerte": {
@@ -108528,7 +108632,7 @@
     "specs": {
       "wrapper": "Brazilian Arapiraca",
       "binder": "Cameroon",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -108566,9 +108670,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Cameroon",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Brazilian Arapiraca",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "epic-police-299": {
@@ -108600,7 +108706,7 @@
     "specs": {
       "wrapper": "Brazilian Arapiraca",
       "binder": "Cameroon",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -108635,7 +108741,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -108670,7 +108776,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "binder": "Dominican , Nicaraguan",
+      "binder": "Dominican, Nicaraguan",
       "filler": "Nicaraguan",
       "strength": "medium"
     },
@@ -108706,7 +108812,7 @@
     "specs": {
       "wrapper": "Cameroon",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -108781,7 +108887,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Ligero, Nicaraguan Ligero",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -108821,7 +108927,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Shade",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -108865,7 +108971,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Nicaraguan Corojo ’99 (Jalapa)",
-      "filler": "Nicaraguan Corojo , Nicaraguan Criollo",
+      "filler": "Nicaraguan Corojo, Nicaraguan Criollo",
       "strength": "medium",
       "binder": "Nicaraguan Corojo (Jalapa)"
     },
@@ -108903,7 +109009,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut Shade",
       "binder": "Undisclosed",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -108938,7 +109044,7 @@
     "specs": {
       "wrapper": "Ecuadorian Special Sun Grown",
       "binder": "Undisclosed",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -108973,7 +109079,7 @@
     "specs": {
       "wrapper": "Ecuadorian Special Sun Grown",
       "binder": "Undisclosed",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -109314,9 +109420,10 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Dominican",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-30"
   },
   "h-upmann-us-connecticut": {
     "id": "h-upmann-us-connecticut",
@@ -109346,10 +109453,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
-      "strength": "mild-medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "mild-medium",
+      "wrapper": "Ecuadorian Connecticut Shade"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "h-upmann-us-finca-la-lilia-aj-fernandez": {
@@ -109384,7 +109492,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -109428,7 +109536,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full",
       "country": "Nicaragua (Manufactured in AJ Fernandez Nicaragua)",
       "wrapper": "Ecuadorian Sumatra",
@@ -109472,7 +109580,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -109576,9 +109684,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "helix-maduro": {
@@ -109610,7 +109720,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Honduran",
-      "filler": "Brazilian , Dominican , Honduran , Mexican",
+      "filler": "Brazilian, Dominican, Honduran, Mexican",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -109647,7 +109757,7 @@
     "specs": {
       "wrapper": "Connecticut Shade",
       "binder": "Mexican",
-      "filler": "Brazilian , Dominican , Honduran , Mexican",
+      "filler": "Brazilian, Dominican, Honduran, Mexican",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -109680,7 +109790,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Honduran",
-      "filler": "Brazilian , Dominican , Mexican",
+      "filler": "Brazilian, Dominican, Mexican",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -109712,7 +109822,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Indonesian",
-      "filler": "Dominican Olor , Dominican Piloto Cubano",
+      "filler": "Dominican Olor, Dominican Piloto Cubano",
       "strength": "mild"
     },
     "updated": "2026-10-06",
@@ -109803,7 +109913,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Broadleaf",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "medium-full",
       "country": "Honduras",
       "wrapper": "Broadleaf",
@@ -109843,10 +109953,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Ecuadorian",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "hoyo-de-monterrey-us-epicure-seleccion": {
@@ -109911,7 +110023,7 @@
     "specs": {
       "wrapper": "Honduran Jamastran Viso Rosado",
       "binder": "Connecticut Habano",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -109946,9 +110058,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Sumatra Oscuro",
+      "binder": "Mexican San Andrés",
+      "filler": "Nicaraguan Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "hoyo-de-monterrey-us-hoyo-la-amistad-dark-sumatra": {
@@ -109982,7 +110097,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra Oscuro",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican Habano Ligero , Honduran , Nicaraguan",
+      "filler": "Dominican Habano Ligero, Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -110018,7 +110133,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan Criollo",
-      "filler": "Nicaraguan Corojo , Nicaraguan Criollo",
+      "filler": "Nicaraguan Corojo, Nicaraguan Criollo",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -110055,7 +110170,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf Maduro",
       "binder": "Connecticut Shade",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -110089,9 +110204,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Ecuadorian Sumatra",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Brazilian Mata Fina",
+      "filler": "Dominican, Honduran, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "hoyo-de-monterrey-us-rojo": {
@@ -110125,9 +110242,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Honduran Jamastran",
+      "binder": "Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "hoyo-de-monterrey-us-shade": {
@@ -110723,9 +110843,11 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Dominican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-2023-8th-street": {
@@ -110759,10 +110881,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Seco , Nicaraguan Viso",
-      "strength": "medium-full"
+      "filler": "Dominican Seco, Nicaraguan Viso",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-30"
   },
   "la-gloria-cubana-us-artesanos-de-obelisco": {
     "id": "la-gloria-cubana-us-artesanos-de-obelisco",
@@ -110797,7 +110921,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan Double Ligero",
+      "filler": "Dominican, Nicaraguan Double Ligero",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -110832,9 +110956,9 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Connecticut Shade , Ecuadorian Sumatra",
+      "wrapper": "Connecticut Shade, Ecuadorian Sumatra",
       "binder": "Proprietary",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -110867,10 +110991,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Honduran",
+      "binder": "Mexican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-classic-maduro": {
@@ -110900,10 +111026,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Connecticut Broadleaf",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-classic": {
@@ -110933,10 +111061,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-coleccion-reserva": {
@@ -110972,7 +111102,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Nicaraguan Viso",
-      "filler": "Nicaraguan Ligero , Nicaraguan Seco",
+      "filler": "Nicaraguan Ligero, Nicaraguan Seco",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -111009,7 +111139,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Dominican Corojo",
-      "filler": "Brazilian Mata Fina , Nicaraguan Ometepe , Dominican Piloto Cubano",
+      "filler": "Brazilian Mata Fina, Nicaraguan Ometepe, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -111046,9 +111176,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Dominican Criollo de Oro",
+      "binder": "Connecticut Broadleaf",
+      "filler": "Honduran, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-eighth-street-2022": {
@@ -111082,10 +111215,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Seco , Nicaraguan Viso",
-      "strength": "mild"
+      "filler": "Dominican Seco, Nicaraguan Viso",
+      "strength": "mild",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-esteli": {
@@ -111117,7 +111252,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Honduran Jamastran , Honduran La Entrada",
+      "filler": "Honduran Jamastran, Honduran La Entrada",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111153,9 +111288,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Honduran"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-gran-legado": {
@@ -111190,7 +111327,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111223,9 +111360,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Mexican San Andrés",
+      "binder": "Indonesian",
+      "filler": "Honduran (La Entrada, Jamastran), Nicaraguan Estelí"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-liga-jd-50": {
@@ -111363,7 +111503,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Nicaraguan Jalapa",
-      "filler": "Nicaraguan Condega , Dominican , Nicaraguan Jalapa",
+      "filler": "Nicaraguan Condega, Dominican, Nicaraguan Jalapa",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111398,9 +111538,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "USA Broadleaf",
+      "filler": "Honduran La Entrada, Nicaraguan Estelí, Dominican Piloto Cubano, USA Connecticut Havana"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-rabito-de-cochino": {
@@ -111430,9 +111573,9 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Connecticut Broadleaf , Ecuadorian Sumatra",
+      "wrapper": "Connecticut Broadleaf, Ecuadorian Sumatra",
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -111465,9 +111608,9 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "wrapper": "Connecticut Broadleaf , Ecuadorian Sumatra",
+      "wrapper": "Connecticut Broadleaf, Ecuadorian Sumatra",
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -111504,9 +111647,10 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Capa Oscura"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-serie-r-black-maduro": {
@@ -111539,9 +111683,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Connecticut Broadleaf",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-serie-r-black": {
@@ -111580,9 +111726,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Nicaraguan",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-serie-r-esteli-maduro": {
@@ -111651,9 +111799,10 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-serie-r-maduro": {
@@ -111685,7 +111834,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111720,10 +111869,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium-full"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Sumatra (Natural) / Connecticut Broadleaf (Maduro)",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-gloria-cubana-us-serie-s-maduro": {
@@ -111759,7 +111910,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111794,7 +111945,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111831,7 +111982,7 @@
     "specs": {
       "wrapper": "Honduran",
       "binder": "Ecuadorian Sumatra",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111868,7 +112019,7 @@
     "specs": {
       "wrapper": "Honduran Olancho San Agustin",
       "binder": "Honduran Jamastran",
-      "filler": "Honduran Jamastran , Honduran La Entrada",
+      "filler": "Honduran Jamastran, Honduran La Entrada",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -111973,9 +112124,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Honduran Habano",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "la-unica-maduro": {
@@ -112257,9 +112411,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Nicaraguan",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "league-of-fat-bastards-serie-o": {
@@ -112290,9 +112447,11 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Mexican San Andres Negro",
-      "strength": "medium"
+      "strength": "medium",
+      "binder": "Dominican",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "los-statos-deluxe-connecticut": {
@@ -112322,7 +112481,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Nicaraguan Esteli , Nicaraguan Jalapa , USA Broadleaf",
+      "filler": "Nicaraguan Esteli, Nicaraguan Jalapa, USA Broadleaf",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -112355,10 +112514,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "los-statos-deluxe-maduro": {
@@ -112389,7 +112550,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan Esteli",
-      "filler": "Honduran Jamastran , Honduran La Entrada , Dominican Piloto Cubano",
+      "filler": "Honduran Jamastran, Honduran La Entrada, Dominican Piloto Cubano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -114008,7 +114169,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Habano",
-      "filler": "Mexican Criollo , Mexican San Andres , Habano",
+      "filler": "Mexican Criollo, Mexican San Andres, Habano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -114044,7 +114205,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Habano",
-      "filler": "Mexican Criollo , Mexican San Andres , Habano",
+      "filler": "Mexican Criollo, Mexican San Andres, Habano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -114905,7 +115066,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan , Kentucky",
+      "filler": "Nicaraguan, Kentucky",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -114995,7 +115156,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Ecuadorian Connecticut",
-      "filler": "Brazilian , Nicaraguan",
+      "filler": "Brazilian, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-17",
@@ -115339,7 +115500,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Indonesian",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -115373,7 +115534,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Habano",
-      "filler": "Dominican Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Ligero, Nicaraguan Ligero",
       "strength": "medium-full"
     },
     "updated": "2026-10-06"
@@ -115407,10 +115568,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Ligero , Nicaraguan Ligero",
-      "strength": "full"
+      "filler": "Dominican Ligero, Nicaraguan Ligero",
+      "strength": "full",
+      "wrapper": "Connecticut Habano Oscuro",
+      "binder": "Dominican La Vega Especial"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-30"
   },
   "partagas-us-anejo": {
     "id": "partagas-us-anejo",
@@ -115442,7 +115605,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Vega Especial",
-      "filler": "San Andres , Piloto Cubano",
+      "filler": "San Andres, Piloto Cubano",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -115477,7 +115640,7 @@
     "specs": {
       "wrapper": "Cameroon",
       "binder": "Connecticut Havana",
-      "filler": "Dominican Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Ligero, Nicaraguan Ligero",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -115508,7 +115671,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Piloto Cubano Ligero , Nicaraguan Ligero",
+      "filler": "Dominican Piloto Cubano Ligero, Nicaraguan Ligero",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -115545,9 +115708,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "mild"
+      "strength": "mild",
+      "wrapper": "Ecuadorian Connecticut-seed",
+      "binder": "Indonesian",
+      "filler": "Mexican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "partagas-us-decadas-2021": {
@@ -115622,7 +115788,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Honduran Jamastran , Dominican Piloto Cubano , Mexican San Andrean",
+      "filler": "Honduran Jamastran, Dominican Piloto Cubano, Mexican San Andrean",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -115689,10 +115855,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Ligero , Dominican Seco , Nicaraguan Ligero , Nicaraguan Seco",
-      "strength": "medium-full"
+      "filler": "Dominican Ligero, Dominican Seco, Nicaraguan Ligero, Nicaraguan Seco",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano Viso",
+      "binder": "Connecticut Habano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "partagas-us-partagas-de-bronce": {
@@ -115724,7 +115892,7 @@
     "specs": {
       "wrapper": "Nicaraguan Corojo",
       "binder": "Nicaraguan",
-      "filler": "Seco Corojo , Viso Dulce , Ligero Medio Tiempo",
+      "filler": "Seco Corojo, Viso Dulce, Ligero Medio Tiempo",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -115761,7 +115929,7 @@
     "specs": {
       "wrapper": "Cameroon",
       "binder": "Mexican San Andrean",
-      "filler": "Mexican , Dominican Piloto Cubano",
+      "filler": "Mexican, Dominican Piloto Cubano",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -115793,7 +115961,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican",
-      "filler": "Nicaraguan Jalapa , Dominican Piloto Cubano",
+      "filler": "Nicaraguan Jalapa, Dominican Piloto Cubano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -115827,7 +115995,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Mexican San Andrean",
-      "filler": "Mexican , Dominican Piloto Cubano",
+      "filler": "Mexican, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -115863,7 +116031,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran , Mexican",
+      "filler": "Dominican, Honduran, Mexican",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -115900,9 +116068,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Mexican San Andrés",
+      "binder": "Cameroon",
+      "filler": "Mexican San Andrés, Nicaraguan (Estelí Ligero, Jalapa)"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "partagas-us-y-nada-mas-cibao": {
@@ -115936,10 +116107,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican Habano Vuelta Abajo , Criollo , Pennsylvania Broadleaf",
-      "strength": "medium-full"
+      "filler": "Dominican Habano Vuelta Abajo, Criollo, Pennsylvania Broadleaf",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Corojo",
+      "binder": "Sumatra"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "partagas-us-y-nada-mas-santiago": {
@@ -115973,7 +116146,7 @@
     "specs": {
       "wrapper": "Dominican Habano",
       "binder": "Sumatra",
-      "filler": "Ecuadorian , Corojo , Broadleaf , Piloto Cubano",
+      "filler": "Ecuadorian, Corojo, Broadleaf, Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -116869,7 +117042,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Connecticut Broadleaf",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -116905,9 +117078,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan Esteli",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Mexican San Andrés",
+      "filler": "Nicaraguan (Condega, Estelí), Honduran Jamastran, Dominican Piloto Cubano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-chop-suey": {
@@ -116941,7 +117116,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117011,7 +117186,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Shade",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117043,7 +117218,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan , Dominican Piloto Cubano",
+      "filler": "Honduran, Nicaraguan, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117110,10 +117285,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Nicaraguan Condega , Nicaraguan Esteli , Nicaraguan Ometepe",
-      "strength": "medium"
+      "filler": "Nicaraguan Condega, Nicaraguan Esteli, Nicaraguan Ometepe",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Habano",
+      "binder": "Nicaraguan Condega"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-deluxe": {
@@ -117143,7 +117320,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan , Dominican Piloto Cubano",
+      "filler": "Honduran, Nicaraguan, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117179,7 +117356,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran Habano Ligero , Nicaraguan Habano Ligero",
+      "filler": "Honduran Habano Ligero, Nicaraguan Habano Ligero",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -117216,7 +117393,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Honduran La Entrada , Nicaraguan Esteli , Dominican Piloto Cubano",
+      "filler": "Honduran La Entrada, Nicaraguan Esteli, Dominican Piloto Cubano",
       "strength": "full"
     },
     "updated": "2026-10-06",
@@ -117249,7 +117426,7 @@
     "specs": {
       "wrapper": "Connecticut Broadleaf",
       "binder": "Ecuadorian",
-      "filler": "Colombian , Dominican , Mexican , American",
+      "filler": "Colombian, Dominican, Mexican, American",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117284,9 +117461,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Honduran Habano",
+      "binder": "Indonesian",
+      "filler": "Dominican, Nicaraguan, Mexican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-golden-era": {
@@ -117316,9 +117496,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Honduran Corojo",
+      "binder": "Honduran Havana-seed Corojo",
+      "filler": "Honduran Habano, Corojo"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-gran-puro-nicaragua": {
@@ -117427,9 +117610,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Connecticut Shade",
+      "filler": "Honduran, Nicaraguan, Dominican Piloto Cubano"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-knuckle-buster-maduro": {
@@ -117462,9 +117647,11 @@
     "vitolas": [],
     "specs": {
       "filler": "Nicaraguan",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Connecticut Broadleaf",
+      "binder": "Indonesian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-knuckle-buster-shade": {
@@ -117494,9 +117681,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Ecuadorian Connecticut Shade",
+      "binder": "Mexican",
+      "filler": "Colombian, Dominican Olor, Nicaraguan Jalapa, Broadleaf"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-knuckle-buster": {
@@ -117530,7 +117720,7 @@
     "specs": {
       "wrapper": "Nicaraguan Habano",
       "binder": "Nicaraguan Habano",
-      "filler": "Nicaraguan Habano , Honduran Habano",
+      "filler": "Nicaraguan Habano, Honduran Habano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117568,7 +117758,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran Habano",
-      "filler": "Brazilian , Dominican , Honduran , Mexican",
+      "filler": "Brazilian, Dominican, Honduran, Mexican",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117602,9 +117792,11 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
-      "strength": "medium"
+      "strength": "medium",
+      "binder": "Nicaraguan Jalapa Seco",
+      "filler": "Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-mr-punchs-wieners": {
@@ -117634,10 +117826,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Honduran , Nicaraguan , Dominican Andullo",
-      "strength": "medium-full"
+      "filler": "Dominican, Honduran, Nicaraguan, Dominican Andullo",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Dark Sumatra",
+      "binder": "USA Broadleaf"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-peoples-champ": {
@@ -117669,10 +117863,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Brazilian , Dominican , Nicaraguan",
-      "strength": "medium"
+      "filler": "Brazilian, Dominican, Nicaraguan",
+      "strength": "medium",
+      "wrapper": "Honduran Habano",
+      "binder": "Mexican San Andrés"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-rare-corojo-25th-anniversary": {
@@ -117704,7 +117900,7 @@
     "specs": {
       "wrapper": "Honduran Corojo",
       "binder": "Honduran Corojo",
-      "filler": "Honduran Corojo , Habano",
+      "filler": "Honduran Corojo, Habano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117740,7 +117936,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Broadleaf",
-      "filler": "Honduran , Nicaraguan , Dominican Piloto Cubano",
+      "filler": "Honduran, Nicaraguan, Dominican Piloto Cubano",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -117776,10 +117972,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Connecticut Habano",
-      "filler": "Dominican , Nicaraguan",
-      "strength": "medium-full"
+      "filler": "Dominican, Nicaraguan",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Corojo"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "punch-us-spring-roll": {
@@ -117811,10 +118008,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Colombian , Dominican , Mexican , USA Broadleaf",
-      "strength": "medium"
+      "filler": "Colombian, Dominican, Mexican, USA Broadleaf",
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "USA Broadleaf"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "quorum-classic": {
@@ -118314,7 +118513,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Ecuadorian Sumatra",
-      "filler": "Honduran , Mexican",
+      "filler": "Honduran, Mexican",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -118421,7 +118620,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "binder": "Brazilian , Mexican",
+      "binder": "Brazilian, Mexican",
       "filler": "Nicaraguan",
       "strength": "medium"
     },
@@ -118454,7 +118653,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Costa Rican",
+      "filler": "Honduran, Costa Rican",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -118622,7 +118821,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -118815,7 +119014,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -118964,7 +119163,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -119000,7 +119199,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -119034,7 +119233,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan",
+      "filler": "Honduran, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120046,7 +120245,7 @@
     "specs": {
       "wrapper": "Ecuadorian Maduro",
       "binder": "Indonesian",
-      "filler": "Honduran , Nicaraguan , Pennsylvanian",
+      "filler": "Honduran, Nicaraguan, Pennsylvanian",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120081,7 +120280,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Indonesian",
-      "filler": "Honduran , Nicaraguan , Pennsylvanian",
+      "filler": "Honduran, Nicaraguan, Pennsylvanian",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -120114,7 +120313,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut",
       "binder": "Indonesian",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "mild-medium"
     },
     "updated": "2026-10-06",
@@ -120148,7 +120347,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Indonesian",
-      "filler": "Connecticut Broadleaf , Pennsylvania Broadleaf",
+      "filler": "Connecticut Broadleaf, Pennsylvania Broadleaf",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120213,7 +120412,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Indonesian",
-      "filler": "Ecuadorian Habano , Dominican Piloto , Pennsylvania Broadleaf",
+      "filler": "Ecuadorian Habano, Dominican Piloto, Pennsylvania Broadleaf",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -120248,7 +120447,7 @@
     "specs": {
       "wrapper": "Mexican San Andrean",
       "binder": "Sumatra",
-      "filler": "Nicaraguan , Pennsylvanian , Nicaraguan Criollo 98",
+      "filler": "Nicaraguan, Pennsylvanian, Nicaraguan Criollo 98",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -120291,7 +120490,7 @@
     "specs": {
       "wrapper": "Ecuadorian Connecticut",
       "binder": "Mexican",
-      "filler": "Nicaraguan Condega , Nicaraguan Esteli , Nicaraguan Jalapa",
+      "filler": "Nicaraguan Condega, Nicaraguan Esteli, Nicaraguan Jalapa",
       "strength": "mild-medium",
       "country": "Nicaragua",
       "length": "5 Inches",
@@ -120336,7 +120535,7 @@
     "specs": {
       "wrapper": "Ecuadorian Habano",
       "binder": "Honduran",
-      "filler": "Dominican , Honduran",
+      "filler": "Dominican, Honduran",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120512,7 +120711,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Honduran , Nicaraguan , Peruvian",
+      "filler": "Honduran, Nicaraguan, Peruvian",
       "strength": "medium",
       "country": "Honduras",
       "wrapper": "Nicaraguan",
@@ -120554,9 +120753,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "Nicaraguan Estelí",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "sancho-panza-us-extra-chido": {
@@ -120589,7 +120791,7 @@
     "vitolas": [],
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120624,9 +120826,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Ecuadorian Sumatra",
+      "binder": "USA Connecticut Broadleaf",
+      "filler": "Dominican, Nicaraguan"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "sancho-panza-us-original": {
@@ -120656,9 +120861,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Connecticut Shade",
+      "binder": "Mexican San Andrés",
+      "filler": "Brazilian Mata Fina, Dominican Ligero, Nicaraguan Viso"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "silencio-black": {
@@ -120691,7 +120899,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Dominican Piloto Cubano",
-      "filler": "Mexican San Andres , Dominican Piloto Cubano",
+      "filler": "Mexican San Andres, Dominican Piloto Cubano",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120772,7 +120980,7 @@
     "specs": {
       "wrapper": "Ecuadorian",
       "binder": "Honduran Jamastran",
-      "filler": "Nicaraguan Ometepe , Dominican Piloto",
+      "filler": "Nicaraguan Ometepe, Dominican Piloto",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -120811,7 +121019,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Brazilian , Dominican , Nicaraguan",
+      "filler": "Brazilian, Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -120885,9 +121093,10 @@
     "vitolas": [],
     "specs": {
       "binder": "Honduran Connecticut",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Mexican San Andrés"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "silencio-serie-m": {
@@ -120933,7 +121142,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Nicaraguan",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -120970,7 +121179,7 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
@@ -121142,9 +121351,11 @@
     "vitolas": [],
     "specs": {
       "binder": "Undisclosed",
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Connecticut Broadleaf Maduro",
+      "filler": "Nicaraguan, Honduran, Dominican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "trader-jacks-natural": {
@@ -121175,7 +121386,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Undisclosed",
-      "filler": "Dominican , Honduran , Nicaraguan",
+      "filler": "Dominican, Honduran, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -121209,7 +121420,7 @@
     "vitolas": [],
     "specs": {
       "binder": "Undisclosed",
-      "filler": "Dominican , Nicaraguan",
+      "filler": "Dominican, Nicaraguan",
       "strength": "medium"
     },
     "updated": "2026-10-06",
@@ -121600,10 +121811,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Esteli , Condega , Jalapa",
-      "strength": "full"
+      "filler": "Esteli, Condega, Jalapa",
+      "strength": "full",
+      "wrapper": "Nicaraguan Habano Oscuro",
+      "binder": "Indonesian"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "wildfire-b-sides": {
@@ -121633,9 +121846,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Habano-seed",
+      "binder": "Mexican San Andrés",
+      "filler": "Nicaraguan (Estelí, Jalapa)"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "wildfire-revivalist": {
@@ -121667,10 +121883,11 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Indonesian , Nicaraguan",
-      "strength": "medium-full"
+      "filler": "Indonesian, Nicaraguan",
+      "strength": "medium-full",
+      "wrapper": "Mexican"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "wildfire-hook": {
@@ -121700,9 +121917,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Honduran Jamastran",
+      "binder": "Ecuadorian Connecticut",
+      "filler": "Mexican San Andrés, Dominican Piloto, Pennsylvania Broadleaf"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "wildfire-intro": {
@@ -121734,10 +121954,12 @@
     "verified": false,
     "vitolas": [],
     "specs": {
-      "filler": "Pennsylvanian , Esteli , Jalapa",
-      "strength": "medium-full"
+      "filler": "Pennsylvanian, Esteli, Jalapa",
+      "strength": "medium-full",
+      "wrapper": "Ecuadorian Connecticut",
+      "binder": "Honduran Corojo"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-30",
     "aliases": []
   },
   "wildfire-single": {
@@ -121803,7 +122025,7 @@
     "specs": {
       "wrapper": "Ecuadorian Sumatra",
       "binder": "Nicaraguan Habano",
-      "filler": "Paraguay , Dominican Piloto , Pennsylvania Broadleaf , Jalapa",
+      "filler": "Paraguay, Dominican Piloto, Pennsylvania Broadleaf, Jalapa",
       "strength": "medium-full"
     },
     "updated": "2026-10-06",
