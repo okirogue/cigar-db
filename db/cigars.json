@@ -14582,13 +14582,37 @@
     "name": "Bellas Artes Habano",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "nuts"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "nuts"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/aj-fernandez-bellas-artes"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-31",
+    "aliases": [],
+    "specs": {
+      "wrapper": "Nicaragua (Habano Rojiso)",
+      "binder": "Nicaragua",
+      "filler": "Brazil, Honduras, Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
+    }
   },
   "aj-fernandez-bellas-artes-maduro": {
     "id": "aj-fernandez-bellas-artes-maduro",
@@ -14780,18 +14804,42 @@
     "name": "Enclave Broadleaf",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "pepper",
+        "leather",
+        "cedar"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "pepper",
+          "leather",
+          "cedar"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/enclave-broadleaf"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
       "vitolas": [
         "Nicaragua Vitolas Robusto 5x52",
         "Belicoso 6x56"
-      ]
+      ],
+      "wrapper": "USA Connecticut Broadleaf",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -14804,9 +14852,34 @@
     "name": "Enclave Habano",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "leather",
+        "cedar",
+        "earth",
+        "cocoa"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "leather",
+          "cedar",
+          "earth",
+          "cocoa"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/enclave-habano"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
@@ -14814,9 +14887,14 @@
         "Nicaragua Vitolas Robusto 5x52",
         "Toro 6x52",
         "Figurado 6½x52"
-      ]
+      ],
+      "wrapper": "Ecuador Habano",
+      "binder": "Cameroon",
+      "filler": "Nicaragua (Piloto Cubano 포함)",
+      "country": "Nicaragua",
+      "strength": "full"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": []
   },
   "aj-fernandez-last-call": {
@@ -14825,13 +14903,45 @@
     "name": "Last Call",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "coffee",
+        "leather",
+        "earth",
+        "sweet"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "coffee",
+          "leather",
+          "earth",
+          "sweet"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/aj-fernandez-last-call-habano"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
-    "aliases": []
+    "updated": "2026-12-31",
+    "aliases": [],
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
+    }
   },
   "aj-fernandez-last-call-habano": {
     "id": "aj-fernandez-last-call-habano",
@@ -14839,17 +14949,47 @@
     "name": "Last Call Habano",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "coffee",
+        "leather",
+        "earth",
+        "sweet"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "pepper",
+          "coffee",
+          "leather",
+          "earth",
+          "sweet"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/aj-fernandez-last-call-habano"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
       "vitolas": [
         "Corticas 4x52"
-      ]
+      ],
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -14862,17 +15002,47 @@
     "name": "Last Call Maduro",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "coffee",
+        "cocoa",
+        "sweet",
+        "pepper",
+        "spice",
+        "leather"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "cocoa",
+          "sweet",
+          "pepper",
+          "spice",
+          "leather"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/aj-fernandez-last-call-maduro"
+        ]
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
       "vitolas": [
         "Corticas 4x52"
-      ]
+      ],
+      "wrapper": "USA Pennsylvania Broadleaf",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -16209,6 +16379,16 @@
           "floral"
         ],
         "text": "Joya de Nicaragua Antano 1970 is a legend of a cigar. Originally born in the mid-1960s, Joya de Nicaragua was produced in Nicaragua's first cigar factory. As the years went by, however, Communist rule, war, and extreme poverty tore apart the country, including that old factory. Thankfully, though, times are better now, and with Nicaragua at the forefront of the cigar industry, the tobacco business is a booming one in the tiny Central American hot spot. Joya de Nicaragua made a comeback several years ago, this time under the brand of Antano 1970, which literally means \"Yesteryear 1970\" or \"Back Then 1970,\" a fitting title paying homage to the brand's humble roots and glory days. The brand now resides under the Drew Estate umbrella, so it's definitely in good hands. Known by many as the \"Original Nicaraguan Puro,\" Antano 1970, offers a mind-numbing blend of unusually stout Nicaraguan ligero tobaccos. That inner package is then finished with a thick, dark Nicaraguan Habano Colorado wrapper leaf. The end result is what has been dubbed the world's strongest cigar. See all Joya De Nicaragua cigars . Dark brown with deep red hues, the Nicaraguan Habano Colorado wrapper drips with natural oils. Joya de Nicaragua Antano 1970, is rugged in appearance, yet expertly crafted and nearly seamless on the roll. A firm, yet productive draw offers thick ribbons of blue smoke, heavily coating the palate like honey. Sweet black cherry, faint cedar, and a dash of Nicaraguan pepper are the main notes, soon followed by long dashes of cocoa and subtle hints of coffee. The finish is sweet and floral; no doubt a signature of Antano's rich ligero fillers. The room note from Antano 1970 is also surprisingly sweet, making this stick a potential conversation starter at the cigar lounge. Full-bodied, smooth, and brilliantly blended, Antano 1970 is most definitely a gem of a cigar. When people talk about Antano 1970 being the world's strongest cigar, they really aren't kidding. It may not slap your palate as you smoke it, but don't be fooled by its unreal smoothness and decadent flavor, as Antano 1970 will sneak up on even the most seasoned connoisseurs if smoked on an empty stomach. Antano pairs well with port wine, coffee, or cognac and should only be enjoyed by those with experience regarding full-flavored sticks. If you are daring enough to try an Antano 1970, you may also want to look into its two ultra-full-bodied counterparts: Antano 1970 Dark Corojo and Antano 1970 Gran Reserva . Whether you call it \"Yesteryear's Cigar,\" \"The World's Strongest Stogie,\" or simply \"Joya,\" Joya de Nicaragua Antano 1970, is still regarded as one of the great cigars of our time and will doubtless be renowned for years to come. Check out other Joya De Nicaragua cigars: Joya De Nicaragua Antano 1970 Joya De Nicaragua Antano Connecticut Joya de Nicaragua Antano Dark Corojo Joya de Nicaragua Antano Gran Reserva Joya de Nicaragua Black Joya De Nicaragua Cinco Decadas Joya De Nicaragua Cuatro Cinco Reserva Especial Joya De Nicaragua Joya Red Joya De Nicaragua Joya Silver Joya de Nicaragua Número Uno"
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-antano-1970"
+        ]
       }
     ],
     "verified": false,
@@ -16226,9 +16406,11 @@
       ],
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -16255,6 +16437,16 @@
           "spice"
         ],
         "text": "STRENGTH 3.5/5 Profile PUNGENT CREAMINESS AND SPICES WRAPPER ECUADORIAN CONNECTICUT SHADE BINDER NICARAGUAN FILLER NICARAGUAN RATING & AWARDS PUNGENT CREAMINESS AND SPICES Antaño CT delivers a medium to full body strength, with dynamic creaminess and intense spicy notes. Intentionally pungent to showcase the contrasts between the expected subtleties of the CT shade, and the rich and potent flavors of Nicaraguan tobacco."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-antano-ct"
+        ]
       }
     ],
     "verified": false,
@@ -16266,9 +16458,13 @@
         "Toro 6x50",
         "Corona Gorda 51/4x46",
         "Robusto 5x52"
-      ]
+      ],
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": []
   },
   "joya-de-nicaragua-antano-dark-corojo": {
@@ -16334,6 +16530,16 @@
           "espresso"
         ],
         "text": "Joya de Nicaragua Antano Dark Corojo is the follow-up cigar to the world-famous Antano 1970 , which is considered by many to be the world's strongest cigar. Well, maybe it was the strongest, until Antano Dark Corojo came along. Released a full decade after the Antano 1970 , Antano Dark Corojo took what connoisseurs loved about the 1970 and \"kicked it up a notch,\" so to speak. Long considered to be a more elegant, aficionado-style cigar, Antano Dark Corojo takes spice, flavor, and overall strength to entirely new levels. Like all Joya de Nicaragua cigars, Antano Dark Corojo is made in Nicaragua and is marketed under the Drew Estate umbrella of brands. The incredible recipe for this top shelf masterpiece consists of Nicaraguan filler tobaccos from all 3 of Nicaragua's top growing regions, a spicy Nicaraguan binder, and a dark Nicaraguan Corojo Oscuro wrapper leaf. Along with an updated recipe, a new level of strength and complexity, and luxurious black packaging, Antano Dark Corojo is offered in a variety of sizes, each decided upon based on the preferences of experienced connoisseurs. See all Joya De Nicaragua cigars. Antano Dark Corojo's 3-year-aged, dark brown, nearly black wrapper leaf oozes with glistening oils. The construction, like its predecessor, is rugged, yet elegant and seamless. An amazing roll produces a slow, cool burn and a solid, yet plentiful draw, blasting the palate with a rush of cedar and earth mingled with spicy Nicaraguan white pepper. Cocoa, black cherry, cinnamon, and leather round out the flavor profile, followed by a subtle floral burst on the finish. Overall, Antano Dark Corojo is rich, powerful, and unusually smooth. Without a doubt, it's over-the-top on the fullness scale. Obviously Antano Dark Corojo isn't a beginners' cigar. Heck, it isn't even a cigar for a seasoned enthusiast. But then again, it was never meant to be. The good people at Joya Cigars specifically intended Antano Dark Corojo to be for experienced connoisseurs. In addition, even those experienced connoisseurs should never smoke Antano Dark Corojo on an empty stomach. In fact, it makes a great finishing touch to a steak dinner, especially paired with espresso or port wine. If you enjoyed the original Antano 1970 , or are just a fan of extremely full-bodied cigars in general, there's no reason not to try this amazing offering from Joya Cigars. The \"Yesteryear Cigar\" has been revived, updated, and overhauled. Now it's better than ever. Don't take our word for it, though. Try a Joya de Nicaragua Antano Dark Corojo today and taste for yourself the true heritage of Nicaraguan cigars. Check out other Joya De Nicaragua cigars: Joya De Nicaragua Antano 1970 Joya De Nicaragua Antano Connecticut Joya de Nicaragua Antano Dark Corojo Joya de Nicaragua Antano Gran Reserva Joya de Nicaragua Black Joya De Nicaragua Cinco Decadas Joya De Nicaragua Cuatro Cinco Reserva Especial Joya De Nicaragua Joya Red Joya De Nicaragua Joya Silver Joya de Nicaragua Número Uno"
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-antano-dark-corojo"
+        ]
       }
     ],
     "verified": false,
@@ -16349,9 +16555,11 @@
         "Azarosa 41/2x52"
       ],
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Nicaragua (Corojo Oscuro)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -16388,6 +16596,16 @@
         "vitola": "",
         "tags": [],
         "text": "Joya de Nicaragua Antaño Gran Reserva is a cigar for lovers of rich, bold, refined smokes, as well as those who want a nostalgic feel to their beloved stogies. Made in Nicaragua, Antaño Gran Reserva is the first new addition to the JDN portfolio in many years. In fact, a full 15 years since the introduction of the original \"world's strongest cigar,\" the renowned Antaño 1970."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-antano-gran-reserva"
+        ]
       }
     ],
     "verified": false,
@@ -16399,9 +16617,11 @@
         "Robusto Grande 51/2x52"
       ],
       "binder": "Nicaraguan",
-      "filler": "Nicaraguan"
+      "filler": "Nicaraguan",
+      "wrapper": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -16462,6 +16682,16 @@
           "coffee"
         ],
         "text": "Over the past decade, Joya de Nicaragua has celebrated several anniversaries with cigars that have absolutely rocked the industry, so it is without question that when work started on Joya de Nicaragua Cinco de Cinco, the company’s 55 th anniversary cigar, the bar was set unimaginably high. For this project, the folks at Joya de Nicaragua started by having private blending sessions with both consumers and industry personnel, and they took the information they gathered at said events and decided on what the ideal recipe would be. They eventually settled on what they would call “the perfect scoring recipe,” which includes high-grade Nicaraguan filler and binder leaves beneath an ultra-vintage Mexican San Andres wrapper. Part of Joya de Nicaragua’s top offerings known as Obras Maestras, or “Masterpieces,” Cinco de Cinco made its debut with flying colors, earning a pair of stout 92 ratings in Cigar Aficionado and, more importantly, taking the entire cigar world by storm. Made by the incredibly skilled artisans at Fabrica de Tabacos Joya de Nicaragua, the ultra-premium vitolas are housed in shiny green and white boxes, each stick clothed with a beautiful green, white, and gold band. The box-pressed construction is nothing short of impeccable, with each and every easy puff yielding billowing clouds of dense, white smoke. As can be expected, the experience starts off with a blast of spicy Nicaraguan pepper, soon to be followed by rich cedar and sweet cinnamon. The earthy background is complemented by robust notes of dark chocolate and cocoa, along with a creamy undertone of floral sweetness. This sweetness is particularly noticeable on the retrohale, doubtless an allusion to the world-famous Antano 1970 that put the company on the map in the first place. The finish is smooth, strong, and spicy, and overall Cinco de Cinco settles at the high end of medium-full-bodied. The “Masterpiece” cigars from JDN are intended for a very experienced audience, so it is inevitably understood that Cinco de Cinco is no beginners’ cigar. Rich, complex, and highly refined, this cigar is meant for only the most discerning palates. It pairs well with coffee, port wine, or dark rum and is best enjoyed slowly, with plenty of time to savor each and every puff. If you have tried the other “Masterpiece” offerings from JDN, including Numero Uno , Cuatro Cinco , and Cinco Decadas , it is only right to give Cinco de Cinco a shot, and decide for yourself if it compares well to its top-shelf counterparts. We don’t doubt you’ll be impressed, but please, don’t take our word for it. Try a Joya de Nicaragua Cinco de Cinco and celebrate the long legacy of one of the most legendary cigar brands on the planet."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-cinco-de-cinco"
+        ]
       }
     ],
     "verified": false,
@@ -16475,9 +16705,13 @@
         "ROBUSTO GORDO 51/2x54",
         "ROBUSTO 5x50",
         "TAA EXCLUSIVE 6x60"
-      ]
+      ],
+      "wrapper": "Mexico San Andrés Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -16490,7 +16724,10 @@
     "name": "Cinco Decadas",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "sweet",
+        "spice"
+      ]
     },
     "note_sources": [
       {
@@ -16498,6 +16735,19 @@
         "vitola": "",
         "tags": [],
         "text": "A fitting anniversary tribute to one of the world's most iconic brands, the Joya de Nicaragua Cinco Décadas is an exquisite and elegant ultra-premium cigar. There are very few cigar companies able to celebrate their 50th year in the business, and even fewer with the track record of Joya de Nicaragua. From the original Nicaraguan puro exported in 1968, to the notorious Antaño which kickstarted the strong-cigar revolution, and now to this pinnacle of tobacco creativity. Skillfully built using only the choicest leaves from JdN's vast collection of well-aged Nicaraguan longleaf, nothing was left on the table when it came to crafting their finest smoke ever."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "sweet",
+          "spice"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-cinco-decadas"
+        ]
       }
     ],
     "verified": false,
@@ -16508,9 +16758,14 @@
         "Diadema 6x54",
         "Fundador 6x54",
         "El Doctor 6x52"
-      ]
+      ],
+      "wrapper": "Nicaragua",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -16656,6 +16911,16 @@
           "nuts"
         ],
         "text": "Coffee , Spice , Nuts Available. Learn about Joya de Nicaragua Cuatro Cinco Cigars. Check out reviews and get details on Cuatro Cinco"
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-cuatro-cinco"
+        ]
       }
     ],
     "verified": false,
@@ -16669,9 +16934,11 @@
       ],
       "binder": "Dominican",
       "filler": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Nicaragua Habano (Colorado Maduro)",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -16980,6 +17247,16 @@
           "cherry"
         ],
         "text": "BINDER MEXICAN SAN ANDRÉS FILLER NICARAGUAN RATINGS & AWARDS AN UNDULGING MATCHING OF FLAVORS This box pressed cigar delivers a dynamic complexity of fresh spice, chocolate and cherry notes."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-silver"
+        ]
       }
     ],
     "verified": false,
@@ -16991,9 +17268,11 @@
       "vitolas": [
         "Toro 6x52",
         "Robusto 5x50"
-      ]
+      ],
+      "wrapper": "Ecuador Habano",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": [
       "joya silver"
     ]
@@ -17185,6 +17464,16 @@
           "spice"
         ],
         "text": "STRENGTH 3/5 Profile WOODY WITH REFINED SPICY NOTES WRAPPER NICARAGUAN H. CRIOLLO COLORADO BINDER NICARAGUAN FILLER NICARAGUAN WOODY WITH REFINED SPICY NOTES This cigars is an upgrade to the authentic and affordable Nicaraguan flavor with a more thorough tobacco selection. It showcases the true flavors of Nicaragua, in a more refined and elegant experience."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-rosalones-reserva"
+        ]
       }
     ],
     "verified": false,
@@ -17195,9 +17484,14 @@
         "RR 546 51/2x46",
         "RR 550 5x50",
         "RR 444 4x44"
-      ]
+      ],
+      "wrapper": "Nicaragua Criollo",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -28858,9 +29152,12 @@
       "strength": "mild",
       "factory_vitola": "Coronas Gordas",
       "strength_felt": "medium",
-      "country": "Cuba"
+      "country": "Cuba",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba"
     },
-    "updated": "2026-11-19",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -31133,14 +31430,32 @@
           "cream"
         ],
         "text": " Two years ago La Aurora Original Blends ventured into the market and now they introduce their latest release, La Aurora Original Blends Maduro 1985. La Aurora 1985 opens with a rich mineral earth flavor with gentle touches of pepper, almond notes step into the fold alongside sweet dried fruit flavors mixed with an elegant dark chocolate panache. Subtle notes of coffee cream are present, but are subtle compared to the tropical fruit notes that stamp the finish. Wrapper: Brazil Binder: Nicaragua Filler: Nicaragua Formats and sizes: Toro: (5 3/4 X 54) Churchill: (7 X 47) Robusto: (5 X 50) Gran Toro: (6 X 58) MSRP in USA by format: La Aurora 1985 Maduro Toro: USD$6.00/cigar La Aurora 1985 Maduro Churchill: USD$6.00/cigar La Aurora 1985 Maduro Robusto: USD$5.75/cigar La Aurora 1985 Maduro Gran Toro: USD$6.25/cigar "
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-1985-maduro",
+          "https://blindmanspuff.com/blind-cigar-review-la-aurora-1985-maduro-robusto/"
+        ]
       }
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Brazil Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Dominican Republic",
+      "strength": "medium-full"
     }
   },
   "la-flor-dominicana-suave": {
@@ -31367,14 +31682,30 @@
           "sweet"
         ],
         "text": "It’s been quite some time since Jonathan Drew and his team shook the premium cigar world with the release of Liga Privada. Now, the bar has been raised even higher with Liga Privada H99. The first addition to the Liga Privada family in nearly a decade, H99 hails from Nicaragua, where it is handcrafted at the world-famous La Gran Fabrica Drew Estate. Let’s be honest—this is a Drew Estate cigar, and it’s in the Liga family. There’s no way it could be anything less than spectacular. And spectacular it is. The recipe for this incredible blend tells a big part of the story. The filler consists of leaves from Honduras, Nicaragua, and the good ol’ USA. That third component? Pennsylvania Broadleaf—specifically, the fabled Green River One Sucker, regarded by many as the most potent tobacco in existence. The binder is a San Andrés Negro Ultimo Corte leaf from Mexico, while the wrapper is a hybrid, stalk-cut Habano Corojo-seed leaf grown in the Connecticut River Valley. Sounds intriguing, doesn’t it? Well, the folks at Cigar Aficionado thought so, awarding it a very respectable 91 rating. It comes in the same cedar chests as the Liga Privada we know and love, with the same simple, utilitarian white bands on every vitola. This time, though, the ink is a deep red—signaling that you’re about to experience the H99 series, and that you’d better get ready. The roll is flawless, the wrapper oily and dark, the draw effortless, and the smoke production immense. From the first billowing cloud of silky blue smoke, the palate is greeted with a burst of pepper mingled with cinnamon. This opening quickly gives way to a rich medley of dark chocolate, espresso, and clove. An earthy tobacco core holds it all together, lending bold strength to the blend, while the finish is long, rich, and sweet. Complex, balanced, and just a hair shy of full-bodied, Liga Privada H99 proves itself a worthy addition to the legendary Liga Privada family. Made specifically for the most experienced and discerning connoisseurs, H99 is not a stick for just anyone. A years-long history of tasting and dabbling in the world of premium cigars is simply a requirement if someone is going to truly enjoy such a treat. Paired with scotch or your favorite bourbon, this cigar is a beautiful way to relax after a steak dinner or any one of life’s special events. Compared to the original T52 or No. 9 , this one seems to do its own thing. It has all the good parts of both, and then some more on top of that. For an unforgettable cigar experience and something that will satisfy even the priviest cigar freak, Liga Privada H99 by Drew Estate is certainly a choice one cannot afford to miss out on."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/liga-privada-h99"
+        ]
       }
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Corojo",
+      "binder": "Mexico (San Andrés)",
+      "filler": "Honduras, Nicaragua, USA (Pennsylvania)",
+      "country": "Nicaragua"
     }
   },
   "liga-privada-unico": {
@@ -33434,7 +33765,7 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -33444,7 +33775,11 @@
       "length_in": "6.3",
       "ring_gauge": "52",
       "strength": "mild",
-      "factory_vitola": "Fragancias"
+      "factory_vitola": "Fragancias",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-magnum-54": {
@@ -33668,7 +34003,7 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -33678,7 +34013,11 @@
       "length_in": "5.1",
       "ring_gauge": "42",
       "strength": "medium",
-      "factory_vitola": "Marevas"
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "vegas-robaina-unicos": {
@@ -33725,7 +34064,7 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -33736,7 +34075,11 @@
       "ring_gauge": "52",
       "strength": "medium-full",
       "factory_vitola": "Pirámides",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Unicos",
@@ -33782,7 +34125,7 @@
     ],
     "verified": false,
     "vitolas": [],
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -33792,7 +34135,11 @@
       "length_in": "3.9",
       "ring_gauge": "54",
       "strength": "full",
-      "factory_vitola": "Centrogordos"
+      "factory_vitola": "Centrogordos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "601-green-label-oscuro": {
@@ -37771,7 +38118,14 @@
     "name": "Aged Maduro",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "sweet",
+        "cocoa",
+        "coffee",
+        "spice",
+        "pepper",
+        "cream"
+      ]
     },
     "note_sources": [
       {
@@ -37779,13 +38133,37 @@
         "vitola": "",
         "tags": [],
         "text": "While Maduro cigars are widely available, the Ashton Aged Maduro stands as a sophisticated outlier that demands to be experienced. Ashton is globally recognized for its high-end Sun Grown offerings, but this dark, enticing line proves the brand’s mastery extends across all profiles. The blend's reputation is well-earned, having received multiple 90+ ratings from Cigar Aficionado . The Aged Maduro derives its signature character and striking visual appeal from a meticulously selected Connecticut Broadleaf wrapper , which undergoes a lengthy, natural fermentation process to achieve its iconic near-black hue."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "sweet",
+          "cocoa",
+          "coffee",
+          "spice",
+          "pepper",
+          "cream"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-maduro"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Broadleaf",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "ashton-cabinet": {
@@ -37794,7 +38172,13 @@
     "name": "Cabinet",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "cream",
+        "spice",
+        "sweet",
+        "nuts",
+        "woody"
+      ]
     },
     "note_sources": [
       {
@@ -37802,13 +38186,36 @@
         "vitola": "",
         "tags": [],
         "text": "The Ashton Cabinet cigar stands on its own against any other world-class mild cigar. Built by Tabacalera Fuente for brand owner Robert Levin, this classic take on Connecticut-wrapped cigars has as its foundation six different well-aged Dominican tobaccos, all at least 4 to 5 years removed from the day of harvest. The fine shade wrapper is even older, fermented to a deep, golden hue and patiently stored until needed by rolling room craftsmen."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "cream",
+          "spice",
+          "sweet",
+          "nuts",
+          "woody"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-cabinet"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Shade",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "mild"
     }
   },
   "ashton-classic": {
@@ -37843,13 +38250,30 @@
           "spice"
         ],
         "text": "As one of the best selling cigars in the USA , sometimes it seems like the Ashton Classic cigar has been around since the beginning of time, yet here it still stands to beat the pants off of more rookie mild smokes left and right. Crafted during the heady days of the mid-90's cigar boom by Robert Levin and the geniuses at Arturo Fuente, it has survived and thrived despite the onslaught of hundreds of upstarts in the revitalized tobacco business. How it has accomplished the feat is a fairly simple matter of taking the best Dominican tobacco, carefully fermenting and aging them for three to four years, then marrying them within an ultra-silky and flawless Connecticut Shade wrapper. New cigar lovers and seasoned connoisseurs discover and relive their affinity for premium cigars with the 92-rated Ashton Classic by Cigar Aficionado. We all know that a large amount of skill and a bit of luck go into creating a truly world-class cigar. But when you lay your eyes for the very first time on an Ashton Classic cigar, you will begin to realize just how special they are. Glossy and golden, each vitola carries a regal bearing beneath the simple white and black bands they proudly wear. Crisp aromas of fresh hay and peat roll off the seamless outer layer and the cold draw reveals hints of nuts and citrus . The thick smoke provided by the Connecticut leaf is appropriately grassy once alight, with the rich interior offering café con leche, orange peel, almond, and vanilla . Towards the nub you are likely to discover some caramelized sweetness and soft spice keeping any bitterness at bay, so definitely watch your fingers. Delicious and smooth from top to bottom, this is a cigar capable of satisfying everyone. The complete novice will delight in the rich taste that doesn't overwhelm the senses, while the depth of complexity creates a savory treat for the grizzled veteran. Always good to have on hand, you will be richly rewarded each time you grab an Ashton Classic."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Shade",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "mild"
     }
   },
   "ashton-connecticut": {
@@ -37907,13 +38331,30 @@
           "pepper"
         ],
         "text": "An ultra-premium in every sense, the Ashton Estate Sun Grown (ESG) cigar was created to celebrate the 20th anniversary of the Ashton brand and represents the best of the cigar-making craft. The pinnacle of a collaborative effort between tobacconist Robert Levin and Tabacalera Fuente, it contains a unique blend of artfully aged tobaccos from the Dominican Republic. But what makes this cigar special is the wrapper, culled from only the highest primings of plants located within the Chateau de la Fuente estate and grown only for the ESG in very limited quantities. (Shop other Ashton Cigars ) The highly stylized band of the Ashton ESG adds glamor to an appearance otherwise in need of little enhancement. Minimal veining adds texture to a flawless, chewy leaf that exudes scents of spice and peat. The first few puffs deliver wood and coffee notes in a balanced and smooth manner, with a sweet caramel added into the first third. The taste shifts to spice and almond as the smoke progresses, the salt and pepper ash is somewhat flaky but strong. The final third of the cigar is a crescendo of flavors, heavily influenced by the return of the caramel now toasted to a crisp toffee. Priced for special occasions, the Ashton Estate Sun Grown will be hard to resist even after a lunch of burgers and fries on the patio of the local country club, but having a box available in the humidor will make it easier to indulge for even the most mundane of celebrations. A medium to full cigar on par with the Arturo Fuente Opus X or Padron Anniversary 1964, it will delight even the most jaded of cigar aficionados."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-esg"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Dominican Republic (Chateau de la Fuente)",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "ashton-heritage-puro-sol": {
@@ -37957,13 +38398,30 @@
           "butter"
         ],
         "text": "Ashton Symmetry is an amazing premium cigar that is full of \"firsts\". Not only is this the first new line from Ashton since the much heralded ESG line in 2006, but it is also the first line from Ashton that uses Nicaraguan Tobacco. Made in the Dominican Republic at the Fuente factory, Ashton Symmetry is a mild-to-medium bodied cigar comprised of Dominican and Nicaraguan filler tobacco, a Dominican binder, and an oily Ecuadorian Habano wrapper."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-symmetry"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic, Nicaragua",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "ashton-virgin-sun-grown": {
@@ -37972,7 +38430,14 @@
     "name": "Virgin Sun Grown",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "sweet",
+        "coffee",
+        "cocoa",
+        "pepper",
+        "leather"
+      ]
     },
     "note_sources": [
       {
@@ -37980,13 +38445,37 @@
         "vitola": "",
         "tags": [],
         "text": "Released in 1999, the Ashton Virgin Sun Grown (VSG) cigar represents the evolution of Ashton Cigars from a respectable Cigar Boom-era line into a premium brand capable of satisfying smokers who prefer modern, fuller-bodied blends. An early 93 rating has consistently been upheld by more recent reviews, and continued demand has proven the VSG capable of finding new fans as well as keeping knowledgeable aficionados coming back for more. Blended by Carlos Fuente Jr. of Tabacalera Fuente, the cigar utilizes 4 and 5 year old Dominican tobacco tucked into a redolent Ecuadoran wrapper hailing from a private estate held by the Oliva family and produced specifically for the VSG."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "sweet",
+          "coffee",
+          "cocoa",
+          "pepper",
+          "leather"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-vsg"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "ashton-vsg": {
@@ -37995,14 +38484,46 @@
     "name": "VSG",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "sweet",
+        "coffee",
+        "cocoa",
+        "pepper",
+        "leather"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "sweet",
+          "coffee",
+          "cocoa",
+          "pepper",
+          "leather"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/ashton-vsg"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "asylum-12": {
@@ -59485,10 +60006,20 @@
         "vitola": "",
         "tags": [],
         "text": "Joya de Nicaragua Antano Connecticut is one of the most highly esteemed Connecticut cigars in recent years. Manufactured for Drew Estate in the Fabrica de Tabacos Joya de Nicaragua factory in Nicaragua, this phenomenal concoction is essentially one of the world's strongest cigars, Joya de Nicaragua Antano 1970, draped in a Connecticut wrapper. Neither mild like a Connecticut nor strong like the original, this upscale blend of Nicaraguan filler and binder tobaccos along with its Ecuadorian Connecticut wrapper leaf combine to make a beautiful flavor profile built to impress fans of the former and the latter alike. Even the folks at Cigar Aficionado seem to think so, as a prompt pair of 93 ratings tells the story."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-antano-ct"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -59497,7 +60028,9 @@
     "specs": {
       "binder": "Nicaraguan",
       "filler": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Ecuador Connecticut Shade",
+      "country": "Nicaragua"
     }
   },
   "joya-de-nicaragua-antano-gran-reserva-gt20": {
@@ -59831,12 +60364,30 @@
       "official": [],
       "review": []
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-red-white-and-blue"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     }
   },
   "joya-de-nicaragua-rosalones-connecticut": {
@@ -61235,14 +61786,52 @@
     "name": "107 Ecuador",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "cedar",
+        "spice",
+        "earth",
+        "sweet",
+        "pepper",
+        "toast",
+        "leather",
+        "coffee"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "spice",
+          "earth",
+          "sweet",
+          "pepper",
+          "toast",
+          "leather",
+          "coffee"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-107-ecuador",
+          "https://jrcigars.com/item/la-aurora-107-ecuador/robusto/LA07ER.html",
+          "https://www.cigarsinternational.com/product/la-aurora-107/LAD-PM.html"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra (Sun Grown)",
+      "binder": "Dominican Republic (Cibao)",
+      "filler": "Dominican Republic, Nicaragua (JR·CI는 Peru 포함 표기)",
+      "country": "Dominican Republic",
+      "strength": "medium-full"
     }
   },
   "la-aurora-107-nicaragua": {
@@ -61323,14 +61912,44 @@
     "name": "115 Aniversario",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "pepper",
+        "woody",
+        "nuts",
+        "citrus",
+        "cream"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "pepper",
+          "woody",
+          "nuts",
+          "citrus",
+          "cream"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-115th"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador",
+      "binder": "Brazil",
+      "filler": "Brazil, Dominican Republic, Nicaragua",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "la-aurora-120th-anniversary": {
@@ -61339,14 +61958,46 @@
     "name": "120th Anniversary",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "cedar",
+        "coffee",
+        "sweet",
+        "pepper",
+        "cocoa"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "cedar",
+          "coffee",
+          "sweet",
+          "pepper",
+          "cocoa"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-120th-anniversary"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Dominican Republic (Havana 92)",
+      "binder": "Dominican Republic (Olor, Valle del Cibao)",
+      "filler": "Dominican Republic (Corojo, Olor, Piloto Cubano)",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "la-aurora-adn-dominicano-dna": {
@@ -61355,14 +62006,46 @@
     "name": "ADN Dominicano DNA",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "woody",
+        "cocoa",
+        "leather",
+        "pepper",
+        "cream"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "woody",
+          "cocoa",
+          "leather",
+          "pepper",
+          "cream"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-dominican-dna"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Dominican Republic",
+      "binder": "Cameroon",
+      "filler": "Dominican Republic, Nicaragua, USA (Pennsylvania)",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-aurora-barrel-aged-karl-malone": {
@@ -61558,14 +62241,40 @@
     "name": "Corojo 1962",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "cedar",
+        "earth",
+        "nuts"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "cedar",
+          "earth",
+          "nuts"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-1962-corojo"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Corojo",
+      "binder": "Ecuador",
+      "filler": "Dominican Republic, Nicaragua",
+      "country": "Dominican Republic",
+      "strength": "medium"
     }
   },
   "la-aurora-embassador-brazil-maduro": {
@@ -61592,12 +62301,30 @@
       "official": [],
       "review": []
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-aurora-family-creed-perseverancia"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA (Pennsylvania Broadleaf)",
+      "binder": "Mexico (San Andrés)",
+      "filler": "Dominican Republic, Nicaragua, USA",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-aurora-preferidos-1903": {
@@ -61736,13 +62463,30 @@
           "sweet"
         ],
         "text": "Litto Gomez has been churning out cigar hits for over twenty years now, a remarkable achievement eclipsed only by the succulent new release created to celebrate this milestone: the La Flor Dominicana 1994. For those of you doing the math, yes it's true that LFD wasn't founded until '96 but this new smoke is meant to commemorate an earlier moment when Litto bravely leapt into the deep end of the cigar biz. Though that initial foray would last just a couple of years, it would lead directly to the La Flor we know and love today. Can you imagine a world where this didn't happen? Inconceivable is the nightmare scenario where Gomez's Dominican-based La Canela farm never became responsible for some of the best tobaccos ever tasted. (See more La Flor Dominicana Cigars ) Joyfully, our reality is a place where those lush soils provide for a wealth of luscious filler and binder jammed into each stick. An oily Mexican San Andres has been laid over the top to further smooth and refine the ligero-heavy blend found in each of the four LFD 1994 vitolas, plus it has the added benefit of providing a seamless appearance and a hefty barnyard aroma to the whole affair. From the outset, expect each richly rewarding draw to load the palate with a meaty earthiness spiked with black pepper and carrying a bundle of leather and cedar and cream. The glistening wrapper makes its presence known during the second half of the smoke, where a touch of stone fruit sweetness and plateau of strength at medium-full makes for a long, slow slide into happiness. Daily go-to or special occasion luxury? A seemingly easy enough question that will go right out the window the first time you light one up. You don't have to decide now so go ahead and grab some La Flor Dominicana 1994 to smoke at your earliest chance. We'll be here with more when you get back."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-1994"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Mexico (San Andrés)",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-25th-anniversary": {
@@ -61825,13 +62569,30 @@
           "honey"
         ],
         "text": "As the saying goes, true classics never get old, and in the world of cigars, this is personified by masterpieces like La Flor Dominicana Air Bender . Created by world-renowned blender and cigar maker Litto Gomez , this incredible example of tobacco art is crafted by loving hands at his own Tabacalera La Flor in the Dominican Republic. Built for power and velvety smoothness, Air Bender consists of a rich blend of estate grown Dominican filler and binder tobacco wrapped in a beautiful Habano leaf grown in the volcanic soil of Ecuador. Being a part of the celebrated LFD family is no small thing, but Air Bender has more than proved itself over the years, earning spots on no less than 3 separate Cigar Aficionado Top 25 lists and a slew of 90+ ratings that is too big to count, the highest being a phenomenal 94. Made for true connoisseurs, Air Bender takes everything you already know and love about La Flor Dominicana to an entirely new level. The unmistakable LFD logo forms the centerpiece of the black, red, and gold band, one that has become somewhat of an icon in the world of premium cigars over the years. Construction is impeccable, with each stick offering a smooth and productive draw and every flake of ash holding tight until properly knocked off. The silky blue smoke offers an initial blast of red pepper and sweet cedar . This paves the way for the backbone of earthy Dominican raw tobacco flavor that is wonderfully speckled with hints of cinnamon and black cherry . The finish is smooth and sweet, pulling everything together with a final dose of honey off the tip of the tongue. Complex, full-bodied , and incredibly satisfying, Air Bender demonstrates every quality an ultra-premium cigar could possibly include. By no means a beginners’ cigar, Air Bender is meant for the experienced . Full-bodied, rich, complex, and incomprehensibly balanced, this package requires a well-seasoned palate, a patient tempo, and someone who can tolerate a classic powerhouse cigar. Similar to the infamous Double Ligero series, Air Bender pairs beautifully with scotch, bourbon, cognac, or your favorite full-bodied beer, but make sure to smoke it on a full stomach. Who would have thought that nearly two decades after its debut, it would still be one of the most sought-after Dominican cigars on the market? Not only has it stood the test of time, Air Bender has proven that when a cigar is made with the utmost passion and enthusiasm, failure is never even a possibility. Enjoy one of the great cigars of our time and savor the strong side of Dominican cigars with La Flor Dominicana Air Bender."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-air-bender"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-air-bender-maduro": {
@@ -61911,13 +62672,29 @@
           "floral"
         ],
         "text": "Cigar Aficionado Top 25 Cigars of 2016 - #1 - Rated 96! Imagine yourself a matador standing in a large bullring in the South of Spain; a crowd of rousing cigars from around the world filling the stands and vying for your attention when from behind you feel the hot breath of the LFD Andalusian Bull breathing down your neck. Turning slowly with cape in hand, you find yourself in the shadows of the #1 cigar of 2016, an imposing beast of a stick birthed by the hands of Litto Gomez within his legendary Tabacalera La Flor factory. A ruddy, nearly impenetrable Ecuadorian Corojo hide protects the slightly more delicate Dominican Criollo '98 and Pelo de Oro within, and you have no choice but to strike your lighter and press the attack. (See more La Flor Dominicana Cigars ) A tapered 6 1/2\" inch figurado, reaching a full 64-ring gauge at the foot, the La Flor Dominicana Andalusian Bull unique shape is based on an old cigar mold found during travels through Belgium. The green and gold band, with its torero silhouette and Picasso's script, hearkens back to Gomez's Spanish homeland, but the cigar's heart dwells firmly in the New World. Freshly lit, rich dark chocolate and smooth, creamy leather will pour out of the barrel to signal the beginning of the struggle you will wage against near-overwhelming flavor. Throughout the two-and-a-half-hour experience, you will dig deep into thick layers of black pepper, aged hickory, and loamy earth underlying more subtle orange peel, burnt sugar, buttercream, and mint overtones showered down on your palette like bundles of flowers to the arena floor. A feeling of supreme satisfaction will wash over you as you finally lay down a still-smoldering LFD Andalusian Bull for the final time. You will have conquered a cigar few others get to experience, due to their scarcity and habit of flying off the shelves at the slightest provocation. It would behoove you to grab them right now if in stock, or you will end up running the streets in a futile search for more."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-andalusian-bull"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Corojo",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic"
     }
   },
   "la-flor-dominicana-cameroon-cabinet": {
@@ -61950,13 +62727,30 @@
           "coffee"
         ],
         "text": "Cameroon wrapped cigars are not nearly as fashionable as they used to be, but don't tell that to a La Flor Dominicana Cameroon Cabinet. All it knows and cares about is delivering consistent flavor and satisfaction, the same qualities it's been dishing out since launching in 2007 and which led to Top 25 honors as recently as 2012. This persistence of character might be due to Litto Gomez' commitment to all aspects of his creation or it could be the choice Dominican and Nicaraguan blend that forms the heart of each stogie. Either way, this is one great stick. (See more La Flor Dominicana Cigars ) Perhaps one of the reasons you don't see more Cameroon cigars is that the leaf itself, especially from a higher priming like this one, is not particularly attractive, with some noticeable veins and a splotchy appearance. It's also thin and delicate which means it doesn't hide underlying lumps very well and is more prone to be damaged during rolling or boxing. Despite these minor aesthetic drawbacks, the wonderfully pungent fragrance should clue you in that the LFD Cameroon Cabinet is a force to be reckoned with. The characteristic spice of the leaf, like a cross between nutmeg and clove, breaks across the palate from the moment the cigar is lit. This is followed soon after by crisp cedar, white pepper and a touch of molasses all of which lasts through to the end. Available in rugged boxes of fifty, there are few better ways to fill your humidor than with a collection of La Flor Dominicana Cameroon Cabinets. They pair just as well with a morning coffee as they do beside a sipped evening whiskey so you'll probably end up burning them faster than expected. Just keep an eye on your stash so you don't run out. Having to wait for your favorite smoke is not much fun."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-cameroon-cabinet"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Cameroon",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic, Nicaragua",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-capitulo": {
@@ -62091,13 +62885,30 @@
           "coffee"
         ],
         "text": "In case you've been wondering, yes, the Coronado by La Flor cigar has been MIA recently but fans of that full-bodied beast can relax because it's now back under a new name: the La Flor Dominicana Coronado. Not much of a difference we know, but it helps to emphasize the cigar's status as a valued and important part of the LFD brand. What hasn't changed is the 93-rated blend, which led the Coronado to be named as the #2 cigar of 2006. Beginning with a sultry selection of LFD's own La Canela farm-grown filler and binder tobaccos, the torcedores at La Flor seal the deal by using a Nicaraguan Habano Sun Grown wrapper grown in the Jalapa Valley by Nestor Plasencia. (See more La Flor Dominicana Cigars ) With a crowned band proudly bearing the 'LFD' logo embossed in gold on a red field, the Coronado is ruggedly handsome and sits heavy in the hand. Unlit there is a pronounced fresh hay/barnyard aroma and a draw test delivers some spice alongside the robust tobacco essences. One might not expect a company like LFD, with their reputation for strong, ligero-laden smokes, to be able to provide for more nuanced flavors but the Coronado starts out exceedingly creamy. With plenty of smooth cedar, licorice and rich milk chocolate to compliment the robust black pepper and roasted coffee that form the base profile, you'll almost forget this is a medium-full strength stick until it hits you upside the head. If you're an aficionado who likes to hang onto old sticks, now is the time to smoke your Coronado by La Flor and make room for a new collection of La Flor Dominicana Coronado's. Not only will this prove what a little aging can do to an already great stick, it will give you something to look forward to. But you might want to pick up an extra box 'cause it'll be hard to keep your hands off all of them."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/lfd-coronado"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano (Sun Grown)",
+      "binder": "Dominican Republic (Corojo)",
+      "filler": "Dominican Republic (Sumatra, Piloto Cubano)",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-double-claro": {
@@ -62172,13 +62983,30 @@
           "floral"
         ],
         "text": "The Double Ligero line from La Flor Dominicana is one of the most famous cigar brands of all time. Noted for its immense potency, renowned craftsmanship, and unique, masterfully blended flavor profile, LFD Double Ligero is an unmistakeable cigar hall-of-famer. Made in Santiago, Dominican Republic under the discretion of master blender and tobacco expert Litto Gomez, this cigar contains a rich all-ligero filler and binder blend of smooth Dominican tobacco. It is then finished with a dark Ecuadorian sun grown wrapper. (See more La Flor Dominicana Cigars ) Opening up with a barrage of spice and cedar, the intensity of this cigar makes its presence felt early on. The flavor profile quickly turns sweet, with heavy floral notes and chocolatey undertones. It goes well with dark rum or tawny port and makes a great smoke for before bed. Comparable sticks include Air Bender and JDN Antano. La Flor Dominicana Double Ligero: A timeless masterpiece."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-double-ligero"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-double-ligero-maduro": {
@@ -62341,14 +63169,40 @@
     "name": "Ligero Cabinet Oscuro",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "cocoa",
+        "pepper"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "spice",
+          "cocoa",
+          "pepper"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-ligero-cabinet-oscuro"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra (Oscuro)",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-ligero-oscuro-cabinet": {
@@ -62377,13 +63231,30 @@
           "tea"
         ],
         "text": "Do you remember your first La Flor Dominicana Ligero Oscuro cigar, with all of its raw yet supple power? How from the first moment you lit that broad and well-packed foot you discovered a mouth-watering pungency that left you completely satisfied, yet somehow still wanting to light another right away? We know that lately you've been wandering the wastelands searching for a similar experience, trying cigars left and right; searching for the same savory goodness, a comparable full-bodied dream machine. Come back home and take a seat at the feast of flavor provided by aged Domincan fillers and a prime Ecuadorian Sumatra wrapper. (See more La Flor Dominicana Cigars ) Although of comparable, if not the exact same, type as found on the original La Flor Dominicana Ligero, the Ligero Oscuro's outer leaf has been further fermented until it has taken on a beautifully dark and sultry color and a smooth, pleasing aroma. Beyond aesthetic considerations, this additional aging has also imparted distinct flavor characteristics which start on your lips and reach down into the furthest reaches of your soul as you smoke. Cocoa and currant, espresso and white pepper, your taste buds will thank you from the first time those thick plumes reach your tongue to the moment one last, cool retrohale leaves you happy and relaxed. First and foremost, a solid handmade built to find favor with smokers who prefer things a bit on the heavy side, the second best thing about these cigars is how affordable they are in relation to their flavor. Packed into generous cabinet boxes of twenty-four, La Flor Dominicana Ligero Oscuro serves as a daily treat with an iced tea just as well as it does as a special occasion stalwart with a single malt Scotch. Check 'em out today."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-ligero-cabinet-oscuro"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra (Oscuro)",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-limited-edition": {
@@ -62566,13 +63437,30 @@
           "cinnamon"
         ],
         "text": "One look at its flashy gold packaging and impeccable construction, and one would argue that La Flor Dominicana Oro is brand owner Litto Gomez’s crowning achievement. Available in several sizes and presentations since its debut many years ago, this blend has earned more 90+ ratings over the years than some entire brand names. Two appearances on Cigar Aficionado’s Top 25 list also belong to the golden one, as well as spots on numerous other “best of” lists throughout the cigar world. A world-class blend of Gomez’s own Dominican tobacco grown on his famed La Canela farms forms the filler and binder, and a stunning and unique Nicaraguan Habano wrapper leaf finishes things off. After all is said and done, you’re left with a cigar that is as delicious as it is beautiful, and there’s no doubt that it is one of Gomez’s most potent creations to date. Each vitola is adorned with an opulent golden band, paying homage to Litto Gomez’s former days as a jeweler before entering the cigar business. The roll is nearly seamless, and the heft of the cigar leads one to believe it has been crafted by some of the best hands on the planet. Once cut and lit, this incredible gem offers a smooth and productive draw that bathes the palate in silky blue smoke. Starting off with a wave of white pepper and cedar , things soon turn sweet before the first third is complete. A hefty dose of Gomez’s trademark floral sweetness forms the backbone of the flavor profile, and a bold cascade of earthy, spicy raw tobacco flavor lies beneath. Cocoa, espresso, and cinnamon dance around on the tip of the tongue, and the finish is heavy and sweet. To call it full-bodied does it no justice. This cigar is simply powerful. Made for the most seasoned of connoisseurs, the full-bodied powerhouse that is La Flor Dominicana Oro dazzles the taste buds while providing an intense smoking experience that you will never forget. Pair this one with the finest scotch or bourbon, or enjoy it alongside a stout glass of tawny port for a full, sweet, and rich experience. Fans of the famous Double Ligero or Air Bender lines will be sure to enjoy this treat, as it seems to take all the best parts of each and combine them into one bold package. “Oro” literally translates to “Gold,” and millions of cigar connoisseurs who have compared this stick to the most precious of metals can’t be wrong. It’s not every day that you come across something like this, and these babies aren’t exactly easy to come by, so don’t hesitate today to enjoy one of the finest full-bodied cigar masterpieces with La Flor Dominicana Oro."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/la-flor-dominicana-oro"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua",
+      "binder": "Dominican Republic",
+      "filler": "Dominican Republic",
+      "country": "Dominican Republic",
+      "strength": "full"
     }
   },
   "la-flor-dominicana-oro-maduro": {
@@ -64008,13 +64896,30 @@
           "sweet"
         ],
         "text": "Few cigars have shaped the modern premium cigar landscape quite like Liga Privada No. 9. What began as a private blend reserved exclusively for Drew Estate's executives quickly became one of the industry's most celebrated cigars, earning countless accolades and developing a fiercely loyal following around the world. A decade later, Drew Estate commemorates that remarkable journey with the Liga Privada 10 Aniversario —a limited-edition release that honors ten years of innovation while pushing the Liga Privada legacy into exciting new territory. Handcrafted at La Gran Fabrica Drew Estate in Nicaragua, the 10 Aniversario showcases a remarkable Connecticut River Valley Criollo wrapper grown exclusively for Drew Estate in collaboration with some of the region's most respected tobacco farmers. Beneath this rare wrapper rests a bold Mexican San Andrés Otapan Negro Último Corte binder surrounding a carefully aged blend of premium Nicaraguan and Honduran long-fillers . The result is a full-bodied cigar that exemplifies Liga Privada's uncompromising commitment to exceptional tobacco and meticulous blending. Like every great Liga release, construction is flawless from the very first light. The distinctive Cola de Pescado (fishtail) cap and traditional closed foot not only create a striking appearance but also deliver an unforgettable opening burst of concentrated flavor. Thick, velvety smoke coats the palate with bold notes of black pepper, earthy richness, and aged tobacco , followed by layers of sharp cheddar, cedar, dark spice, and natural sweetness . As the cigar develops, the unique Connecticut Criollo wrapper reveals remarkable depth and complexity while maintaining the powerful character Liga Privada enthusiasts have come to expect. Produced in extremely limited quantities, the Liga Privada 10 Aniversario is more than a celebration of an iconic cigar, it is a testament to Drew Estate's relentless pursuit of perfection. Rich, bold, and unapologetically complex, this anniversary release captures everything that has made Liga Privada one of the most respected names in premium cigars. For longtime Liga devotees, collectors of rare releases, and smokers who appreciate full-bodied cigars crafted without compromise, the Liga Privada 10 Aniversario is a fitting tribute to ten extraordinary years of excellence."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/liga-privada-aniversario"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Criollo",
+      "binder": "Mexico (San Andrés)",
+      "filler": "Nicaragua, Honduras",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "liga-privada-aniversario": {
@@ -64023,14 +64928,48 @@
     "name": "Aniversario",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "coffee",
+        "spice",
+        "earth",
+        "pepper",
+        "cocoa",
+        "sweet",
+        "leather"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [
+          "coffee",
+          "spice",
+          "earth",
+          "pepper",
+          "cocoa",
+          "sweet",
+          "leather"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/liga-privada-aniversario"
+        ]
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "USA Connecticut Criollo",
+      "binder": "Mexico (San Andrés)",
+      "filler": "Nicaragua, Honduras",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "liga-privada-liga-undercrown": {
@@ -64188,10 +65127,20 @@
           "spice"
         ],
         "text": "Liga Privada T52 really is a cigar that doesn't need an introduction. Extremely limited and highly sought-after, T52 is a rare specialty blend hailing from Nicaragua that was put together with no expenses spared. A very complex, expertly-blended formula of Honduran and Nicaraguan fillers is hugged by a spicy Brazilian Mata Fina binder. The icing on the cake is a (literally) one-of-a-kind Sun-Grown \"Habano\" leaf harvested especially for this cigar out of Connecticut, which ties the whole package together. Get ready for one serious ride, because T52 is an experience like no other."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/liga-privada-t52"
+        ]
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -64200,7 +65149,9 @@
     "specs": {
       "binder": "Brazilian",
       "filler": "Honduran, Nicaraguan",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "USA Connecticut Habano (stalk-cut)",
+      "country": "Nicaragua"
     }
   },
   "liga-privada-undercrown-10": {
@@ -81465,7 +82416,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81476,7 +82427,11 @@
       "ring_gauge": "38",
       "strength": "medium-full",
       "factory_vitola": "Laguito No.1",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -81514,7 +82469,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81524,7 +82479,11 @@
       "length_in": "6.0",
       "ring_gauge": "38",
       "strength": "medium-full",
-      "factory_vitola": "Laguito No.2"
+      "factory_vitola": "Laguito No.2",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-panetelas": {
@@ -81561,7 +82520,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81571,7 +82530,11 @@
       "length_in": "4.5",
       "ring_gauge": "26",
       "strength": "medium-full",
-      "factory_vitola": "Laguito No.3"
+      "factory_vitola": "Laguito No.3",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-esplendidos": {
@@ -81714,7 +82677,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81724,7 +82687,11 @@
       "length_in": "5.0",
       "ring_gauge": "33",
       "strength": "medium-full",
-      "factory_vitola": "Seoane"
+      "factory_vitola": "Seoane",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-robustos": {
@@ -81863,7 +82830,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81873,7 +82840,11 @@
       "length_in": "6.3",
       "ring_gauge": "54",
       "strength": "medium-full",
-      "factory_vitola": "Pirámides Extra"
+      "factory_vitola": "Pirámides Extra",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Piramides Extra",
@@ -81901,7 +82872,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -81911,7 +82882,11 @@
       "length_in": "5.2",
       "ring_gauge": "53",
       "strength": "medium-full",
-      "factory_vitola": "Placeres"
+      "factory_vitola": "Placeres",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -82364,7 +83339,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82374,7 +83349,11 @@
       "length_in": "6.7",
       "ring_gauge": "43",
       "strength": "medium",
-      "factory_vitola": "Dalias"
+      "factory_vitola": "Dalias",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-siglo-vi": {
@@ -82623,7 +83602,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82633,7 +83612,11 @@
       "length_in": "5.5",
       "ring_gauge": "52",
       "strength": "medium-full",
-      "factory_vitola": "Genios"
+      "factory_vitola": "Genios",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-magicos": {
@@ -82664,7 +83647,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82674,7 +83657,11 @@
       "length_in": "4.5",
       "ring_gauge": "52",
       "strength": "medium-full",
-      "factory_vitola": "Mágicos"
+      "factory_vitola": "Mágicos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Magicos",
@@ -82709,7 +83696,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -82719,7 +83706,11 @@
       "length_in": "4.3",
       "ring_gauge": "40",
       "strength": "medium-full",
-      "factory_vitola": "Secretos"
+      "factory_vitola": "Secretos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cohiba-bhk-52": {
@@ -83010,7 +84001,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -83019,7 +84010,11 @@
     "specs": {
       "length_in": "6.1",
       "ring_gauge": "50",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "montecristo-no-1": {
@@ -86633,7 +87628,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -86644,7 +87639,11 @@
       "ring_gauge": "40",
       "strength": "full",
       "factory_vitola": "Coronitas",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -86688,7 +87687,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -86698,7 +87697,11 @@
       "length_in": "5.2",
       "ring_gauge": "42",
       "strength": "full",
-      "factory_vitola": "Eminentes"
+      "factory_vitola": "Eminentes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -86741,7 +87744,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86751,7 +87754,11 @@
       "length_in": "4.9",
       "ring_gauge": "39",
       "strength": "full",
-      "factory_vitola": "Belvederes"
+      "factory_vitola": "Belvederes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -86805,7 +87812,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86816,7 +87823,11 @@
       "ring_gauge": "49",
       "strength": "full",
       "factory_vitola": "Prominentes",
-      "strength_felt": "full"
+      "strength_felt": "full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -86872,7 +87883,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86883,7 +87894,11 @@
       "ring_gauge": "42",
       "strength": "full",
       "factory_vitola": "Marevas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -86927,7 +87942,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -86937,7 +87952,11 @@
       "length_in": "5.5",
       "ring_gauge": "40",
       "strength": "full",
-      "factory_vitola": "Cremas"
+      "factory_vitola": "Cremas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -86981,7 +88000,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -86991,7 +88010,11 @@
       "length_in": "5.2",
       "ring_gauge": "42",
       "strength": "full",
-      "factory_vitola": "Eminentes"
+      "factory_vitola": "Eminentes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -87034,7 +88057,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87044,7 +88067,11 @@
       "length_in": "6.2",
       "ring_gauge": "47",
       "strength": "full",
-      "factory_vitola": "Tacos"
+      "factory_vitola": "Tacos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -87196,7 +88223,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87206,7 +88233,11 @@
       "length_in": "5.5",
       "ring_gauge": "40",
       "strength": "full",
-      "factory_vitola": "Cremas"
+      "factory_vitola": "Cremas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -87261,7 +88292,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87272,7 +88303,11 @@
       "ring_gauge": "43",
       "strength": "full",
       "factory_vitola": "Dalias",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -87444,7 +88479,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87455,7 +88490,11 @@
       "ring_gauge": "50",
       "strength": "full",
       "factory_vitola": "D No.5",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -87820,7 +88859,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87831,7 +88870,11 @@
       "ring_gauge": "39",
       "strength": "full",
       "factory_vitola": "Culebras",
-      "strength_felt": "full"
+      "strength_felt": "full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -87887,7 +88930,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87898,7 +88941,11 @@
       "ring_gauge": "52",
       "strength": "full",
       "factory_vitola": "Discretos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -87938,7 +88985,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87948,7 +88995,11 @@
       "length_in": "4.7",
       "ring_gauge": "55",
       "strength": "full",
-      "factory_vitola": "Short Pirámides"
+      "factory_vitola": "Short Pirámides",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -87987,7 +89038,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -87997,7 +89048,11 @@
       "length_in": "5.7",
       "ring_gauge": "50",
       "strength": "full",
-      "factory_vitola": "Maduro No.3"
+      "factory_vitola": "Maduro No.3",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -88216,7 +89271,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88226,7 +89281,11 @@
       "length_in": "6.6",
       "ring_gauge": "45",
       "strength": "full",
-      "factory_vitola": "Delirios"
+      "factory_vitola": "Delirios",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Partagas",
@@ -88254,7 +89313,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88264,7 +89323,11 @@
       "length_in": "5.2",
       "ring_gauge": "56",
       "strength": "full",
-      "factory_vitola": "Deleites"
+      "factory_vitola": "Deleites",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -88293,7 +89356,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88303,7 +89366,11 @@
       "length_in": "6.1",
       "ring_gauge": "46",
       "strength": "full",
-      "factory_vitola": "Bondadosos"
+      "factory_vitola": "Bondadosos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -88332,7 +89399,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88342,7 +89409,11 @@
       "length_in": "6.6",
       "ring_gauge": "52",
       "strength": "full",
-      "factory_vitola": "Gustosos"
+      "factory_vitola": "Gustosos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -88501,7 +89572,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88512,7 +89583,11 @@
       "ring_gauge": "50",
       "strength": "mild",
       "factory_vitola": "Robustos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -88552,7 +89627,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88562,7 +89637,11 @@
       "length_in": "4.9",
       "ring_gauge": "54",
       "strength": "mild",
-      "factory_vitola": "Originales"
+      "factory_vitola": "Originales",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "hoyo-de-monterrey-epicure-especial": {
@@ -88612,7 +89691,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88623,7 +89702,11 @@
       "ring_gauge": "50",
       "strength": "mild",
       "factory_vitola": "Gorditos",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -88675,7 +89758,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88686,7 +89769,11 @@
       "ring_gauge": "50",
       "strength": "mild",
       "factory_vitola": "Petit Robustos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -88726,7 +89813,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88736,7 +89823,11 @@
       "length_in": "5.1",
       "ring_gauge": "42",
       "strength": "mild",
-      "factory_vitola": "Marevas"
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "hoyo-de-monterrey-palmas-extra": {
@@ -88775,7 +89866,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88785,7 +89876,11 @@
       "length_in": "5.5",
       "ring_gauge": "40",
       "strength": "mild",
-      "factory_vitola": "Cremas"
+      "factory_vitola": "Cremas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "hoyo-de-monterrey-le-hoyo-du-maire": {
@@ -88818,7 +89913,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88828,7 +89923,11 @@
       "length_in": "3.9",
       "ring_gauge": "30",
       "strength": "mild",
-      "factory_vitola": "Entreactos"
+      "factory_vitola": "Entreactos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "hoyo-de-monterrey-le-hoyo-du-depute": {
@@ -88861,7 +89960,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -88871,7 +89970,11 @@
       "length_in": "4.3",
       "ring_gauge": "38",
       "strength": "mild",
-      "factory_vitola": "Trabucos"
+      "factory_vitola": "Trabucos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Le Hoyo du Depute",
@@ -88926,7 +90029,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -88937,7 +90040,11 @@
       "ring_gauge": "54",
       "strength": "mild",
       "factory_vitola": "Geniales",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -89089,7 +90196,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89099,7 +90206,11 @@
       "length_in": "5.1",
       "ring_gauge": "42",
       "strength": "mild",
-      "factory_vitola": "Marevas"
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "hoyo-de-monterrey-epicure-de-luxe-lcdh": {
@@ -89309,7 +90420,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -89319,7 +90430,11 @@
       "length_in": "7.1",
       "ring_gauge": "49",
       "strength": "mild",
-      "factory_vitola": "Paco"
+      "factory_vitola": "Paco",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-connoisseur-no-1": {
@@ -89451,7 +90566,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89461,7 +90576,11 @@
       "length_in": "5.2",
       "ring_gauge": "42",
       "strength": "mild-medium",
-      "factory_vitola": "Eminentes"
+      "factory_vitola": "Eminentes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-coronas-junior": {
@@ -89498,7 +90617,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89508,7 +90627,11 @@
       "length_in": "4.5",
       "ring_gauge": "36",
       "strength": "mild-medium",
-      "factory_vitola": "Cadetes"
+      "factory_vitola": "Cadetes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-epicures": {
@@ -89545,7 +90668,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89555,7 +90678,11 @@
       "length_in": "4.3",
       "ring_gauge": "35",
       "strength": "mild-medium",
-      "factory_vitola": "Epicures"
+      "factory_vitola": "Epicures",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-magnum-46": {
@@ -89799,7 +90926,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89809,7 +90936,11 @@
       "length_in": "5.8",
       "ring_gauge": "52",
       "strength": "mild-medium",
-      "factory_vitola": "Segundos"
+      "factory_vitola": "Segundos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-majestic": {
@@ -89846,7 +90977,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89856,7 +90987,11 @@
       "length_in": "5.5",
       "ring_gauge": "40",
       "strength": "mild-medium",
-      "factory_vitola": "Cremas"
+      "factory_vitola": "Cremas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-regalias": {
@@ -89893,7 +91028,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -89903,7 +91038,11 @@
       "length_in": "5.1",
       "ring_gauge": "42",
       "strength": "mild-medium",
-      "factory_vitola": "Marevas"
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-sir-winston": {
@@ -90350,7 +91489,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -90359,7 +91498,11 @@
     "specs": {
       "length_in": "5.3",
       "ring_gauge": "42",
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-royal-robusto-lcdh": {
@@ -90396,7 +91539,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -90406,7 +91549,11 @@
       "length_in": "5.3",
       "ring_gauge": "52",
       "strength": "mild-medium",
-      "factory_vitola": "Edmundo"
+      "factory_vitola": "Edmundo",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "h-upmann-connossieur-a-habanos-specialist": {
@@ -90725,7 +91872,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -90735,7 +91882,11 @@
       "length_in": "5.1",
       "ring_gauge": "42",
       "strength": "full",
-      "factory_vitola": "Marevas"
+      "factory_vitola": "Marevas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Bolivar",
@@ -90789,7 +91940,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -90800,7 +91951,11 @@
       "ring_gauge": "42",
       "strength": "full",
       "factory_vitola": "Minutos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -90855,7 +92010,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -90866,7 +92021,11 @@
       "ring_gauge": "42",
       "strength": "full",
       "factory_vitola": "Marevas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -91047,7 +92206,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -91057,7 +92216,11 @@
       "length_in": "6.5",
       "ring_gauge": "54",
       "strength": "full",
-      "factory_vitola": "Sublimes"
+      "factory_vitola": "Sublimes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Bolivar",
@@ -91098,7 +92261,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91107,7 +92270,11 @@
     "specs": {
       "length_in": "6.5",
       "ring_gauge": "48",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Bolivar",
@@ -91272,7 +92439,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91283,7 +92450,11 @@
       "ring_gauge": "49",
       "strength": "medium",
       "factory_vitola": "Prominentes",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -91323,7 +92494,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -91333,7 +92504,11 @@
       "length_in": "5.5",
       "ring_gauge": "48",
       "strength": "medium",
-      "factory_vitola": "Hermosos No.3"
+      "factory_vitola": "Hermosos No.3",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "punch-short-de-punch": {
@@ -91384,7 +92559,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91395,7 +92570,11 @@
       "ring_gauge": "50",
       "strength": "medium",
       "factory_vitola": "Paraísos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -91446,7 +92625,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91457,7 +92636,11 @@
       "ring_gauge": "42",
       "strength": "full",
       "factory_vitola": "Minutos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -91513,7 +92696,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91524,7 +92707,11 @@
       "ring_gauge": "50",
       "strength": "full",
       "factory_vitola": "Robustos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -91580,7 +92767,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91591,7 +92778,11 @@
       "ring_gauge": "49",
       "strength": "full",
       "factory_vitola": "Prominentes",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -91633,7 +92824,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91643,7 +92834,11 @@
       "length_in": "5.6",
       "ring_gauge": "46",
       "strength": "full",
-      "factory_vitola": "Coronas Gordas"
+      "factory_vitola": "Coronas Gordas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Ramon Allones",
@@ -91684,7 +92879,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -91694,7 +92889,11 @@
       "length_in": "5.4",
       "ring_gauge": "52",
       "strength": "full",
-      "factory_vitola": "Nobleza"
+      "factory_vitola": "Nobleza",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Ramon Allones",
@@ -92425,7 +93624,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92435,7 +93634,11 @@
       "length_in": "4.9",
       "ring_gauge": "56",
       "strength": "medium",
-      "factory_vitola": "Topes"
+      "factory_vitola": "Topes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "trinidad-la-trova-lcdh": {
@@ -92547,7 +93750,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -92557,7 +93760,11 @@
       "length_in": "6.7",
       "ring_gauge": "47",
       "strength": "medium",
-      "factory_vitola": "Julieta No.3"
+      "factory_vitola": "Julieta No.3",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "saint-luis-rey-regios": {
@@ -92581,7 +93788,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92591,7 +93798,11 @@
       "length_in": "5.0",
       "ring_gauge": "48",
       "strength": "full",
-      "factory_vitola": "Hermosos No.4"
+      "factory_vitola": "Hermosos No.4",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -92640,7 +93851,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92651,7 +93862,11 @@
       "ring_gauge": "42",
       "strength": "mild",
       "factory_vitola": "Coronas",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -92702,7 +93917,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92713,7 +93928,11 @@
       "ring_gauge": "50",
       "strength": "mild",
       "factory_vitola": "D No.5",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -92851,7 +94070,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92861,7 +94080,11 @@
       "length_in": "6.1",
       "ring_gauge": "52",
       "strength": "mild",
-      "factory_vitola": "Lanzas"
+      "factory_vitola": "Lanzas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "por-larranaga-petit-coronas": {
@@ -92912,7 +94135,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92923,7 +94146,11 @@
       "ring_gauge": "42",
       "strength": "mild-medium",
       "factory_vitola": "Marevas",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -92963,7 +94190,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -92973,7 +94200,11 @@
       "length_in": "6.3",
       "ring_gauge": "33",
       "strength": "mild-medium",
-      "factory_vitola": "Deliciosos"
+      "factory_vitola": "Deliciosos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Por Larranaga",
@@ -93012,7 +94243,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93022,7 +94253,11 @@
       "length_in": "5.0",
       "ring_gauge": "48",
       "strength": "mild-medium",
-      "factory_vitola": "Hermosos No.4"
+      "factory_vitola": "Hermosos No.4",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Por Larranaga",
@@ -93061,7 +94296,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93071,7 +94306,11 @@
       "length_in": "4.7",
       "ring_gauge": "52",
       "strength": "mild-medium",
-      "factory_vitola": "Galanes"
+      "factory_vitola": "Galanes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Por Larranaga",
@@ -93174,7 +94413,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93184,7 +94423,11 @@
       "length_in": "5.6",
       "ring_gauge": "50",
       "strength": "medium",
-      "factory_vitola": "Gorditos"
+      "factory_vitola": "Gorditos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "la-gloria-cubana-glorias-lcdh": {
@@ -93219,7 +94462,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93229,7 +94472,11 @@
       "length_in": "6.1",
       "ring_gauge": "49",
       "strength": "medium",
-      "factory_vitola": "Flechas"
+      "factory_vitola": "Flechas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "juan-lopez-seleccion-no-1": {
@@ -93264,7 +94511,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93274,7 +94521,11 @@
       "length_in": "5.6",
       "ring_gauge": "46",
       "strength": "medium-full",
-      "factory_vitola": "Coronas Gordas"
+      "factory_vitola": "Coronas Gordas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Juan Lopez",
@@ -93330,7 +94581,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93341,7 +94592,11 @@
       "ring_gauge": "50",
       "strength": "medium-full",
       "factory_vitola": "Robustos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -93382,7 +94637,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93392,7 +94647,11 @@
       "length_in": "6.7",
       "ring_gauge": "52",
       "strength": "medium-full",
-      "factory_vitola": "Fortunas"
+      "factory_vitola": "Fortunas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Juan Lopez",
@@ -93448,7 +94707,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -93459,7 +94718,11 @@
       "ring_gauge": "48",
       "strength": "mild-medium",
       "factory_vitola": "Hermosos No.4",
-      "strength_felt": "mild-medium"
+      "strength_felt": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -93515,7 +94778,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -93526,7 +94789,11 @@
       "ring_gauge": "30",
       "strength": "mild-medium",
       "factory_vitola": "Entreactos",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -93558,7 +94825,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93568,7 +94835,11 @@
       "length_in": "6.1",
       "ring_gauge": "50",
       "strength": "mild-medium",
-      "factory_vitola": "Dobles"
+      "factory_vitola": "Dobles",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "diplomaticos-no-2": {
@@ -93618,7 +94889,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93629,7 +94900,11 @@
       "ring_gauge": "52",
       "strength": "medium-full",
       "factory_vitola": "Pirámides",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -93669,7 +94944,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -93679,7 +94954,11 @@
       "length_in": "5.1",
       "ring_gauge": "50",
       "strength": "medium-full",
-      "factory_vitola": "Centrofinos"
+      "factory_vitola": "Centrofinos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Diplomaticos",
@@ -93730,7 +95009,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93741,7 +95020,11 @@
       "ring_gauge": "43",
       "strength": "medium-full",
       "factory_vitola": "Petit Bouquet",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -93840,7 +95123,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93850,7 +95133,11 @@
       "length_in": "4.7",
       "ring_gauge": "42",
       "strength": "medium-full",
-      "factory_vitola": "Favoritos"
+      "factory_vitola": "Favoritos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cuaba-distinguidos": {
@@ -93875,7 +95162,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93885,7 +95172,11 @@
       "length_in": "6.4",
       "ring_gauge": "52",
       "strength": "medium-full",
-      "factory_vitola": "Romeo"
+      "factory_vitola": "Romeo",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "cuaba-salomon": {
@@ -93936,7 +95227,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93947,7 +95238,11 @@
       "ring_gauge": "57",
       "strength": "medium-full",
       "factory_vitola": "Salomón",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -93976,7 +95271,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -93986,7 +95281,11 @@
       "length_in": "4.8",
       "ring_gauge": "40",
       "strength": "medium",
-      "factory_vitola": "Standard"
+      "factory_vitola": "Standard",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -94011,7 +95310,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94021,7 +95320,11 @@
       "length_in": "5.0",
       "ring_gauge": "50",
       "strength": "medium",
-      "factory_vitola": "Lirios"
+      "factory_vitola": "Lirios",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -94069,7 +95372,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94080,7 +95383,11 @@
       "ring_gauge": "42",
       "strength": "mild",
       "factory_vitola": "Marevas",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -94135,7 +95442,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94146,7 +95453,11 @@
       "ring_gauge": "40",
       "strength": "mild",
       "factory_vitola": "Perlas",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -94178,7 +95489,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -94188,7 +95499,11 @@
       "length_in": "5.0",
       "ring_gauge": "37",
       "strength": "mild",
-      "factory_vitola": "Vegueritos"
+      "factory_vitola": "Vegueritos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Rafael Gonzalez",
@@ -94219,7 +95534,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94229,7 +95544,11 @@
       "length_in": "5.0",
       "ring_gauge": "48",
       "strength": "mild",
-      "factory_vitola": "Hermosos No.4"
+      "factory_vitola": "Hermosos No.4",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Rafael Gonzalez",
@@ -94282,7 +95601,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94293,7 +95612,11 @@
       "ring_gauge": "42",
       "strength": "mild",
       "factory_vitola": "Cosacos",
-      "strength_felt": "mild"
+      "strength_felt": "mild",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -94329,7 +95652,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94339,7 +95662,11 @@
       "length_in": "4.8",
       "ring_gauge": "40",
       "strength": "mild",
-      "factory_vitola": "Standard"
+      "factory_vitola": "Standard",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "fonseca-kdt-cadetes": {
@@ -94374,7 +95701,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94384,7 +95711,11 @@
       "length_in": "4.5",
       "ring_gauge": "36",
       "strength": "mild",
-      "factory_vitola": "Cadetes"
+      "factory_vitola": "Cadetes",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "fonseca-no-1": {
@@ -94419,7 +95750,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -94429,7 +95760,11 @@
       "length_in": "6.4",
       "ring_gauge": "43",
       "strength": "mild",
-      "factory_vitola": "Cazadores"
+      "factory_vitola": "Cazadores",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     }
   },
   "san-cristobal-de-la-habana-el-principe": {
@@ -94480,7 +95815,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94491,7 +95826,11 @@
       "ring_gauge": "42",
       "strength": "mild-medium",
       "factory_vitola": "Minutos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -94547,7 +95886,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94558,7 +95897,11 @@
       "ring_gauge": "50",
       "strength": "mild-medium",
       "factory_vitola": "Gorditos",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -94590,7 +95933,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94600,7 +95943,11 @@
       "length_in": "5.5",
       "ring_gauge": "52",
       "strength": "mild-medium",
-      "factory_vitola": "Campanas"
+      "factory_vitola": "Campanas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "San Cristobal de la Habana",
@@ -94631,7 +95978,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94641,7 +95988,11 @@
       "length_in": "5.0",
       "ring_gauge": "50",
       "strength": "mild-medium",
-      "factory_vitola": "Petit Pirámides"
+      "factory_vitola": "Petit Pirámides",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "San Cristobal de la Habana",
@@ -94695,7 +96046,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94706,7 +96057,11 @@
       "ring_gauge": "52",
       "strength": "medium",
       "factory_vitola": "Campanas",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -94831,7 +96186,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94842,7 +96197,11 @@
       "ring_gauge": "52",
       "strength": "full",
       "factory_vitola": "Petit Edmundo",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -94878,7 +96237,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -94888,7 +96247,11 @@
       "length_in": "3.9",
       "ring_gauge": "46",
       "strength": "full",
-      "factory_vitola": "Mañanitas"
+      "factory_vitola": "Mañanitas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Mananitas",
@@ -95011,7 +96374,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95022,7 +96385,11 @@
       "ring_gauge": "50",
       "strength": "full",
       "factory_vitola": "Centrofinos",
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95047,7 +96414,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95056,7 +96423,11 @@
     "specs": {
       "length_in": "5.5",
       "ring_gauge": "40",
-      "strength": "medium"
+      "strength": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95081,7 +96452,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95091,7 +96462,11 @@
       "length_in": "4.5",
       "ring_gauge": "50",
       "strength": "medium",
-      "factory_vitola": "Concha No.2"
+      "factory_vitola": "Concha No.2",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95116,7 +96491,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95126,7 +96501,11 @@
       "length_in": "4.8",
       "ring_gauge": "40",
       "strength": "medium",
-      "factory_vitola": "Standard"
+      "factory_vitola": "Standard",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95151,7 +96530,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -95161,7 +96540,11 @@
       "length_in": "5.5",
       "ring_gauge": "40",
       "strength": "medium",
-      "factory_vitola": "Cremas"
+      "factory_vitola": "Cremas",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95186,7 +96569,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -95196,7 +96579,11 @@
       "length_in": "5.0",
       "ring_gauge": "37",
       "strength": "medium",
-      "factory_vitola": "Vegueritos"
+      "factory_vitola": "Vegueritos",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95221,7 +96608,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95231,7 +96618,11 @@
       "length_in": "4.1",
       "ring_gauge": "43",
       "strength": "medium",
-      "factory_vitola": "Petit Cazadores"
+      "factory_vitola": "Petit Cazadores",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95256,7 +96647,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": false,
@@ -95266,7 +96657,11 @@
       "length_in": "5.2",
       "ring_gauge": "42",
       "strength": "medium",
-      "factory_vitola": "Brevas JLP"
+      "factory_vitola": "Brevas JLP",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": []
   },
@@ -95399,7 +96794,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95410,7 +96805,11 @@
       "ring_gauge": "43",
       "strength": "medium-full",
       "factory_vitola": "Cazadores JLP",
-      "strength_felt": "medium"
+      "strength_felt": "medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "vitolas": [],
     "aliases": [
@@ -95452,7 +96851,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95462,7 +96861,11 @@
       "length_in": "5.5",
       "ring_gauge": "44",
       "strength": "medium-full",
-      "factory_vitola": "Conservas JLP"
+      "factory_vitola": "Conservas JLP",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Jose L. Piedra",
@@ -95503,7 +96906,7 @@
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "cuban": true,
       "coh_stocked": true,
@@ -95513,7 +96916,11 @@
       "length_in": "5.4",
       "ring_gauge": "40",
       "strength": "medium-full",
-      "factory_vitola": "Cremas JLP"
+      "factory_vitola": "Cremas JLP",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
     "aliases": [
       "Jose L. Piedra",
@@ -96794,9 +98201,13 @@
       "cuban": true
     },
     "specs": {
-      "strength_felt": "medium-full"
+      "strength_felt": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "vitolas": []
   },
   "bolivar-libertador": {
@@ -96851,9 +98262,13 @@
     },
     "specs": {
       "strength_felt": "medium-full",
-      "strength": "full"
+      "strength": "full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "vitolas": []
   },
   "trinidad-la-trova": {
@@ -97091,9 +98506,13 @@
     },
     "specs": {
       "strength_felt": "mild-medium",
-      "strength": "mild-medium"
+      "strength": "mild-medium",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "vitolas": []
   },
   "jose-l-piedra-petit-cazadores": {
@@ -97144,9 +98563,13 @@
     },
     "specs": {
       "strength_felt": "medium",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba",
+      "country": "Cuba"
     },
-    "updated": "2026-10-31",
+    "updated": "2026-12-31",
     "vitolas": []
   },
   "acid-1400cc": {
@@ -110409,6 +111832,16 @@
           "nuts"
         ],
         "text": "Coffee , Spice , Nuts Available. Learn about Joya de Nicaragua Cinco Decades Cigars. Check out reviews and get details on Cinco Decades"
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인).",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/joya-de-nicaragua-cinco-decadas"
+        ]
       }
     ],
     "verified": false,
@@ -110416,9 +111849,11 @@
     "specs": {
       "binder": "Mexican",
       "filler": "Nicaraguan",
-      "strength": "medium-full"
+      "strength": "medium-full",
+      "wrapper": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": []
   },
   "kiki-momo-belicoso-pigtail-connecticut": {
@@ -124462,9 +125897,12 @@
       "country": "Cuba",
       "length": "96 mm",
       "ring": "22",
-      "type": "machine-made cigarillo"
+      "type": "machine-made cigarillo",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba"
     },
-    "updated": "2026-10-30",
+    "updated": "2026-12-31",
     "aliases": [
       "Partagas",
       "Partagas Club"
@@ -124766,9 +126204,12 @@
       "strength": "medium",
       "country": "Cuba",
       "length": "6.5",
-      "ring": "42"
+      "ring": "42",
+      "wrapper": "Cuba",
+      "binder": "Cuba",
+      "filler": "Cuba"
     },
-    "updated": "2026-11-06",
+    "updated": "2026-12-31",
     "aliases": [
       "Selectos No.3 UK RE",
       "셀렉토스 No.3",
