@@ -18036,9 +18036,34 @@
     "name": "601 blue maduro",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "cocoa",
+        "sweet",
+        "coffee",
+        "earth"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-maduro"
+        ],
+        "tags": [
+          "spice",
+          "pepper",
+          "cocoa",
+          "sweet",
+          "coffee",
+          "earth"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
@@ -18047,9 +18072,14 @@
         "TORPEDO 6¼x52",
         "PROMINENTE 5½x56",
         "SHORT CHURCHILL 6½x50"
-      ]
+      ],
+      "wrapper": "Nicaragua (Maduro)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-31"
   },
   "espinosa-601-green-oscuro": {
     "id": "espinosa-601-green-oscuro",
@@ -18103,6 +18133,16 @@
           "spice"
         ],
         "text": "The Story\r\nThe 601 La Bomba is a full bodied and full-flavored SPICE BOMB! Not recommended for novice smokers, this 100% Nicaraguan puro is tobacco pushes your limits. You can taste the strength in every puff, light the fuse if you dare.     \r\nTHE VITOLA\r\nSAKE BOMB 4½×42    ATOM 5½×46   601 LA BOMBA – Espinosa Cigars Skip to content Toggle Navigation CORE LINES KNUCKLE SANDWICH EVENTS LA ZONA ELITE LOUNGES CONTACT Toggle Navigation CORE LINES KNUCKLE SANDWICH EVENTS LA ZONA ELITE LOUNGES CONTACT 601 LA BOMBA LIGHT THAT FUSE core line 601 LA BOMBA admin 2023-08-09T15:55:06+00:00 The Story The 601 La Bomba is a full bodied and full-flavored SPICE BOMB! You can taste the strength in every puff, light the fuse if you dare."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-la-bomba"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18115,9 +18155,13 @@
         "NUCLEAR 6x50",
         "ATOMIC 6x60",
         "F-BOMB 7x70"
-      ]
+      ],
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-31"
   },
   "espinosa-601-red-label-habano": {
     "id": "espinosa-601-red-label-habano",
@@ -18143,6 +18187,16 @@
           "pepper"
         ],
         "text": "The Story\r\nThe 601 Red Habano is blended for the smoker looking for an old school smoking experience. A stunning mosaic of well-balanced flavors, aromatic and flavorful, this cigar is a wave of honey, licorice, nuts and pepper.     \r\nTHE VITOLA\r\nROBUSTO 5×50    TORO 6×50    TORPEDO 6¼×52     CHURCHILL A stunning mosaic of well-balanced flavors, aromatic and flavorful, this cigar is a wave of honey, licorice, nuts and pepper."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-habano"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18153,9 +18207,14 @@
         "TORPEDO 6¼x52",
         "CHURCHILL 7x48",
         "TRABUCO 6¼x58"
-      ]
+      ],
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     },
-    "updated": "2026-10-06"
+    "updated": "2026-12-31"
   },
   "espinosa-azucar": {
     "id": "espinosa-azucar",
@@ -18185,9 +18244,30 @@
     "name": "Crema",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "coffee",
+        "sweet",
+        "cedar",
+        "citrus"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/espinosa-crema"
+        ],
+        "tags": [
+          "coffee",
+          "sweet",
+          "cedar",
+          "citrus"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
     "vitolas": [],
     "specs": {
@@ -18198,9 +18278,14 @@
         "Toro BP 6x52",
         "Toro Grande 6x56",
         "Churchill 7x48"
-      ]
+      ],
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "mild"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -18261,6 +18346,16 @@
           "sweet"
         ],
         "text": "The re-blended Espinosa Habano is a powerhouse cigar from a man unafraid to improve upon past success. The original Habano released by Erik Espinosa's La Zona factory, was a certified hit, raking in a couple of solid 90 ratings and delighting fans of medium to full smokes worldwide. This might be enough for your average cigar manufacturer, but Espinosa knew he could do more with what was basically one of his core brands. To this end, choice Nicaraguan tobaccos were sourced to create a complex and potent filler and binder combination that evolved into a full-bodied masterpiece with the addition of a meaty Ecuadorian Habano wrapper of exquisite quality. (Shop more Habano wrapper cigars ) A new band design, resplendent with blue and gold, decorates the retooled Espinosa Habano in elegant counterpoint to the dark, leathery, and oily wrapper. Wafting herbal and woody aromas, the unlit vitola displays excellent construction technique and feels substantial beneath the fingers. Clipped and aflame, the slowly smoldering barrel of the cigar releases cedar, alfalfa, cashew, and black pepper flavors in dense waves of creamy smoke. Transitioning towards the second half, a succulent floral scent in the air accompanies deep pockets of coffee, spice, and leather on the tongue. There's even a touch of sweetness that cuts through the strength to keep you reaching for the nub. As amazing of a feat as it was for Espinosa to improve on his original Habano, the fact that the price of this new cigar remains in line with the old is just as awe-inspiring. Fans of the original should not despair because the new Espinosa Habano remains faithful to the spirit of the past while forging a path to the hearts and minds of those aficionados not yet lucky enough to have discovered the brand. Either way, it is time to get to smoking!"
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/espinosa-habano"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18274,9 +18369,13 @@
         "Toro 6x52",
         "Toro BP 6x54",
         "Trabuco 6⅛x58"
-      ]
+      ],
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
@@ -18323,6 +18422,16 @@
           "spice"
         ],
         "text": "The Story\r\nThe Laranja Azulejo is a medium-plus to full bodied, full-flavored cigar, with a nutty sungrown Sumatra wrapper. The Azulejo is paired with a Brazilian Arapiraca Binder and Nicaraguan fillers, which give it a rich tobacco flavor full of notes of cocoa and all-spice.     \r\nTHE VITOLA\r\nCORONA GORDA 6×46   The Azulejo is paired with a Brazilian Arapiraca Binder and Nicaraguan fillers, which give it a rich tobacco flavor full of notes of cocoa and all-spice."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/laranja-reserva-azulejo"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18333,9 +18442,13 @@
         "ROBUSTO EXTRA 5½x54",
         "TORO 6x52",
         "GORDO 6x60"
-      ]
+      ],
+      "wrapper": "Ecuador Sumatra (Maduro)",
+      "binder": "Brazil (Arapiraca)",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
@@ -18362,6 +18475,16 @@
           "coffee"
         ],
         "text": "The Story\r\nThe Laranja Escuro is a full bodied, full-flavored cigar, with a dark Brazilian Mata Fina wrapper that is paired with a hardy Nicaraguan binder and fillers. This cigar is rich with dried fruit and coffee notes throughout that do not disappoint.     \r\nTHE VITOLA\r\nCORONA GORDA 6×46     LANCERO This cigar is rich with dried fruit and coffee notes throughout that do not disappoint."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/laranja-reserva-escuro"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18373,9 +18496,13 @@
         "ROBUSTO EXTRA 5½x54",
         "TORO 6x52",
         "GORDO 6x60"
-      ]
+      ],
+      "wrapper": "Brazil Mata Fina",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": []
   },
   "espinosa-laranja-reserva": {
@@ -18400,6 +18527,16 @@
           "sweet"
         ],
         "text": "The Story\r\nThe Laranja Reserva is a medium bodied, full-flavored cigar, highlighted by a fragrant Brazilian Anaranjado wrapper paired with a stout Nicaraguan binder and fillers. The Laranja Reserva took its name from Portuguese word for “orange”, because of the orange hue of its Brazilian wrapper. This cigar is aromatic with unique floral and This cigar is aromatic with unique floral and sweet notes with an underlying spiciness throughout."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/laranja"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
@@ -18412,9 +18549,13 @@
         "ROBUSTO EXTRA 5½x54",
         "CAIXA BP 6½x48",
         "TORO 6x52"
-      ]
+      ],
+      "wrapper": "Brazil (Laranja)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua"
     },
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "aliases": []
   },
   "espinosa-las-6-provincias": {
@@ -34191,7 +34332,16 @@
     "name": "Habano Red Label",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "sweet",
+        "earth",
+        "cream",
+        "coffee",
+        "cocoa",
+        "cedar"
+      ]
     },
     "note_sources": [
       {
@@ -34199,13 +34349,39 @@
         "vitola": "",
         "tags": [],
         "text": "It may seem like a relic from another era, but the 601 Habano Red Label cigar is still in production and seeking to recapture its former glory. Birthed during those early, heady days at EO Cigars, when Erick Espinosa and Eddie Ortega could do no wrong, all of the cigars created by the pair were in trouble of going extinct when the two parted ways. Fortunately for everyone, those two men were practical realists, so instead of holding grudges they divvied up their holdings and wished each other well. For his part, Espinosa retained the 601 line, among others, and so this Habano-wrapped Nicaraguan dude still abides."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-habano"
+        ],
+        "tags": [
+          "spice",
+          "pepper",
+          "sweet",
+          "earth",
+          "cream",
+          "coffee",
+          "cocoa",
+          "cedar"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "601-la-bomba": {
@@ -34214,7 +34390,14 @@
     "name": "La Bomba",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "coffee",
+        "sweet",
+        "earth",
+        "cocoa"
+      ]
     },
     "note_sources": [
       {
@@ -34222,13 +34405,37 @@
         "vitola": "",
         "tags": [],
         "text": "After the success of cigars like 601, Mi Barrio, and Murcielago, many wondered what the future would hold for EO Brands. In early 2011, Eddie Ortega (the O in EO) announced plans for a new powerhouse cigar named, \"La Bomba.\" While La Bomba debuted in late spring/early summer, early demand far exceeded supply and La Bomba has been difficult to get a hold of. Offered in four sizes, all with unique pigtails that look like wicks of dynamite, the 601 La Bomba is made at Jaime García's My Father Cigars factory in Estelí, Nicaragua."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-la-bomba"
+        ],
+        "tags": [
+          "spice",
+          "pepper",
+          "coffee",
+          "sweet",
+          "earth",
+          "cocoa"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "601-la-bomba-warhead-250-independence-day": {
@@ -34253,14 +34460,50 @@
     "name": "Red Label Habano",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "pepper",
+        "sweet",
+        "earth",
+        "cream",
+        "coffee",
+        "cocoa",
+        "cedar"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/601-habano"
+        ],
+        "tags": [
+          "spice",
+          "pepper",
+          "sweet",
+          "earth",
+          "cream",
+          "coffee",
+          "cocoa",
+          "cedar"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "a-flores-connecticut-valley-reserve-roja": {
@@ -51660,13 +51903,30 @@
           "earth"
         ],
         "text": "It’s always exciting when a well-known celebrity gets involved with a cigar brand, especially when that brand happens to be one of the best in the business. In early 2022, photos of Erik Espinosa of Espinosa Cigars and celebrity chef/television personality Guy Fieri sparked a frenzy of social media speculation about the two doing a project together. It wasn’t long before that project came to fruition. Behold, Espinosa Knuckle Sandwich Habano ! This is actually the 92-rated blend that put the Knuckle Sandwich series on the map, earning a spot on Cigar Aficionado’s Top 25 of 2022 . There have since been several releases, now totaling 5 different blends within the Knuckle Sandwich umbrella. This knockout stogie is made by the skilled hands at the world-famous San Lotano factory in Nicaragua, overseen by none other than AJ Fernandez himself. Nicaraguan fillers combine with a Nicaraguan binder, and the wrapper is a gorgeous reddish-hued Habano leaf grown in Ecuador. With so many names involved in one cigar brand, one would expect something huge. Well, you’ve got it! Shiny, clean red cedar chests house the precision-built vitolas, and each one sports a black and gold band and a tidy black ribbon around the foot. Made for optimal performance, Knuckle Sandwich doesn’t play around when it comes to smoke production, and the output is phenomenal. White pepper and cedar open things up, but soon a tongue-tickling array of almond, cinnamon, and cocoa spices things up. Earthy to the core and boasting a backbone of spicy Nicaraguan flavor , this explosive concoction finishes on the heavy end of medium-full-bodied . Purely balanced and delicately complex, it’s easy to see how a famed chef was quick to put his name behind this one. Made for the experienced , Knuckle Sandwich Habano is a top-rated treat that is sure to satisfy any experienced fan of medium-full-bodied, complex cigars. Pair this one with your favorite medium-full-bodied beer, bourbon, or even some of Guy Fieri’s famous Tequila, and enjoy a trip to Flavorville, USA. Fans of such sticks as San Lotano or 601 Red Label are sure to take a liking to this one, along with anyone that simply loves a cigar that tells a story with its flavor profile. You don’t have to be a chef to know good flavor when it’s there. One taste of Knuckle Sandwich Habano and you’re sure to see what you’ve been missing all this time."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/espinosa-knuckle-sandwich-habano"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     }
   },
   "espinosa-knuckle-sandwich-maduro": {
@@ -51675,14 +51935,48 @@
     "name": "Knuckle Sandwich Maduro",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "coffee",
+        "cocoa",
+        "pepper",
+        "sweet",
+        "earth",
+        "cream"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/espinosa-knuckle-sandwich-maduro"
+        ],
+        "tags": [
+          "spice",
+          "coffee",
+          "cocoa",
+          "pepper",
+          "sweet",
+          "earth",
+          "cream"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Sumatra (Maduro)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "espinosa-knuckle-sandwich-puro-nicaragua": {
@@ -51715,13 +52009,30 @@
           "coffee"
         ],
         "text": "When Erik Espinosa and AJ Fernandez teamed up with celebrity chef Guy Fieri to make the original Knuckle Sandwich, there was little doubt that it would be a hit, but few would have guessed it would come this far. In 2025, however, some three years after the original came into existence, the one that many would call the best of the bunch made its debut: Knuckle Sandwich Puro Nicaragua . Like its sister cigars, Puro Nicaragua is made at Fernandez’s San Lotano factory in Nicaragua. This one differs from the others, however, in that every single leaf used in its production is grown and cultivated in Nicaragua, wrapper, filler, and binder. Blended to be a bit stronger than the others, this variation seems to be geared even more towards the seasoned connoisseur. Numerous 90+ ratings in Cigar Aficionado prove that this stick is more than worthy of being part of the Knuckle Sandwich series. The wooden chest is rustic and the black, red, and silver bands adorning each cigar come together to give serious biker bar vibes. Each box-pressed vitola bears the all-too-recognizable skull in a chef’s hat, and each stick wears a silver band at the foot. An easy, productive draw offers plenty of smoke, and the opening is spicy and meaty . A nice dose of white pepper opens things up, followed by a cascade of rich Nicaraguan tobacco goodness. Notes of nutmeg and cinnamon are detectable, but the main core is toasty and rich. A dose of cedar and spice on the finish wraps things up, and all-in-all Knuckle Sandwich Puro Nicaragua finishes strong at the heavy end of medium-full bodied . Made for the experienced, Knuckle Sandwich Puro Nicaragua is built from the ground up to cover all the bases. Strong, complex, balanced, and smooth, this medium-full-bodied masterpiece is sure to impress any fan of spicy Nicaraguan cigars. While this one pairs well with your favorite scotch or bourbon, black coffee makes a fine accompaniment as well. If you tried the Knuckle Sandwich Habano and took a liking to it, you certainly owe it to yourself to give this one a try. Fieri, Espinosa, and Fernandez have done it again, and this time it’s bolder than ever. Try an Espinosa Knuckle Sandwich Puro Nicaragua today and experience the true greatness of a Nicaraguan puro."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/espinosa-knuckle-sandwich-puro-nicaragua"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage+cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "espinosa-knuckle-sandwich-chef-s-special": {
@@ -58707,13 +59018,29 @@
           "grass"
         ],
         "text": "Pete Johnson of Tatuaje said in a recent interview, \"Dion made Candela cool again.\" He was referencing Dion Giolito's Illusione and his three green creations: ~88~, ~888~ and ~hl~. For the early part of Illusione's storied rise to the top of the cigar world, Dion stuck with using Nicaraguan Colorado Claro among his lines, which made sense given that he had access to Nicaragua's best tobacco. However, realizing that he had some extra boxes for his Lancero, the Illusione ~hl~, Dion decided that he would put both a Maduro wrapper and a Candela wrapper in those boxes just to see how things would go. (See more Illusione Cigars ) Originally planned for four-hundred boxes, the Candela and Maduro caught on well enough that he soon began to offer it as a regular production. Fast forward to the beginning of 2011 and the ~88~ (Robusto) and these ~888~ Necessary and Sufficient Candelas (Churchill) had been made available as well. The Illusione ~888~ Candela cigar wrapper gives off a sweet grassy flavor and unique aroma to three of Illusione's classic cigars, creating a completely different profile. The cigars are still full-bodied, full-flavor and medium-full in strength, but it's a much different smoking experience. However, due to the extremely difficult nature of fermenting the Candela tobacco, the Illusione Candelas are difficult to make and even more difficult to keep in stock. Don't let the color fool you, these are still some of Nicaragua's finest."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-original-documents-candela"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua (Candela)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "mild"
     }
   },
   "illusione-cigares-prive-corojo": {
@@ -58842,13 +59169,30 @@
           "sweet"
         ],
         "text": "Illusione Rothchildes Connecticut is the latest offering from the beloved Illusione Cigar Company down in Nicaragua. While not much is said about Illusione, they know their cigars, and the history of this ultra-premium boutique brand speaks for itself. Over the years Illusione Cigars has collected dozens of accolades, including numerous 90+ ratings and even a spot on the celebrated Cigar Aficionado Top 25. Now, following up their hugely successful Rothchildes line, Illusione introduces Rothchildes Connecticut. This blend consists of a spicy Nicaraguan filler and binder blend combined with a vintage Connecticut wrapper leaf. This golden brown leaf is heavily aged and imparts truckloads of flavor to the blend, putting a pleasant twist on the original Rothchildes blend from Illusione. (See more Illusione Cigars ) In proper boutique cigar fashion, Illusione Rothchildes Connecticut is beautifully crafted and features a smooth, heavily-productive draw and a sharp burn. Initial notes of cedar and honey open up for a gorgeous flavor profile of earthy, spicy raw tobacco mixed with hints of cocoa and nutmeg. A sweet finish beautifully ties together the medium-full-bodied bouquet of amazing complexity. Illusione is the epitome of a high-end boutique cigar company. From the beginning, the good folks at Illusione aimed particularly at an experienced crowd of connoisseurs wanting superior quality. Rothchildes Connecticut is by no means an exception. Medium-full-bodied, this 4 1/2\" x 50 petite robusto packs quite a punch and pairs well with bourbon or scotch for a sophisticated experience. Fans of the original Illusion lineup will take a particular liking to Rothchildes Connecticut, as well as those who may have enjoyed the original Rothchildes edition. Years in the making, Illusione Rothchildes Connecticut proves to be a standout stick among the cigar snob crowd for years to come."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-ct"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Ecuador Connecticut Shade",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     }
   },
   "illusione-epernay-tuonela": {
@@ -59027,13 +59371,30 @@
           "spice"
         ],
         "text": "Dion Giolito's Illusione has been one of the most highly regarded lines of cigars made today. The Nicaraguan puros are made at the Raíces Cubanas factory in Danlí, Honduras. This is the same factory responsible for producing the award-winning Alec Bradley, Padilla and Viaje cigars, which are some of the hottest in the world. People wondered when Dion would introduce a Maduro wrapper across his entire line, as he previously restricted it to a special version of his ~hl~ Lancero. In early 2011, the announcement came that the entire Illusione core line, known as The Original Document, would be getting a Maduro wrapper. Dion chose a dark and hearty Maduro wrapper from the San Andrés Valley in Mexico to place over his AGANORSA Nicaraguan binder and fillers. (See more Illusione Cigars ) One of the greatest strengths of the Illusione line-up has been the ability to create unique flavor profiles for each individual size and that extends to the Maduro line. The Mexican Maduro adds leather, cocoa and earth to the Nicaraguan fillers which are noted for their nuttiness, cedar and black pepper. It's a great contrast of sweet and spicy with solid earth notes underneath. Strength and body are both increased a bit, but the Illusione Maduros are closer to the Illusione Original Document than the Illusione ULTRA. For many, this was one of the most exciting releases of the year, and Dion definitely delivered on the high expectations."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-maduro"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Mexico San Andrés Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium-full"
     }
   },
   "illusione-oneoff-black-and-tan": {
@@ -59122,14 +59483,43 @@
     "name": "Original Documents Corojo",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "leather",
+        "cherry",
+        "earth",
+        "floral",
+        "sweet"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-original-documents-corojo"
+        ],
+        "tags": [
+          "leather",
+          "cherry",
+          "earth",
+          "floral",
+          "sweet"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "full"
     }
   },
   "illusione-original-documents-habano": {
@@ -59138,14 +59528,48 @@
     "name": "Original Documents Habano",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "spice",
+        "sweet",
+        "earth",
+        "woody",
+        "pepper",
+        "cream",
+        "coffee"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-original-documents-habano"
+        ],
+        "tags": [
+          "spice",
+          "sweet",
+          "earth",
+          "woody",
+          "pepper",
+          "cream",
+          "coffee"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua Habano (Sun Grown)",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "illusione-original-documents-maduro": {
@@ -59170,14 +59594,38 @@
     "name": "Original Documents Ultra",
     "notes": {
       "official": [],
-      "review": []
+      "review": [
+        "caramel",
+        "spice"
+      ]
     },
-    "note_sources": [],
+    "note_sources": [
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-original-documents-ultra"
+        ],
+        "tags": [
+          "caramel",
+          "spice"
+        ],
+        "text": "Neptune Cigar 제품 페이지의 블렌드 표기와 구매자 리뷰 태그 기준 (2026-12-31 확인)."
+      }
+    ],
     "verified": false,
-    "updated": "2026-10-06",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarpage",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "medium"
     }
   },
   "illusione-rothchilde": {
@@ -59204,13 +59652,30 @@
           "citrus"
         ],
         "text": "When you think of value sticks, one of the last names you will think of is Illusione, but Dion Giolito always likes to push the envelope and his Rothchildes will change the way you think about affordable cigars. Made in Esteli, Nicaragua, this wonderful cigar is filled and bound with amazing Nicaraguan tobaccos and wrapped in a rustic Mexican San Andres leaf. At this price point, this medium-to-full bodied stick is always a good cigar to have on hand not just to smoke but also to hand out among your friends. (See more Illusione Cigars ) The red, white, and gold band has a retro feel, and the rustic nature of the wrapper gives you a feeling of nostalgia as well. The first thing you will notice is the amazing aroma this cigar gives off before you even torch the foot. A strong floral note mingles in the air with a tinge of cedar and leather. The taste is just as tantalizing as you go from beginning to nub. Citrus mixed with a sweeter spiciness than you would expect from a cigar from this region will play games with your palate as you take each puff. The affordable market seems to be coming into full swing with the Illusione Rothchildes, Tatuaje Tattoo, and other brands looking to fill this market. This breath of fresh air for your wallet doesn't mean you have to take a step back in quality one bit. This cigar smokes like a much higher priced stick and is well-deserving of a spot in your humidor. At this price you can officially call an Illusione your everyday stick and not have to worry about it."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-r-rothchildes"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Mexico San Andrés Maduro",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "country": "Nicaragua",
+      "strength": "full"
     }
   },
   "illusione-rothchildes-connecticut": {
@@ -59282,13 +59747,29 @@
           "cocoa"
         ],
         "text": "The Illusione Ultra cigar was conceived out of brand owner Dion Giolito's most popular cigars. Originally a product Dion thought was too strong for the market, the Illusione ULTRA was released in small quantities in 2008 in the size. After much demand, Dion announced plans to offer ULTRA again in 2011. Like the rest of the award-winning Illusione line these are made at the Raíces Cubanas factory in Danlí, Honduras using all Nicaraguan tobacco. Raíces Cubanas is responsible for award-winning Illusione products like the Epernay, as well as Viaje cigars and Alec Bradley's popular Family Blend, Prensado and Tempus lines. (See more Illusione Cigars ) ULTRA uses a dark oily Nicaraguan Corojo wrapper with Nicaraguan fillers, mainly Jalapa and Estelí Ligero. The goal with ULTRA was to create a full-bodied, full flavor and full strength cigar, and Dion did just that. It starts with a heavy dose of spice, hearty earths, rich cedars, great leathers and complex chocolate. For those that enjoyed the original ULTRA, the new versions of the ULTRA are a great reminder of one Dion Giolito's classic cigars. If you are expecting anything other than full flavor and full strength, the Illusione ULTRA will leave you highly confused."
+      },
+      {
+        "source": "retail:neptune",
+        "vitola": "",
+        "confidence": "medium",
+        "urls": [
+          "https://www.neptunecigar.com/cigar/illusione-ultra"
+        ],
+        "tags": [],
+        "text": "블렌드(래퍼·바인더·필러)는 Neptune Cigar 제품 페이지 표기 기준 (2026-12-31 확인)."
       }
     ],
     "verified": false,
-    "updated": "2026-10-17",
+    "updated": "2026-12-31",
     "seed": {
       "shops": "cigarplace",
       "cuban": false
+    },
+    "specs": {
+      "wrapper": "Nicaragua",
+      "binder": "Nicaragua",
+      "filler": "Nicaragua",
+      "strength": "full"
     }
   },
   "j-fuego-gran-reserva-corojo-1": {
