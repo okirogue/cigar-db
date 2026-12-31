@@ -361,6 +361,38 @@ class LocalDb {
     });
   }
 
+  /// 재고 줄 수정 (시가·비톨라·수량·가격·통화·입고일·휴미더·사진). id·sid 는 유지돼 기록의 stock_item_id 가 그대로 이어진다.
+  Future<void> updateStock(
+    int stockId, {
+    required int humidorId,
+    required String cigarId,
+    required String cigarName,
+    String? vitola,
+    required int qty,
+    int? pricePerStick,
+    required String currency,
+    required String addedDate,
+    String? photo,
+  }) async {
+    await (await db).update(
+      'stock',
+      {
+        'humidor_id': humidorId,
+        'cigar_id': cigarId,
+        'cigar_name': cigarName,
+        'vitola': vitola,
+        'qty': qty,
+        'price_per_stick': pricePerStick,
+        'currency': currency,
+        'added_date': addedDate,
+        'photo': photo,
+        'updated': now,
+      },
+      where: 'id=?',
+      whereArgs: [stockId],
+    );
+  }
+
   Future<void> changeQty(int stockId, int delta) async {
     final d = await db;
     await d.rawUpdate('UPDATE stock SET qty = MAX(0, qty + ?), updated = ? WHERE id=?', [delta, now, stockId]);

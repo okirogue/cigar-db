@@ -556,6 +556,15 @@ class _StockCard extends StatelessWidget {
               );
             },
           ),
+          ListTile(
+            leading: const Icon(Icons.edit_outlined),
+            title: Text(tr('수정', 'Edit')),
+            subtitle: Text(tr('시가·비톨라·수량·가격·입고일 바꾸기', 'Change cigar, vitola, qty, price, date')),
+            onTap: () {
+              Navigator.pop(ctx);
+              Navigator.push(context, MaterialPageRoute(builder: (_) => AddStockScreen(initialHumidorId: item.humidorId, edit: item)));
+            },
+          ),
           if (cigar != null)
             ListTile(
               leading: const Icon(Icons.info_outline),

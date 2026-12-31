@@ -5,6 +5,7 @@ import '../l10n.dart';
 import '../state.dart';
 import '../theme.dart';
 import '../data/photos.dart';
+import '../models/local.dart';
 import 'picker_screen.dart';
 import 'stock_photo.dart';
 
@@ -12,7 +13,8 @@ import 'stock_photo.dart';
 class AddStockScreen extends StatefulWidget {
   final int initialHumidorId;
   final PickResult? preset; // 상세 화면에서 "휴미더에 추가"로 들어올 때
-  const AddStockScreen({super.key, required this.initialHumidorId, this.preset});
+  final StockItem? edit; // 기존 재고 줄 수정 모드
+  const AddStockScreen({super.key, required this.initialHumidorId, this.preset, this.edit});
 
   @override
   State<AddStockScreen> createState() => _AddStockScreenState();
@@ -31,18 +33,65 @@ class _AddStockScreenState extends State<AddStockScreen> {
   late DateTime _date = DateTime.now();
   late int _humidorId = widget.initialHumidorId;
   String? _photo; // 재고 사진 (기기 로컬)
+  String? _origPhoto; // 수정 모드: 원래 사진 (저장 전엔 지우지 않음)
+  bool _saved = false;
+
+  bool get _isEdit => widget.edit != null;
 
   @override
   void initState() {
     super.initState();
     _pick = widget.preset;
+    final e = widget.edit;
+    if (e != null) _prefill(e);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (_pick == null) _choose();
     });
   }
 
+  /// 수정 모드: 기존 줄 값을 폼에 채운다
+  void _prefill(StockItem e) {
+    final st = context.read<AppState>();
+    final cigar = e.cigarId.startsWith('custom:') ? null : st.repo.byId(e.cigarId);
+    _pick = cigar != null ? PickResult(cigar: cigar) : PickResult(customName: e.cigarName);
+    // 비톨라: DB 목록의 항목과 맞으면 드롭다운 선택, 아니면 직접 입력 칸에
+    final vs = cigar?.vitolas ?? const <String>[];
+    final want = (e.vitola ?? '').trim();
+    String? matched;
+    if (want.isNotEmpty) {
+      for (final v in vs) {
+        if (stripVitolaBrand(v, cigar!.name).toLowerCase() == want.toLowerCase()) {
+          matched = v;
+          break;
+        }
+      }
+    }
+    if (matched != null) {
+      _vitola = matched;
+    } else if (want.isNotEmpty) {
+      _vitola = vs.isEmpty ? null : '__other';
+      _vitolaCtl.text = want;
+    }
+    _qty = e.qty < 1 ? 1 : e.qty;
+    // 가격: 저장된 개비당 가격 × 수량 = 총액. KRW 는 원, 그 외는 센트 단위라 100 으로 나눈다
+    final pps = e.pricePerStick;
+    if (pps != null && pps > 0) {
+      final total = e.currency == 'KRW' ? (pps * _qty).toDouble() : pps * _qty / 100;
+      _priceCtl.text = e.currency == 'KRW' ? total.round().toString() : total.toStringAsFixed(2).replaceAll(RegExp(r'\.?0+$'), '');
+    }
+    _cur = e.currency;
+    _date = DateTime.tryParse(e.addedDate) ?? DateTime.now();
+    _humidorId = e.humidorId;
+    _photo = e.photo;
+    _origPhoto = e.photo;
+  }
+
   @override
   void dispose() {
+    // 수정 모드에서 저장 안 하고 나가면, 이 화면에서 새로 고른 사진 파일만 정리 (원래 사진은 유지)
+    if (_isEdit && !_saved && _photo != null && _photo != _origPhoto && LogPhotos.supported) {
+      LogPhotos.instance.delete(_photo!);
+    }
     _vitolaCtl.dispose();
     _priceCtl.dispose();
     _rateCtl.dispose();
@@ -62,13 +111,17 @@ class _AddStockScreenState extends State<AddStockScreen> {
     }
   }
 
-  /// 저장 통화: KO 는 환율 적용해 KRW, EN 은 USD 그대로
-  String get _saveCurrency => L10n.isKo ? 'KRW' : 'USD';
+  /// 저장 통화: KO 는 환율 적용해 KRW, EN 은 USD 그대로. 수정 모드는 원래 줄의 통화를 유지
+  String get _saveCurrency => _isEdit ? widget.edit!.currency : (L10n.isKo ? 'KRW' : 'USD');
+
+  /// 수정 모드에서 가격을 원래 통화 그대로 입력받는지 (환율 칸 없음)
+  bool get _fixedCurrency => _isEdit;
 
   /// 개비당 가격 (구매가 비우면 null). KRW 는 원, USD 는 센트 단위
   int? get _pricePerStick {
     final total = double.tryParse(_priceCtl.text.replaceAll(',', ''));
     if (total == null || total <= 0 || _qty <= 0) return null;
+    if (_fixedCurrency) return _saveCurrency == 'KRW' ? (total / _qty).round() : (total * 100 / _qty).round();
     if (!L10n.isKo) return (total * 100 / _qty).round();
     final rate = _cur == 'KRW' ? 1.0 : (double.tryParse(_rateCtl.text.replaceAll(',', '')) ?? 0);
     if (rate <= 0) return null;
@@ -83,7 +136,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
     final pps = _pricePerStick;
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('시가 입고', 'Add to humidor'))),
+      appBar: AppBar(title: Text(_isEdit ? tr('재고 수정', 'Edit stock') : tr('시가 입고', 'Add to humidor'))),
       body: _pick == null
           ? const SizedBox()
           : ListView(
@@ -161,11 +214,15 @@ class _AddStockScreenState extends State<AddStockScreen> {
                           child: TextField(
                             controller: _priceCtl,
                             keyboardType: const TextInputType.numberWithOptions(decimal: true),
-                            decoration: InputDecoration(hintText: tr('비우면 공란', 'Leave blank to skip'), prefixText: L10n.isKo ? null : r'$ '),
+                            decoration: InputDecoration(
+                              hintText: tr('비우면 공란', 'Leave blank to skip'),
+                              prefixText: _fixedCurrency ? (_saveCurrency == 'KRW' ? null : '$_saveCurrency ') : (L10n.isKo ? null : r'$ '),
+                              suffixText: _fixedCurrency && _saveCurrency == 'KRW' ? tr('원', 'KRW') : null,
+                            ),
                             onChanged: (_) => setState(() {}),
                           ),
                         ),
-                        if (L10n.isKo) ...[
+                        if (L10n.isKo && !_fixedCurrency) ...[
                           const SizedBox(width: 8),
                           Expanded(
                             child: DropdownButtonFormField<String>(
@@ -176,7 +233,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
                           ),
                         ],
                       ]),
-                      if (L10n.isKo && _cur != 'KRW') ...[
+                      if (L10n.isKo && !_fixedCurrency && _cur != 'KRW') ...[
                         const SizedBox(height: 8),
                         Row(children: [
                           SubText(tr('환율 1 $_cur =', 'Rate 1 $_cur =')),
@@ -231,7 +288,8 @@ class _AddStockScreenState extends State<AddStockScreen> {
                               if (n == null || !mounted) return;
                               final old = _photo;
                               setState(() => _photo = n);
-                              if (old != null) await LogPhotos.instance.delete(old);
+                              // 수정 모드의 원래 사진은 저장 시점에 정리 (취소하면 그대로 남아야 함)
+                              if (old != null && old != _origPhoto) await LogPhotos.instance.delete(old);
                             },
                           ),
                           if (_photo != null)
@@ -240,7 +298,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
                               onPressed: () async {
                                 final old = _photo!;
                                 setState(() => _photo = null);
-                                await LogPhotos.instance.delete(old);
+                                if (old != _origPhoto) await LogPhotos.instance.delete(old);
                               },
                             ),
                         ]),
@@ -294,7 +352,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
                 FilledButton(
                   style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
                   onPressed: _save,
-                  child: Text(tr('입고 ($_qty개비)', 'Add ($_qty)')),
+                  child: Text(_isEdit ? tr('저장', 'Save') : tr('입고 ($_qty개비)', 'Add ($_qty)')),
                 ),
               ],
             ),
@@ -304,6 +362,33 @@ class _AddStockScreenState extends State<AddStockScreen> {
   Future<void> _save() async {
     final st = context.read<AppState>();
     final v = (_vitola == null || _vitola == '__other') ? _vitolaCtl.text.trim() : stripVitolaBrand(_vitola!, _pick!.cigar?.name ?? '');
+    final e = widget.edit;
+    if (e != null) {
+      // 시가를 안 바꿨으면 원래 id·이름 유지 (custom: id 재생성으로 달라지는 일 방지)
+      final sameCigar = _pick!.id == e.cigarId || (_pick!.cigar == null && _pick!.name == e.cigarName);
+      await st.db.updateStock(
+        e.id,
+        humidorId: _humidorId,
+        cigarId: sameCigar ? e.cigarId : _pick!.id,
+        cigarName: sameCigar ? e.cigarName : _pick!.name,
+        vitola: v.isEmpty ? null : v,
+        qty: _qty,
+        pricePerStick: _pricePerStick,
+        currency: _saveCurrency,
+        addedDate: ymd(_date),
+        photo: _photo,
+      );
+      _saved = true;
+      // 사진을 바꿨거나 지웠으면, 더 이상 아무 줄도 안 쓰는 옛 파일만 삭제
+      if (_origPhoto != null && _origPhoto != _photo && LogPhotos.supported && await st.db.stockPhotoRefs(_origPhoto!) == 0) {
+        await LogPhotos.instance.delete(_origPhoto!);
+      }
+      await st.reload();
+      if (!mounted) return;
+      Navigator.pop(context, true);
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('재고 수정됨', 'Stock updated'))));
+      return;
+    }
     await st.db.addStock(
       humidorId: _humidorId,
       cigarId: _pick!.id,
