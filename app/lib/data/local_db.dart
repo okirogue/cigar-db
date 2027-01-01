@@ -8,6 +8,7 @@ import 'package:sqflite_common_ffi_web/sqflite_ffi_web.dart';
 
 import '../l10n.dart';
 import '../models/local.dart';
+import 'photos.dart';
 
 /// 사용자 데이터(휴미더·재고·기록) sqflite 저장소.
 class LocalDb {
@@ -31,9 +32,10 @@ class LocalDb {
     // 웹: IndexedDB 위에 올라간 sqlite (sqflite_common_ffi_web). API 는 동일.
     if (kIsWeb) databaseFactory = databaseFactoryFfiWeb;
     final path = kIsWeb ? 'cigar_log.db' : p.join(await getDatabasesPath(), 'cigar_log.db');
+    var orphanPhotos = const <String>[];
     _db = await openDatabase(
       path,
-      version: 11,
+      version: 12,
       onUpgrade: (d, oldV, newV) async {
         if (oldV < 2) await d.execute(_customDdl);
         if (oldV < 3) await d.execute('ALTER TABLE logs ADD COLUMN summary TEXT');
@@ -60,6 +62,8 @@ class LocalDb {
         if (oldV < 9) await d.execute(_wishDdl);
         if (oldV < 10) await _createIndexes(d);
         if (oldV < 11) await d.execute('ALTER TABLE stock ADD COLUMN photo TEXT'); // 재고 사진 (기기 로컬 파일 이름, 동기화 안 함)
+        // v12: 수량 0 으로 숨어 있던 재고 줄 정리 (이제 0 이 되면 바로 지운다)
+        if (oldV < 12) orphanPhotos = (await _purgeEmptyStock(d)).$2;
       },
       onCreate: (d, v) async {
         await d.execute('''
@@ -116,6 +120,7 @@ class LocalDb {
         await _createIndexes(d);
       },
     );
+    if (orphanPhotos.isNotEmpty) await LogPhotos.instance.deleteAll(orphanPhotos);
     return _db!;
   }
 
@@ -396,6 +401,34 @@ class LocalDb {
   Future<void> changeQty(int stockId, int delta) async {
     final d = await db;
     await d.rawUpdate('UPDATE stock SET qty = MAX(0, qty + ?), updated = ? WHERE id=?', [delta, now, stockId]);
+    await purgeEmptyStock();
+  }
+
+  /// 수량이 0 이 된 재고 줄을 지운다 (삭제 흔적을 남겨 동기화로 전파). 화면에서도 안 보이던 줄이라 동작은 같고,
+  /// 숨은 줄과 그 사진 파일이 계속 쌓이지 않게 하는 정리. 반환: (지운 게 있는지, 더는 안 쓰는 사진 파일 이름)
+  Future<(bool, List<String>)> _purgeEmptyStock(DatabaseExecutor d) async {
+    final rows = await d.query('stock', columns: ['sid', 'photo'], where: 'qty <= 0');
+    if (rows.isEmpty) return (false, const <String>[]);
+    final photos = <String>{};
+    for (final r in rows) {
+      await _tomb(d, 'stock', r['sid'] as String?);
+      final name = r['photo'] as String?;
+      if (name != null && name.isNotEmpty) photos.add(name);
+    }
+    await d.delete('stock', where: 'qty <= 0');
+    final orphan = <String>[];
+    for (final name in photos) {
+      final left = await d.rawQuery('SELECT COUNT(*) AS c FROM stock WHERE photo=?', [name]);
+      if (((left.first['c'] as int?) ?? 0) == 0) orphan.add(name);
+    }
+    return (true, orphan);
+  }
+
+  /// 수량 0 재고 줄 정리 + 남은 사진 파일 삭제. 지운 게 있으면 true.
+  Future<bool> purgeEmptyStock() async {
+    final r = await _purgeEmptyStock(await db);
+    if (r.$2.isNotEmpty) await LogPhotos.instance.deleteAll(r.$2);
+    return r.$1;
   }
 
   /// 재고 사진 지정/해제 (사진은 기기 로컬 파일, 서버 동기화 안 함)
@@ -502,7 +535,8 @@ class LocalDb {
     String? stockAdded,
   }) async {
     final d = await db;
-    return d.transaction((txn) async {
+    var orphanPhotos = const <String>[];
+    final newId = await d.transaction((txn) async {
       // 재고에서 기록하면 그 재고의 구매가·입고일을 기록에 같이 박아둔다 (표시용 스냅샷)
       Map<String, Object?>? stock;
       if (deductStockId != null) {
@@ -532,9 +566,12 @@ class LocalDb {
       });
       if (deductStockId != null) {
         await txn.rawUpdate('UPDATE stock SET qty = MAX(0, qty - 1), updated = ? WHERE id=?', [now, deductStockId]);
+        orphanPhotos = (await _purgeEmptyStock(txn)).$2; // 마지막 한 개비였으면 줄 정리
       }
       return id;
     });
+    if (orphanPhotos.isNotEmpty) await LogPhotos.instance.deleteAll(orphanPhotos);
+    return newId;
   }
 
   Future<void> updateLog(int id, Map<String, Object?> fields) async {

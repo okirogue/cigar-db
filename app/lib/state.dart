@@ -1,6 +1,5 @@
 import 'package:flutter/foundation.dart';
 
-import 'data/badges.dart';
 import 'data/cigar_repo.dart';
 import 'data/local_db.dart';
 import 'data/place_repo.dart';
@@ -34,8 +33,6 @@ class AppState extends ChangeNotifier {
     ready = true;
     notifyListeners();
     // 이하는 부가 작업: 하나가 실패해도 다음으로 (앱은 이미 떠 있음)
-    // 뱃지 기준선: 지금 딴 것들을 "본 것"으로 저장 (업데이트로 늘어난 뱃지에 폭죽이 몰아서 안 터지게)
-    await _guard(() => Badges.takeNew(this));
     if (LocalDb.scoresRescaled) {
       LocalDb.scoresRescaled = false;
       // 점수 스케일 변경분을 서버 공유본에도 반영 (공유 꺼져 있으면 내부에서 무시)

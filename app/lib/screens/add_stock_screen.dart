@@ -20,7 +20,6 @@ class AddStockScreen extends StatefulWidget {
   State<AddStockScreen> createState() => _AddStockScreenState();
 }
 
-const _currencies = ['USD', 'KRW', 'IDR', 'HKD', 'JPY', 'EUR'];
 
 class _AddStockScreenState extends State<AddStockScreen> {
   PickResult? _pick;
@@ -227,7 +226,7 @@ class _AddStockScreenState extends State<AddStockScreen> {
                           Expanded(
                             child: DropdownButtonFormField<String>(
                               initialValue: _cur,
-                              items: [for (final c in _currencies) DropdownMenuItem(value: c, child: Text(c))],
+                              items: [for (final c in currencies) DropdownMenuItem(value: c, child: Text(c))],
                               onChanged: (v) => setState(() => _cur = v ?? 'USD'),
                             ),
                           ),

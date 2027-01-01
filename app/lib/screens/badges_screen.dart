@@ -23,14 +23,41 @@ class BadgesScreen extends StatefulWidget {
   State<BadgesScreen> createState() => _BadgesScreenState();
 }
 
-/// 연말 시즌 (12/1 ~ 다음해 1/15): 헤더 로고·히어로 카드·포인트 색
-bool get isSeason {
+/// 시즌: 연말(12월) 딥그린 결산 카드 · 새해(1/1 ~ 2월 말, 설 포함) 붉은 새해 카드 — 헤더 로고·히어로 카드·포인트 색이 바뀐다
+enum Season { none, yearEnd, newYear }
+
+Season get season {
   final n = DateTime.now();
-  return n.month == 12 || (n.month == 1 && n.day <= 15);
+  if (n.month == 12) return Season.yearEnd;
+  if (n.month == 1 || n.month == 2) return Season.newYear;
+  return Season.none;
 }
 
-/// 시즌 포인트 색 (딥그린) — 시즌 아니면 기존 accent
-Color get seasonAccent => isSeason ? const Color(0xFF1C3128) : C.accent;
+/// 시즌 포인트 색 (연말 딥그린 · 새해 적양 레드) — 시즌 아니면 기존 accent
+Color get seasonAccent => switch (season) {
+      Season.yearEnd => const Color(0xFF1C3128),
+      Season.newYear => const Color(0xFFB8412E),
+      Season.none => C.accent,
+    };
+
+String get _headerIcon => switch (season) {
+      Season.yearEnd => 'assets/brand/play_icon_season_512.png',
+      Season.newYear => 'assets/brand/play_icon_ny_512.png',
+      Season.none => 'assets/brand/play_icon_512.png',
+    };
+
+/// 간지·띠 (양력 연도 기준, 1/1부터 적용). 반환: (간지 한글, 띠 한글, 띠 영문, 띠 한자, 천간 색 한글, 천간 색 영문)
+(String, String, String, String, String, String) zodiacOf(int year) {
+  const stems = ['갑', '을', '병', '정', '무', '기', '경', '신', '임', '계'];
+  const branches = ['자', '축', '인', '묘', '진', '사', '오', '미', '신', '유', '술', '해'];
+  const animalsKo = ['쥐', '소', '호랑이', '토끼', '용', '뱀', '말', '양', '원숭이', '닭', '개', '돼지'];
+  const animalsEn = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
+  const hanja = ['鼠', '牛', '虎', '兔', '龍', '蛇', '馬', '羊', '猴', '鷄', '犬', '豬'];
+  const colorsKo = ['푸른', '푸른', '붉은', '붉은', '황금', '황금', '하얀', '하얀', '검은', '검은'];
+  const colorsEn = ['Blue', 'Blue', 'Red', 'Red', 'Golden', 'Golden', 'White', 'White', 'Black', 'Black'];
+  final s = (year - 4) % 10, b = (year - 4) % 12;
+  return ('${stems[s]}${branches[b]}', animalsKo[b], animalsEn[b], hanja[b], colorsKo[s], colorsEn[s]);
+}
 
 class _BadgesScreenState extends State<BadgesScreen> {
   final Set<String> _pick = {}; // 미각 카드에서 고른 노트 → 추천
@@ -68,7 +95,7 @@ class _BadgesScreenState extends State<BadgesScreen> {
               child: Row(children: [
                 ClipRRect(
                   borderRadius: BorderRadius.circular(12),
-                  child: Image.asset(isSeason ? 'assets/brand/play_icon_season_512.png' : 'assets/brand/play_icon_512.png', width: 44, height: 44),
+                  child: Image.asset(_headerIcon, width: 44, height: 44),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -89,7 +116,8 @@ class _BadgesScreenState extends State<BadgesScreen> {
               ]),
             ),
             if (L10n.isKo) ...[const _CafeBanner(), const SizedBox(height: 14)],
-            if (isSeason && st.logs.isNotEmpty) ...[_YearCard(st: st), const SizedBox(height: 14)],
+            if (season == Season.yearEnd && st.logs.isNotEmpty) ...[_YearCard(st: st), const SizedBox(height: 14)],
+            if (season == Season.newYear) ...[_NewYearCard(st: st, stock: stock, onGoTab: widget.onGoTab), const SizedBox(height: 14)],
 
             // 요약 타일
             Row(children: [
@@ -334,14 +362,13 @@ class _Pick {
   const _Pick(this.item, this.reason);
 }
 
-/// 연말 결산 카드 — 올해 기록 요약 (12/1 ~ 1/15 노출, 1월엔 지난해 기준)
+/// 연말 결산 카드 — 올해 기록 요약 (12월 노출)
 class _YearCard extends StatelessWidget {
   final AppState st;
   const _YearCard({required this.st});
   @override
   Widget build(BuildContext context) {
-    final now = DateTime.now();
-    final year = now.month == 1 ? now.year - 1 : now.year;
+    final year = DateTime.now().year;
     final logs = st.logs.where((l) => l.date.startsWith('$year-')).toList();
     if (logs.isEmpty) return const SizedBox.shrink();
     final repo = st.repo;
@@ -412,6 +439,144 @@ class _YearCard extends StatelessWidget {
       ]),
     );
   }
+}
+
+/// 새해 카드 — 1/1 ~ 2월 말 노출. 올해 개비 수·첫 시가·재고, 첫 기록 전엔 "첫 시가 기록" 버튼. 설 연휴(설 전후 2일)엔 인사말.
+class _NewYearCard extends StatelessWidget {
+  final AppState st;
+  final List<StockItem> stock;
+  final void Function(int tab)? onGoTab;
+  const _NewYearCard({required this.st, required this.stock, this.onGoTab});
+
+  /// 설날(음력 1/1)의 양력 날짜 — 해마다 달라 표로 둔다 (없는 해는 인사말 생략)
+  static const _seollal = {2027: (2, 7), 2028: (1, 26), 2029: (2, 13), 2030: (2, 3)};
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final year = now.year;
+    final logs = st.logs.where((l) => l.date.startsWith('$year-')).toList()..sort((a, b) => a.date.compareTo(b.date) != 0 ? a.date.compareTo(b.date) : a.id.compareTo(b.id));
+    final lastYear = st.logs.where((l) => l.date.startsWith('${year - 1}-')).length;
+    final (ganji, animalKo, animalEn, hanja, colorKo, colorEn) = zodiacOf(year);
+    final sl = _seollal[year];
+    final today = DateTime(now.year, now.month, now.day);
+    final holiday = sl != null && (today.difference(DateTime(year, sl.$1, sl.$2)).inDays).abs() <= 2;
+    final eyebrow = holiday
+        ? tr('설 연휴 · 새해 복 많이 받으세요', 'HAPPY LUNAR NEW YEAR')
+        : tr('$year · $ganji년 · $colorKo $animalKo의 해', '$year · YEAR OF THE ${colorEn.toUpperCase()} ${animalEn.toUpperCase()}');
+    final first = logs.isEmpty ? null : DateTime.tryParse(logs.first.date);
+    final firstLabel = first == null ? '—' : '${first.month}/${first.day}';
+    final avg = logs.isEmpty ? 0.0 : logs.map((l) => l.score).reduce((a, b) => a + b) / logs.length;
+    final best = logs.isEmpty ? null : ([...logs]..sort((a, b) => b.score.compareTo(a.score))).first;
+    final qty = stock.fold(0, (a, x) => a + x.qty);
+    final headline = logs.isEmpty ? tr('느긋하게, 한 대씩.', 'Slowly, one at a time.') : tr('올해 ${logs.length}개비, 느긋하게.', '${logs.length} this year, slowly.');
+    final line = logs.isEmpty
+        ? [tr('올해 첫 시가를 아직 안 피웠어요', 'No cigar logged this year yet'), if (lastYear > 0) tr('작년 $lastYear개비', 'last year $lastYear')].join(' · ')
+        : [tr('평균 ${fmtScore(avg)}점', 'avg ${fmtScore(avg)}'), if (best != null) tr('최고 ${best.cigarName} ${fmtScore(best.score)}', 'best ${best.cigarName} ${fmtScore(best.score)}')].join(' · ');
+
+    const straw = Color(0xFFF2C48D);
+    const cream = Color(0xFFFBEFE6);
+    const muted = Color(0xFFEFC7B3);
+    Widget stat(String n, String l) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(n, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: cream)),
+          Text(l, style: const TextStyle(fontSize: 11, color: muted)),
+        ]);
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFFB8412E), Color(0xFF9A3224), Color(0xFF7E2A1D)], stops: [0, 0.55, 1]),
+        boxShadow: [BoxShadow(color: const Color(0xFF7E2A1D).withValues(alpha: 0.25), blurRadius: 18, offset: const Offset(0, 6))],
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(20),
+        child: Stack(children: [
+          // 양뿔 곡선 (양의 해만) — 은은한 장식
+          if (animalEn == 'Goat')
+            const Positioned(right: -18, top: -22, child: Opacity(opacity: 0.22, child: CustomPaint(size: Size(150, 150), painter: _HornPainter()))),
+          Positioned(
+            right: 18,
+            top: 16,
+            child: Container(
+              width: 34,
+              height: 34,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(border: Border.all(color: straw, width: 2), borderRadius: BorderRadius.circular(6)),
+              child: Text(hanja, style: const TextStyle(fontFamily: 'serif', fontSize: 18, fontWeight: FontWeight.w700, color: straw, height: 1)),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 18, 18, 16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Padding(
+                padding: const EdgeInsets.only(right: 48),
+                child: Text(eyebrow, style: const TextStyle(fontSize: 11, letterSpacing: 1.6, fontWeight: FontWeight.w700, color: straw)),
+              ),
+              const SizedBox(height: 6),
+              Text(headline, style: const TextStyle(fontFamily: 'serif', fontSize: 26, fontWeight: FontWeight.w700, letterSpacing: -0.5, color: cream)),
+              const SizedBox(height: 4),
+              Text(line, style: const TextStyle(fontSize: 12, color: Color(0xFFF3D9C9)), maxLines: 2, overflow: TextOverflow.ellipsis),
+              const SizedBox(height: 14),
+              Row(children: [
+                stat('${logs.length}', tr('올해 개비', 'this year')),
+                const SizedBox(width: 18),
+                stat(firstLabel, tr('올해 첫 시가', 'first cigar')),
+                const SizedBox(width: 18),
+                stat('$qty', tr('휴미더 재고', 'in humidor')),
+              ]),
+              if (logs.isEmpty) ...[
+                const SizedBox(height: 12),
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: FilledButton(
+                    style: FilledButton.styleFrom(
+                      backgroundColor: straw,
+                      foregroundColor: const Color(0xFF5C1E14),
+                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      minimumSize: const Size(0, 32),
+                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                      textStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+                    ),
+                    onPressed: () {
+                      // 재고가 있으면 휴미더에서 골라 기록, 없으면 바로 기록 화면
+                      if (qty > 0) {
+                        onGoTab?.call(1);
+                      } else {
+                        Navigator.push(context, MaterialPageRoute(builder: (_) => const RecordScreen()));
+                      }
+                    },
+                    child: Text(tr('첫 시가 기록 ✦', 'First log ✦')),
+                  ),
+                ),
+              ],
+            ]),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+/// 양뿔 곡선 하나 (나선) — 새해 카드 장식
+class _HornPainter extends CustomPainter {
+  const _HornPainter();
+  @override
+  void paint(Canvas canvas, Size size) {
+    final s = size.width / 100;
+    final paint = Paint()
+      ..color = const Color(0xFFF2C48D)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 6 * s
+      ..strokeCap = StrokeCap.round;
+    final path = Path()
+      ..moveTo(50 * s, 95 * s)
+      ..cubicTo(20 * s, 80 * s, 10 * s, 50 * s, 28 * s, 30 * s)
+      ..cubicTo(40 * s, 17 * s, 60 * s, 22 * s, 58 * s, 40 * s)
+      ..cubicTo(56 * s, 52 * s, 42 * s, 52 * s, 42 * s, 42 * s);
+    canvas.drawPath(path, paint);
+  }
+
+  @override
+  bool shouldRepaint(_HornPainter oldDelegate) => false;
 }
 
 class _Tile extends StatelessWidget {

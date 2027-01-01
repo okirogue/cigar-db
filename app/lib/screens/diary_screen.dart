@@ -12,6 +12,7 @@ import '../data/installs.dart';
 import '../data/photos.dart';
 import '../data/share_stats.dart';
 import '../l10n.dart';
+import '../models/cigar.dart' show searchFold, searchWords;
 import '../models/local.dart';
 import '../state.dart';
 import '../theme.dart';
@@ -73,7 +74,7 @@ class _DiaryScreenState extends State<DiaryScreen> {
         ..write(' ')
         ..write(t);
     }
-    final h = hay.toString().toLowerCase();
+    final h = searchFold(hay.toString());
     for (final w in words) {
       final m = RegExp(r'^(\d+(?:\.\d)?)(\+|이상)?$').firstMatch(w);
       if (m != null) {
@@ -90,7 +91,7 @@ class _DiaryScreenState extends State<DiaryScreen> {
   Widget build(BuildContext context) {
     final st = context.watch<AppState>();
     var logs = [...st.logs];
-    final words = _query.toLowerCase().split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+    final words = searchWords(_query);
     if (words.isNotEmpty) logs = logs.where((l) => _match(st, l, words)).toList();
     if (_sort == DiarySort.score) {
       logs.sort((a, b) => b.score != a.score ? b.score.compareTo(a.score) : b.date.compareTo(a.date));
@@ -223,7 +224,7 @@ class _DiaryScreenState extends State<DiaryScreen> {
         await ShareStats.instance.backfill(st.logs);
       } else {
         for (final l in st.logs) {
-          await ShareStats.instance.removeForce(l.id);
+          await ShareStats.instance.removeForce(l);
         }
       }
       sm.showSnackBar(SnackBar(
@@ -432,7 +433,7 @@ void openLogSheet(BuildContext context, SmokeLog log) {
                       try {
                         await LogPhotos.instance.deleteAll(log.photos);
                       } catch (_) {}
-                      ShareStats.instance.remove(log.id);
+                      ShareStats.instance.remove(log);
                       await st.reload();
                       if (ctx.mounted) Navigator.pop(ctx);
                     }

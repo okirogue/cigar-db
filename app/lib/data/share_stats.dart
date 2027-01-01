@@ -6,9 +6,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../l10n.dart';
 import '../models/local.dart';
 import 'scan_service.dart';
+import 'sync.dart';
 
 /// 익명 기록 공유: 시가·점수·노트 태그·날짜만 서버로. 메모/장소/페어링은 절대 안 올림.
-/// 문서 id = "<uid>_<logId>" 라서 수정/삭제도 같이 반영된다.
+/// 문서 id = "<uid>_<번호>" 라서 수정/삭제도 같이 반영된다. 번호는 보통 기기의 기록 번호(log id).
+/// 운영자 동기화로 여러 기기가 같은 UID 를 쓰면 기기마다 기록 번호가 달라 서로 다른 기록을 덮어쓰므로,
+/// 그때는 기기 공통 id(sid, 16진수)를 10진수로 바꾼 값을 번호로 쓴다 (Firestore 규칙의 "_숫자" 형식 그대로).
 class ShareStats {
   ShareStats._();
   static final instance = ShareStats._();
@@ -16,7 +19,8 @@ class ShareStats {
   static const _key = 'share_stats'; // 없으면 기본 켜짐. 사용자가 끄면 false
   static const _noticeKey = 'share_notice_shown'; // 첫 기록 때 안내 한 번
   static const _backfilledKey = 'share_backfilled'; // 기존 기록 일괄 업로드 완료
-  static const _pendingKey = 'share_pending'; // 전송 실패분: "push:<id>" / "del:<id>"
+  static const _pendingKey = 'share_pending'; // 전송 실패분: "push:<기록 id>" / "del:<문서 번호>"
+  static const _sidIdsKey = 'share_sid_ids'; // 운영자: 문서 번호를 sid 기반으로 옮겼는지
   bool? _enabled;
 
   /// 기본 ON. 예전에 "공유 안 함"을 골랐던 사람은 false 가 저장돼 있어 그대로 존중.
@@ -52,6 +56,7 @@ class ShareStats {
   /// 앱 시작 시: 아직 일괄 업로드 안 했으면 전부, 했으면 실패분만 재시도. 공유 꺼져 있으면 아무것도 안 함.
   Future<void> syncOnStart(List<SmokeLog> logs) async {
     if (!await enabled || !ScanService.instance.ready) return;
+    await _moveToSidIds(logs);
     if (!await backfilled) {
       await backfill(logs);
       return;
@@ -60,19 +65,49 @@ class ShareStats {
     if (pend.isEmpty) return;
     final byId = {for (final l in logs) l.id: l};
     for (final item in pend) {
-      final id = int.tryParse(item.split(':').last);
-      if (id == null) continue;
+      final key = item.split(':').last;
       if (item.startsWith('push:')) {
-        final l = byId[id];
+        final l = byId[int.tryParse(key)];
         if (l == null) {
           await _mark(item, failed: false); // 그새 지워진 기록
         } else {
           await push(l);
         }
       } else if (item.startsWith('del:')) {
-        await remove(id);
+        await _delete(key);
       }
     }
+  }
+
+  /// 문서 번호: 평소엔 기록 번호, 운영자 동기화 중이면 sid 를 10진수로 (기기가 달라도 같은 기록 = 같은 문서)
+  String _num(SmokeLog l) {
+    if (Sync.instance.signedIn && l.sid.isNotEmpty) {
+      final n = BigInt.tryParse(l.sid, radix: 16);
+      if (n != null) return n.toString();
+    }
+    return '${l.id}';
+  }
+
+  /// 운영자 전용, 기기마다 한 번: 예전 방식(기록 번호) 문서를 지우고 sid 방식으로 다시 올린다.
+  /// 예전 문서는 번호가 짧고(9자리 이하) sid 방식은 훨씬 길어서, 다른 기기가 이미 올린 새 문서는 건드리지 않는다.
+  Future<void> _moveToSidIds(List<SmokeLog> logs) async {
+    if (!Sync.instance.signedIn) return;
+    final p = await SharedPreferences.getInstance();
+    if (p.getBool(_sidIdsKey) ?? false) return;
+    final uid = _uid;
+    if (uid == null) return;
+    try {
+      final mine = await _col.where('uid', isEqualTo: uid).get().timeout(const Duration(seconds: 20));
+      final old = mine.docs.where((d) => d.id.length - uid.length - 1 <= 9).toList();
+      for (var i = 0; i < old.length; i += 400) {
+        final b = FirebaseFirestore.instance.batch();
+        for (final d in old.skip(i).take(400)) {
+          b.delete(d.reference);
+        }
+        await b.commit().timeout(const Duration(seconds: 20));
+      }
+      if (await backfill(logs)) await p.setBool(_sidIdsKey, true);
+    } catch (_) {}
   }
 
   String? get _uid => FirebaseAuth.instance.currentUser?.uid;
@@ -100,57 +135,65 @@ class ShareStats {
       return;
     }
     try {
-      await _col.doc('${uid}_${l.id}').set(_doc(l, uid)).timeout(const Duration(seconds: 8));
+      await _col.doc('${uid}_${_num(l)}').set(_doc(l, uid)).timeout(const Duration(seconds: 8));
       await _mark('push:${l.id}', failed: false);
     } catch (_) {
       await _mark('push:${l.id}', failed: true);
     }
   }
 
-  Future<void> remove(int logId) async {
+  /// 기록을 지운 뒤 호출. 실패하면 기억해 뒀다가 다음 실행 때 재시도.
+  Future<void> remove(SmokeLog l) async {
     if (!await enabled) return;
-    await _mark('push:$logId', failed: false);
+    await _mark('push:${l.id}', failed: false);
+    await _delete(_num(l));
+  }
+
+  Future<void> _delete(String n) async {
     final uid = _uid;
     if (!ScanService.instance.ready || uid == null) {
-      await _mark('del:$logId', failed: true);
+      await _mark('del:$n', failed: true);
       return;
     }
     try {
-      await _col.doc('${uid}_$logId').delete().timeout(const Duration(seconds: 8));
-      await _mark('del:$logId', failed: false);
+      await _col.doc('${uid}_$n').delete().timeout(const Duration(seconds: 8));
+      await _mark('del:$n', failed: false);
     } catch (_) {
-      await _mark('del:$logId', failed: true);
+      await _mark('del:$n', failed: true);
     }
   }
 
   /// 공유를 끌 때: 설정과 무관하게 서버 문서 삭제
-  Future<void> removeForce(int logId) async {
+  Future<void> removeForce(SmokeLog l) async {
     if (!ScanService.instance.ready) return;
     final uid = _uid;
     if (uid == null) return;
     try {
-      await _col.doc('${uid}_$logId').delete().timeout(const Duration(seconds: 8));
+      await _col.doc('${uid}_${_num(l)}').delete().timeout(const Duration(seconds: 8));
     } catch (_) {}
   }
 
-  /// 기존 기록 전부 올리기 (처음 켤 때·앱 설치 후 첫 실행·점수 스케일 변경 때). 성공하면 완료 표시.
-  Future<void> backfill(List<SmokeLog> logs) async {
-    if (!await enabled || !ScanService.instance.ready) return;
+  /// 기존 기록 전부 올리기 (처음 켤 때·앱 설치 후 첫 실행·점수 스케일 변경 때). 성공하면 완료 표시하고 true.
+  Future<bool> backfill(List<SmokeLog> logs) async {
+    if (!await enabled || !ScanService.instance.ready) return false;
     final uid = _uid;
-    if (uid == null) return;
+    if (uid == null) return false;
     try {
       // 400개 단위 배치 (한도 500)
       for (var i = 0; i < logs.length; i += 400) {
         final b = FirebaseFirestore.instance.batch();
         for (final l in logs.skip(i).take(400)) {
-          b.set(_col.doc('${uid}_${l.id}'), _doc(l, uid));
+          b.set(_col.doc('${uid}_${_num(l)}'), _doc(l, uid));
         }
         await b.commit().timeout(const Duration(seconds: 20));
       }
       final p = await SharedPreferences.getInstance();
       await p.setBool(_backfilledKey, true);
       await p.remove(_pendingKey);
-    } catch (_) {}
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 
   /// 카페 평점: 이 시가의 공유된 기록 집계 (평균·인원·많이 느낀 노트). 서버 안 되면 null.

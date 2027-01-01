@@ -8,11 +8,9 @@ import '../models/local.dart';
 import '../data/photos.dart';
 import 'crop_screen.dart';
 import '../data/analytics.dart';
-import '../data/badges.dart';
 import '../data/share_stats.dart';
 import '../state.dart';
 import '../theme.dart';
-import 'celebrate.dart';
 import 'picker_screen.dart';
 import 'add_stock_screen.dart' show stripVitolaBrand;
 
@@ -54,7 +52,6 @@ class _RecordScreenState extends State<RecordScreen> {
   // 재고 없이 바로 기록할 때(바·라운지에서 산 시가) 구매가 — 재고엔 안 넣고 기록 카드에만 표시
   final _price = TextEditingController();
   String _priceCur = L10n.isKo ? 'KRW' : 'USD';
-  static const _currencies = ['KRW', 'USD', 'HKD', 'EUR', 'JPY'];
 
   @override
   void initState() {
@@ -260,7 +257,7 @@ class _RecordScreenState extends State<RecordScreen> {
                       child: DropdownButtonFormField<String>(
                         initialValue: _priceCur,
                         decoration: const InputDecoration(isDense: true),
-                        items: [for (final c in _currencies) DropdownMenuItem(value: c, child: Text(c))],
+                        items: [for (final c in currencies) DropdownMenuItem(value: c, child: Text(c))],
                         onChanged: (v) => setState(() => _priceCur = v ?? 'KRW'),
                       ),
                     ),
@@ -462,7 +459,7 @@ class _RecordScreenState extends State<RecordScreen> {
     }
   }
 
-  /// 저장 시: 편집 중 뺀 원래 사진 파일 삭제
+  /// 저장이 끝난 뒤: 편집 중 뺀 원래 사진 파일 삭제 (저장이 실패하면 사진은 그대로 남게 DB 쓰기 다음에 부른다)
   Future<void> _cleanupPhotos() async {
     await LogPhotos.instance.deleteAll(_origPhotos.where((n) => !_photos.contains(n)));
   }
@@ -485,8 +482,8 @@ class _RecordScreenState extends State<RecordScreen> {
     }
   }
 
-  /// 저장 이후 부가 작업(공유 업로드·뱃지). 실패해도 기록 자체엔 영향 없게 각각 삼킨다.
-  Future<List<AppBadge>> _afterSave(AppState st, int newId) async {
+  /// 저장 이후 부가 작업(공유 업로드). 실패해도 기록 자체엔 영향 없게 삼킨다.
+  Future<void> _afterSave(AppState st, int newId) async {
     try {
       final added = st.logs.where((l) => l.id == newId).firstOrNull;
       if (added != null) {
@@ -501,16 +498,9 @@ class _RecordScreenState extends State<RecordScreen> {
       debugPrint('share after save failed: $e');
     }
     Analytics.instance.logSaved(fromStock: _deduct && _deductStockId != null, edit: false);
-    try {
-      return await Badges.takeNew(st);
-    } catch (e) {
-      debugPrint('badges after save failed: $e');
-      return const [];
-    }
   }
 
   Future<void> _saveInner() async {
-    await _cleanupPhotos();
     final st = context.read<AppState>();
     if (widget.edit != null) {
       await st.db.updateLog(widget.edit!.id, {
@@ -531,6 +521,7 @@ class _RecordScreenState extends State<RecordScreen> {
         if (widget.edit!.stockItemId == null) 'stock_price': _manualPrice,
         if (widget.edit!.stockItemId == null) 'stock_currency': _manualPrice == null ? null : _priceCur,
       });
+      await _cleanupPhotos();
       await st.reload();
       final updated = st.logs.where((l) => l.id == widget.edit!.id).firstOrNull;
       if (updated != null) ShareStats.instance.push(updated);
@@ -561,10 +552,10 @@ class _RecordScreenState extends State<RecordScreen> {
       stockPrice: _showManualPrice ? _manualPrice : null,
       stockCurrency: _showManualPrice && _manualPrice != null ? _priceCur : null,
     );
-    // DB에 들어갔으면 그걸로 저장은 끝 — 화면 닫고 알림. 나머지(추천 재계산·업로드·뱃지)는 실패해도 기록은 남는다.
+    // DB에 들어갔으면 그걸로 저장은 끝 — 화면 닫고 알림. 나머지(추천 재계산·업로드)는 실패해도 기록은 남는다.
+    await _cleanupPhotos();
     if (!mounted) return;
     final sm = ScaffoldMessenger.of(context);
-    final rootCtx = Navigator.of(context, rootNavigator: true).context;
     Navigator.pop(context);
     sm.showSnackBar(SnackBar(
         content: Text(tr(
@@ -578,9 +569,7 @@ class _RecordScreenState extends State<RecordScreen> {
       sm.showSnackBar(SnackBar(content: Text(tr('기록은 저장됐지만 화면 갱신에 실패했어요: $e', 'Saved, but refresh failed: $e'))));
       return;
     }
-    final newBadges = await _afterSave(st, newId);
-    // 이 기록으로 새 뱃지를 땄으면 폭죽 — 루트 오버레이에 올리므로 화면을 닫아도 끝까지 보임
-    if (rootCtx.mounted) celebrateBadges(rootCtx, newBadges);
+    await _afterSave(st, newId);
   }
 }
 

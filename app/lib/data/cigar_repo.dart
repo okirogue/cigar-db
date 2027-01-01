@@ -121,7 +121,7 @@ class CigarRepo {
   List<Cigar> search(String query, {int limit = 40}) {
     final q = foldAccents(query.trim().toLowerCase());
     if (q.isEmpty) return const [];
-    final words = q.split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+    final words = searchWords(query);
     final scored = <(int, Cigar)>[];
     for (final c in _cigars) {
       var ok = true;

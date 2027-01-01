@@ -134,11 +134,15 @@ for n, s in plan:
 req("POST", f"{BASE}:commit", {"writes": writes})
 print(f"updated {len(writes)} docs")
 
-# 공유 통계 사본(log_stats/<uid>_<log_id>)도 같은 필드로 맞춘다 — 통계 리포트가 이 컬렉션을 읽음
+# 공유 통계 사본(log_stats/<uid>_<sid 10진수>)도 같은 필드로 맞춘다 — 통계 리포트가 이 컬렉션을 읽음
 SHARE_FIELDS = {"vitola", "score", "tags", "cigar_name", "cigar_id", "date", "place"}
 sw = []
 for n, s in plan:
-    log_id = n.rsplit("/", 1)[-1]
+    # 앱은 운영자(동기화) 기록의 공유 문서 번호로 sid(16진수)를 10진수로 바꾼 값을 쓴다
+    try:
+        log_id = str(int(n.rsplit("/", 1)[-1], 16))
+    except ValueError:
+        continue
     sf = {k: fv(v) for k, v in s.items() if k in SHARE_FIELDS}
     if not sf:
         continue

@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../data/photos.dart';
 import '../l10n.dart';
+import '../models/cigar.dart' show searchFold, searchWords;
 import '../models/local.dart';
 import '../state.dart';
 import '../theme.dart';
@@ -34,11 +35,11 @@ class _HumidorScreenState extends State<HumidorScreen> {
 
   /// 검색: 모든 휴미더에서 이름·비톨라·브랜드로 찾는다 (어느 휴미더에 있는지 보여주기 위해)
   List<StockItem> _search(AppState st, String q) {
-    final terms = q.toLowerCase().split(RegExp(r'\s+')).where((t) => t.isNotEmpty).toList();
+    final terms = searchWords(q);
     if (terms.isEmpty) return [];
     return st.allStock.where((s) {
       final c = st.repo.byId(s.cigarId);
-      final hay = [s.cigarName, s.vitola ?? '', c?.brand ?? '', ...(c?.aliases ?? const <String>[])].join(' ').toLowerCase();
+      final hay = searchFold([s.cigarName, s.vitola ?? '', c?.brand ?? '', ...(c?.aliases ?? const <String>[])].join(' '));
       return terms.every(hay.contains);
     }).toList();
   }

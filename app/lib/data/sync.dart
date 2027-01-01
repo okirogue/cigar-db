@@ -196,6 +196,8 @@ class Sync {
       // 받기 먼저: 서버에 더 최근 수정(또는 삭제)이 있으면 로컬에 먼저 반영하고, 그 다음 내 변경분을 올린다
       _pulledSids.clear();
       var changed = await _pull();
+      // 서버에서 수량 0 인 재고를 받았으면 이 기기에서도 정리 (삭제 흔적은 아래 _push 가 올림)
+      if (await LocalDb.instance.purgeEmptyStock()) changed = true;
       if (_dropDefaultHumidor) {
         _dropDefaultHumidor = false;
         // 서버에서 휴미더를 받았으면 이 기기의 빈 기본 휴미더는 치움 (폰에 빈 휴미더가 하나 더 생기지 않게)

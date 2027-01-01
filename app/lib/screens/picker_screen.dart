@@ -47,9 +47,10 @@ class _PickerScreenState extends State<PickerScreen> {
   Widget build(BuildContext context) {
     final st = context.read<AppState>();
     final q = _q.trim().toLowerCase();
+    final words = searchWords(_q);
     final results = st.repo.search(_q);
     final stock = widget.showStock
-        ? st.allStock.where((s) => q.isEmpty || s.cigarName.toLowerCase().contains(q)).toList()
+        ? st.allStock.where((s) => words.every(searchFold('${s.cigarName} ${s.vitola ?? ''}').contains)).toList()
         : <StockItem>[];
 
     return Scaffold(

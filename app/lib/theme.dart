@@ -180,12 +180,17 @@ String fmtScore(num v) => v == v.roundToDouble() ? '${v.round()}' : v.toStringAs
 
 String fmtWon(int v) => L10n.isKo ? '${_group(v)}원' : '₩${_group(v)}';
 
+/// 가격 입력에서 고를 수 있는 통화 (기록·입고 화면 공용)
+const currencies = ['KRW', 'USD', 'IDR', 'HKD', 'JPY', 'EUR'];
+
+String _currencySymbol(String c) => switch (c) { 'USD' => r'$', 'EUR' => '€', 'JPY' => '¥', 'HKD' => r'HK$', 'IDR' => 'Rp ', _ => '$c ' };
+
 /// 저장 단위 → 표시. KRW 는 원, 그 외는 센트(×100) 저장.
 String fmtPrice(int v, String currency) {
   if (currency == 'KRW') return fmtWon(v);
   final whole = v ~/ 100;
   final cents = (v % 100).toString().padLeft(2, '0');
-  final sym = switch (currency) { 'USD' => r'$', 'EUR' => '€', 'JPY' => '¥', 'HKD' => r'HK$', _ => '$currency ' };
+  final sym = _currencySymbol(currency);
   return '$sym${_group(whole)}.$cents';
 }
 
@@ -205,7 +210,7 @@ String fmtValue(Map<String, int> v) {
       return fmtWon(x);
     }
     final whole = x ~/ 100;
-    final sym = switch (k) { 'USD' => r'$', 'EUR' => '€', 'JPY' => '¥', 'HKD' => r'HK$', _ => '$k ' };
+    final sym = _currencySymbol(k);
     return '$sym${_group(whole)}';
   }
   return keys.map(one).join(' + ');

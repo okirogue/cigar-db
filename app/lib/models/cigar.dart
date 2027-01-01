@@ -120,6 +120,12 @@ String foldAccents(String s) {
   return sb.toString();
 }
 
+/// 검색어 → 단어 목록 (소문자·악센트 제거·공백 분리). 탐색·휴미더·다이어리·피커 검색이 같은 규칙을 쓴다.
+List<String> searchWords(String query) => foldAccents(query.trim().toLowerCase()).split(RegExp(r'\s+')).where((w) => w.isNotEmpty).toList();
+
+/// 검색 대상 문자열을 검색어와 같은 규칙으로 정리
+String searchFold(String text) => foldAccents(text.toLowerCase());
+
 /// 노트 태그 사전 (assets/tags.json)
 class TagDef {
   final String id;
