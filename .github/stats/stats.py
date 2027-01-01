@@ -66,6 +66,7 @@ def collection(name):
             row = {k: unwrap(v) for k, v in d.get("fields", {}).items()}
             row["_id"] = d["name"].rsplit("/", 1)[-1]
             row["_updated"] = d.get("updateTime", "")
+            row["_created"] = d.get("createTime", "")  # 서버 생성 시각(UTC) — installs 첫 실행 시각 추정용
             docs.append(row)
         token = res.get("nextPageToken")
         if not token:
@@ -429,15 +430,15 @@ if installs:
     log_uids = {short(u) for u in uids}
     # 실행일 달력: 최근 14일, 들어온 날은 ●  (days 필드는 b43+ 에서만 쌓임 — 그 전 기기는 first/last 만)
     cal_days = recent_days
-    L.append("| UID | 플랫폼 | 언어 | 빌드 | 첫 실행 | 마지막 | 공유 | 기록 | 실행일수 | " + " ".join(d[8:] for d in cal_days) + " |")
-    L.append("|---|---|---|--:|---|---|:-:|:-:|--:|" + "---|")
+    L.append("| UID | 플랫폼 | 언어 | 빌드 | 첫 실행 | 생성(UTC) | 마지막 | 공유 | 기록 | 실행일수 | " + " ".join(d[8:] for d in cal_days) + " |")
+    L.append("|---|---|---|--:|---|---|---|:-:|:-:|--:|" + "---|")
     for i in sorted(installs, key=lambda x: x.get("last") or "", reverse=True):
         su = short(i.get("_uid", i["_id"])) + (f"~{i['_dev']}" if i.get("_dev") else "")
         days = set(i.get("days") or [])
         share = i.get("share")
         share_s = "" if share is None else ("on" if share else "**off**")
         cal = " ".join("●" if d in days else "·" for d in cal_days)
-        L.append(f"| {su} | {i.get('platform','')} | {i.get('lang','')} | {i.get('build','')} | {i.get('first','')} | {i.get('last','')} | {share_s} | {'✓' if short(i.get('_uid', i['_id'])) in log_uids else ''} | {len(days) or ''} | {cal} |")
+        L.append(f"| {su} | {i.get('platform','')} | {i.get('lang','')} | {i.get('build','')} | {i.get('first','')} | {(i.get('_created') or '')[5:16].replace('T',' ')} | {i.get('last','')} | {share_s} | {'✓' if short(i.get('_uid', i['_id'])) in log_uids else ''} | {len(days) or ''} | {cal} |")
     L.append("")
     L.append("_공유: 익명 집계 켜짐 여부(b43+). 실행일수·달력: 실행한 날짜 기준(b43+), ● = 그날 한 번 이상 실행._")
 else:
