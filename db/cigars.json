@@ -130737,7 +130737,7 @@
   "updated": "2026-12-28"
  },
  "penn-standard-gold-standard": {
-  "id": "last-of-my-kind-edicion-limitada-8th-cut",
+  "id": "penn-standard-gold-standard",
   "brand": "Penn Standard",
   "name": "Penn Standard Gold Standard",
   "notes": {
@@ -130797,5 +130797,127 @@
    "gold standard"
   ],
   "ratings": {}
+ },
+ "la-galera-connecticut": {
+  "id": "la-galera-connecticut",
+  "brand": "La Galera",
+  "name": "La Galera Connecticut",
+  "notes": {
+   "official": [
+    "hay",
+    "nuts",
+    "honey",
+    "earth",
+    "citrus",
+    "bread"
+   ],
+   "review": [
+    "cream",
+    "cedar",
+    "nuts",
+    "earth"
+   ]
+  },
+  "note_sources": [
+   {
+    "source": "official",
+    "vitola": "",
+    "tags": [
+     "hay",
+     "nuts",
+     "honey",
+     "earth",
+     "citrus",
+     "bread"
+    ],
+    "confidence": "high",
+    "text": "La Galera Connecticut — Jochy Blanco의 Tabacalera Palma(도미니카, 1936년 설립) 자체 브랜드 La Galera(2016)의 커네티컷 라인. 에콰도르 커네티컷 래퍼 + 도미니카 피로토 쿠바노 바인더 + 도미니카 T-112·피로토 쿠바노·크리오요 98 필러(래퍼 외 전부 Blanco 자체 농장 재배). 마일드-미디엄. 제조사 노트: 너츠·꿀·흙 → 시트러스·그레이엄 크래커 피니시. 비톨라 이름은 공장 용어(Cepo·Bonchero·Chaveta·Pegador·El Lector·Cortador·Tabaquero). 사용자 제안(Sq5JTg, 2027-01-01).",
+    "urls": [
+     "https://cigarcountry.com/brand/la-galera-connecticut",
+     "https://halfwheel.com/la-galera-connecticut-tabaquero-presidente/107618/",
+     "https://cigar-coop.com/2016/07/cigar-review-la-galera-connecticut-chaveta-by-indianhead-cigars.html"
+    ]
+   },
+   {
+    "source": "cigaraficionado",
+    "vitola": "Cepo (Petit Corona 5×38)",
+    "tags": [
+     "hay",
+     "nuts",
+     "honey",
+     "earth",
+     "citrus",
+     "bread"
+    ],
+    "confidence": "high",
+    "text": "CA 90점: 짚·건초로 시작해 중반 너츠·꿀·흙, 시트러스·그레이엄 크래커 피니시. 드로·연소 고름.",
+    "urls": [
+     "https://www.cigaraficionado.com/ratings/21928/name/la-galera-connecticut-cepo-petit-corona"
+    ]
+   },
+   {
+    "source": "cigaraficionado",
+    "vitola": "Half Corona (3⅝×46)",
+    "tags": [],
+    "confidence": "medium",
+    "text": "CA 89점 (2025-10), 마일드-미디엄.",
+    "urls": [
+     "https://www.cigaraficionado.com/ratings/26290/name/la-galera-connecticut-half-corona-miscellaneous"
+    ]
+   },
+   {
+    "source": "user",
+    "vitola": "Robusto / Half Corona / No.4",
+    "tags": [
+     "cream",
+     "cedar",
+     "nuts",
+     "earth",
+     "espresso",
+     "sweet",
+     "almond"
+    ],
+    "confidence": "low",
+    "text": "앱 사용자 기록(Sq5JTg): 로부스토 cedar·almond·earth 9.5, 하프 코로나 cream·earth·cedar·espresso·sweet 9.5, No.4 9.0.",
+    "urls": []
+   }
+  ],
+  "ratings": {
+   "ca": {
+    "score": 90,
+    "vitola": "Cepo"
+   }
+  },
+  "verified": true,
+  "updated": "2027-01-02",
+  "seed": {
+   "cuban": false,
+   "suggested": true
+  },
+  "specs": {
+   "wrapper": "Ecuador Connecticut",
+   "binder": "Dominican Piloto Cubano",
+   "filler": "Dominican T-112, Piloto Cubano, Criollo 98",
+   "country": "Dominican Republic (Tabacalera Palma)",
+   "strength": "mild-medium"
+  },
+  "vitolas": [
+   "Cepo (5×38 Petit Corona, 피그테일)",
+   "Half Corona (3⅝×46)",
+   "Bonchero No.4 (5½×42 Corona)",
+   "Chaveta (5⅛×50 Robusto)",
+   "Pegador (6×46 Corona Gorda)",
+   "El Lector (6×54 Toro)",
+   "Cortador (6⅛×52 Torpedo)",
+   "Tabaquero (Presidente)",
+   "Pilone (5¼×60 Gordo)",
+   "Shorts (Cubes 50입)"
+  ],
+  "aliases": [
+   "la galera connecticut",
+   "galera connecticut",
+   "lg connecticut",
+   "la galera conn"
+  ]
  }
 }
